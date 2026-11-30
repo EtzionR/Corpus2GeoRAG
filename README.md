@@ -124,6 +124,3 @@ A Streamlit app connects a chat console with a Folium map over Ukraine:
 - **Relations:** some types remain weak, such as `LOCATED_IN` (30%) and `CONTROLS` (45%), though on only 10 or 11 samples each.
 - **Evaluation:** the relation accuracy above still needs a human check.
 
-## License
-
-[Apache 2.0](LICENSE)
