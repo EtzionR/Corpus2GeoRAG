@@ -1,0 +1,1356 @@
+{
+  "answer": "Soledar was a destroyed city in Bakhmut Raion, Donetsk Oblast, Ukraine, in the Donbas region of eastern Ukraine; it was formerly important for its salt mining industry, from which its name derives [L1]. Its population was last estimated at 10,490 in 2022, before its destruction [L1]. The graph links 110 places to Soledar, and the strongest are Soledar itself [1], Bakhmut [2], Donetsk Oblast [3], and Russia [4]; most of them lie in Donetsk Oblast, with others in Luhansk Oblast and Donbas [5] [3].\n\nSoledar's history goes back to the second half of the 17th century, when Don Cossacks settled the Donbas and built a village on the site, named Brіantsіvka [S5]. In 2014 pro-Russian rebels held it for about three months before Ukrainian forces announced on 21 July 2014 that they had retaken it [S26] [S20]. In the full-scale war, the battle for Soledar was fought mainly by Wagner Group fighters against Ukrainian forces. Russian forces captured the nearby village of Bakhmutske [6] on 27 December 2022 [S9], and Wagner broke through Ukrainian lines in Soledar that day [S1] [S17]. Ukraine evacuated the remaining civilians at the start of January 2023 [S17]. Russian defence ministry and Prigozhin claimed full capture between 10 and 13 January, while Ukraine denied it and said it still held the western part, including Sil railway station [S38] [8]. The UK said most of Soledar was under Russian control, whereas Wagner claimed all of it [S42]. Soledar itself was taken by 16 January 2023 [S1], and its recapture let Russian forces flank Bakhmut from the northeast [S32].\n\nSoledar's economy centred on salt. Artemsil, founded in 1976, was the former owner of its salt industry, and the Soledar salt mine was regarded as the largest in Europe, with estimated reserves of 5 billion tonnes [S16]. The Germany-based Knauf Gips Donbas owned a plasterboard factory there [S43]. The city also includes the Dekonska railway station, 2 km south of its centre [S15], and the Sil railway station, 3 km northwest [S37].\n\nSoledar is also tied to the wider front. Bakhmut and Soledar formed a key axis of fighting from late 2022 [S11] [S18], and as of June 2026 Soledar was described as occupied by Russia [S8]. The graph's point for the Government of the Donetsk People's Republic [7] appears to be geocoded wrongly, as an amenity in Zhovtneva Square.",
+  "answer_plain": "Soledar was a destroyed city in Bakhmut Raion, Donetsk Oblast, Ukraine, in the Donbas region of eastern Ukraine; it was formerly important for its salt mining industry, from which its name derives. Its population was last estimated at 10,490 in 2022, before its destruction. The graph links 110 places to Soledar, and the strongest are Soledar itself, Bakhmut, Donetsk Oblast, and Russia; most of them lie in Donetsk Oblast, with others in Luhansk Oblast and Donbas.\n\nSoledar's history goes back to the second half of the 17th century, when Don Cossacks settled the Donbas and built a village on the site, named Brіantsіvka. In 2014 pro-Russian rebels held it for about three months before Ukrainian forces announced on 21 July 2014 that they had retaken it. In the full-scale war, the battle for Soledar was fought mainly by Wagner Group fighters against Ukrainian forces. Russian forces captured the nearby village of Bakhmutske on 27 December 2022, and Wagner broke through Ukrainian lines in Soledar that day. Ukraine evacuated the remaining civilians at the start of January 2023. Russian defence ministry and Prigozhin claimed full capture between 10 and 13 January, while Ukraine denied it and said it still held the western part, including Sil railway station. The UK said most of Soledar was under Russian control, whereas Wagner claimed all of it. Soledar itself was taken by 16 January 2023, and its recapture let Russian forces flank Bakhmut from the northeast.\n\nSoledar's economy centred on salt. Artemsil, founded in 1976, was the former owner of its salt industry, and the Soledar salt mine was regarded as the largest in Europe, with estimated reserves of 5 billion tonnes. The Germany-based Knauf Gips Donbas owned a plasterboard factory there. The city also includes the Dekonska railway station, 2 km south of its centre, and the Sil railway station, 3 km northwest.\n\nSoledar is also tied to the wider front. Bakhmut and Soledar formed a key axis of fighting from late 2022, and as of June 2026 Soledar was described as occupied by Russia. The graph's point for the Government of the Donetsk People's Republic appears to be geocoded wrongly, as an amenity in Zhovtneva Square.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "explain",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Soledar",
+      "label": "Soledar",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0671791,
+          48.6956698
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.01665,
+              48.69626
+            ],
+            [
+              38.01901,
+              48.69556
+            ],
+            [
+              38.02478,
+              48.69659
+            ],
+            [
+              38.02609,
+              48.69344
+            ],
+            [
+              38.03389,
+              48.69192
+            ],
+            [
+              38.03994,
+              48.69379
+            ],
+            [
+              38.04453,
+              48.69327
+            ],
+            [
+              38.0487,
+              48.69149
+            ],
+            [
+              38.05239,
+              48.68639
+            ],
+            [
+              38.05425,
+              48.68508
+            ],
+            [
+              38.05912,
+              48.68383
+            ],
+            [
+              38.07028,
+              48.68355
+            ],
+            [
+              38.07345,
+              48.68257
+            ],
+            [
+              38.0756,
+              48.68132
+            ],
+            [
+              38.07608,
+              48.67934
+            ],
+            [
+              38.08096,
+              48.67631
+            ],
+            [
+              38.08733,
+              48.66986
+            ],
+            [
+              38.08863,
+              48.67056
+            ],
+            [
+              38.09379,
+              48.66562
+            ],
+            [
+              38.09532,
+              48.66679
+            ],
+            [
+              38.10119,
+              48.6657
+            ],
+            [
+              38.10262,
+              48.66773
+            ],
+            [
+              38.10915,
+              48.6652
+            ],
+            [
+              38.11772,
+              48.66332
+            ],
+            [
+              38.12018,
+              48.67062
+            ],
+            [
+              38.13119,
+              48.66859
+            ],
+            [
+              38.13518,
+              48.67038
+            ],
+            [
+              38.13522,
+              48.6683
+            ],
+            [
+              38.13925,
+              48.66922
+            ],
+            [
+              38.13863,
+              48.67432
+            ],
+            [
+              38.11857,
+              48.67611
+            ],
+            [
+              38.1206,
+              48.67916
+            ],
+            [
+              38.1096,
+              48.68151
+            ],
+            [
+              38.11144,
+              48.68339
+            ],
+            [
+              38.09889,
+              48.68656
+            ],
+            [
+              38.09627,
+              48.68356
+            ],
+            [
+              38.08913,
+              48.68606
+            ],
+            [
+              38.08803,
+              48.68426
+            ],
+            [
+              38.08352,
+              48.6867
+            ],
+            [
+              38.08895,
+              48.69794
+            ],
+            [
+              38.0811,
+              48.69933
+            ],
+            [
+              38.07991,
+              48.69768
+            ],
+            [
+              38.07544,
+              48.69586
+            ],
+            [
+              38.07181,
+              48.69545
+            ],
+            [
+              38.07179,
+              48.7038
+            ],
+            [
+              38.07378,
+              48.70955
+            ],
+            [
+              38.06939,
+              48.7105
+            ],
+            [
+              38.06867,
+              48.70892
+            ],
+            [
+              38.06534,
+              48.70929
+            ],
+            [
+              38.06582,
+              48.71046
+            ],
+            [
+              38.04307,
+              48.7154
+            ],
+            [
+              38.04386,
+              48.71798
+            ],
+            [
+              38.04653,
+              48.7215
+            ],
+            [
+              38.03918,
+              48.7236
+            ],
+            [
+              38.03942,
+              48.72463
+            ],
+            [
+              38.03203,
+              48.72725
+            ],
+            [
+              38.02651,
+              48.72836
+            ],
+            [
+              38.02524,
+              48.72654
+            ],
+            [
+              38.02846,
+              48.72256
+            ],
+            [
+              38.03138,
+              48.72059
+            ],
+            [
+              38.03019,
+              48.71877
+            ],
+            [
+              38.02586,
+              48.71593
+            ],
+            [
+              38.02573,
+              48.71507
+            ],
+            [
+              38.02635,
+              48.7138
+            ],
+            [
+              38.02907,
+              48.71356
+            ],
+            [
+              38.0282,
+              48.71054
+            ],
+            [
+              38.03145,
+              48.71003
+            ],
+            [
+              38.02625,
+              48.70641
+            ],
+            [
+              38.02171,
+              48.7068
+            ],
+            [
+              38.0207,
+              48.70122
+            ],
+            [
+              38.01665,
+              48.69626
+            ]
+          ]
+        ]
+      },
+      "why": "115 matching paragraphs",
+      "sources": [
+        "TEXT_67802"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Bakhmut",
+      "label": "Bakhmut",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0020994,
+          48.5894123
+        ]
+      },
+      "why": "ATTACKED in 1 record; mentioned together in 63 records; 64 matching paragraphs",
+      "sources": [
+        "TEXT_22152",
+        "TEXT_22153",
+        "TEXT_20956",
+        "TEXT_31087",
+        "TEXT_1628",
+        "TEXT_8776",
+        "TEXT_11281",
+        "TEXT_11752",
+        "TEXT_14283",
+        "TEXT_17731"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Donetsk Oblast",
+      "label": "Donetsk Oblast",
+      "kind": "state",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7809825,
+          47.9212914
+        ]
+      },
+      "why": "PART_OF in 5 records; mentioned together in 9 records; 14 matching paragraphs",
+      "sources": [
+        "TEXT_8776",
+        "TEXT_11281",
+        "TEXT_14283",
+        "TEXT_21335",
+        "TEXT_22165",
+        "TEXT_31084",
+        "TEXT_67802",
+        "TEXT_67811",
+        "TEXT_22144",
+        "TEXT_73254"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Russia",
+      "label": "Russia",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "why": "CONTROLS in 1 record, ATTACKED in 1 record; mentioned together in 16 records; 18 matching paragraphs",
+      "sources": [
+        "TEXT_20956",
+        "TEXT_31085",
+        "TEXT_31087",
+        "TEXT_20399",
+        "TEXT_67811",
+        "TEXT_78721",
+        "TEXT_22155",
+        "TEXT_22156",
+        "TEXT_22166",
+        "TEXT_63336"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Donbas",
+      "label": "Donbas",
+      "kind": "region",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3480151,
+          48.59687505
+        ]
+      },
+      "why": "mentioned together in 13 records; 13 matching paragraphs",
+      "sources": [
+        "TEXT_31085",
+        "TEXT_22143",
+        "TEXT_29970",
+        "TEXT_31086",
+        "TEXT_67802",
+        "TEXT_67807",
+        "TEXT_67808",
+        "TEXT_87757",
+        "TEXT_67804",
+        "TEXT_67814"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Bakhmutske",
+      "label": "Bakhmutske",
+      "kind": "village",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0935602,
+          48.6644807
+        ]
+      },
+      "why": "PART_OF in 1 record; mentioned together in 4 records; 5 matching paragraphs",
+      "sources": [
+        "TEXT_22153",
+        "TEXT_31091",
+        "TEXT_22154",
+        "TEXT_22166"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Donetsk People's Republic",
+      "label": "Donetsk People's Republic",
+      "kind": "amenity",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8003465,
+          48.0089299
+        ]
+      },
+      "why": "mentioned together in 3 records; 3 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.39",
+      "sources": [
+        "TEXT_67810",
+        "TEXT_67807",
+        "TEXT_67818"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "Sil",
+      "label": "Sil",
+      "kind": "village",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9941954,
+          46.5203533
+        ]
+      },
+      "why": "mentioned together in 2 records; 2 matching paragraphs",
+      "sources": [
+        "TEXT_22155",
+        "TEXT_67822"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 85,
+      "places": [
+        4,
+        13,
+        30,
+        48,
+        52,
+        53,
+        86,
+        105
+      ],
+      "children": [
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 53,
+          "places": [
+            1,
+            2,
+            6,
+            7,
+            9,
+            10,
+            11,
+            15,
+            16,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27,
+            31,
+            33,
+            34,
+            35,
+            36,
+            39,
+            40,
+            42,
+            43,
+            46,
+            47,
+            49,
+            55,
+            57,
+            61,
+            62,
+            64,
+            67,
+            69,
+            71,
+            72,
+            74,
+            75,
+            78,
+            79,
+            81,
+            85,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            95,
+            97,
+            104
+          ],
+          "children": []
+        },
+        {
+          "id": "Luhansk Oblast",
+          "place_type": "state",
+          "count": 8,
+          "places": [
+            14,
+            17,
+            24,
+            29,
+            65,
+            68,
+            94,
+            102
+          ],
+          "children": []
+        },
+        {
+          "id": "Odesa Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            8,
+            83
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            38,
+            66
+          ],
+          "children": []
+        },
+        {
+          "id": "Dnipropetrovsk Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            54,
+            80
+          ],
+          "children": []
+        },
+        {
+          "id": "Kherson Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            12
+          ],
+          "children": []
+        },
+        {
+          "id": "Kharkiv Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            18
+          ],
+          "children": []
+        },
+        {
+          "id": "Vinnytsia Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            37
+          ],
+          "children": []
+        },
+        {
+          "id": "Ternopil Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            41
+          ],
+          "children": []
+        },
+        {
+          "id": "Kyiv Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            70
+          ],
+          "children": []
+        },
+        {
+          "id": "Volyn Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            76
+          ],
+          "children": []
+        },
+        {
+          "id": "Lviv Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            77
+          ],
+          "children": []
+        },
+        {
+          "id": "Chernihiv Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            82
+          ],
+          "children": []
+        },
+        {
+          "id": "Poltava Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            99
+          ],
+          "children": []
+        },
+        {
+          "id": "Kirovohrad",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            106
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "(no region in the graph)",
+      "count": 8,
+      "places": [
+        3,
+        5,
+        28,
+        50,
+        51,
+        58,
+        59,
+        73
+      ],
+      "children": []
+    },
+    {
+      "id": "Belarus",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        32,
+        56
+      ],
+      "children": []
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 2,
+      "places": [],
+      "children": [
+        {
+          "id": "Sakhalin Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            44
+          ],
+          "children": []
+        },
+        {
+          "id": "Arkhangelsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            103
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Japan",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        98,
+        108
+      ],
+      "children": []
+    },
+    {
+      "id": "Germany",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        19
+      ],
+      "children": []
+    },
+    {
+      "id": "Hungary",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        45
+      ],
+      "children": []
+    },
+    {
+      "id": "Chad",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        60
+      ],
+      "children": []
+    },
+    {
+      "id": "US",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "NY",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            63
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "South Korea",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        84
+      ],
+      "children": []
+    },
+    {
+      "id": "Australia",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        96
+      ],
+      "children": []
+    },
+    {
+      "id": "Poland",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        100
+      ],
+      "children": []
+    },
+    {
+      "id": "Iran",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        101
+      ],
+      "children": []
+    },
+    {
+      "id": "Brazil",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        107
+      ],
+      "children": []
+    },
+    {
+      "id": "Spain",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        109
+      ],
+      "children": []
+    },
+    {
+      "id": "India",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Odisha",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            110
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "Wagner Group",
+      "type": "ORG",
+      "role": "acts",
+      "records": 36
+    },
+    {
+      "id": "Zelenskyy",
+      "type": "PER",
+      "role": "acts",
+      "records": 11
+    },
+    {
+      "id": "Pavlo Kyrylenko",
+      "type": "PER",
+      "role": "acts",
+      "records": 6
+    },
+    {
+      "id": "Ukrainian General Staff",
+      "type": "ORG",
+      "role": "acts",
+      "records": 10
+    },
+    {
+      "id": "Prigozhin",
+      "type": "PER",
+      "role": "acts",
+      "records": 5
+    },
+    {
+      "id": "DPR",
+      "type": "ORG",
+      "role": "acts",
+      "records": 7
+    },
+    {
+      "id": "Hanna Maliar",
+      "type": "PER",
+      "role": "acts",
+      "records": 5
+    },
+    {
+      "id": "ISW",
+      "type": "ORG",
+      "records": 6
+    },
+    {
+      "id": "Mykhailo Podolyak",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Artemsil",
+      "type": "ORG",
+      "role": "acts",
+      "records": 6
+    },
+    {
+      "id": "Andrew Bagshaw",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Andriy Zhovanyk",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "46th Airmobile Brigade",
+      "type": "ORG",
+      "records": 5
+    },
+    {
+      "id": "Russian Ministry of Defence",
+      "type": "ORG",
+      "records": 2
+    },
+    {
+      "id": "LPR",
+      "type": "ORG",
+      "role": "acts",
+      "records": 4
+    },
+    {
+      "id": "Oleksii Reznikov",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Oleksiy Arestovych",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "OSCE",
+      "type": "ORG",
+      "records": 3
+    },
+    {
+      "id": "Institute for the Study of War",
+      "type": "ORG",
+      "records": 3
+    },
+    {
+      "id": "Brovdi",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_67802",
+      "article": "Soledar",
+      "spans": [],
+      "date": "2022"
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_67804",
+      "article": "Soledar",
+      "section": "History",
+      "spans": [
+        [
+          86,
+          92
+        ],
+        [
+          146,
+          153
+        ],
+        [
+          192,
+          201
+        ],
+        [
+          212,
+          221
+        ]
+      ],
+      "date": "1601–1700"
+    },
+    {
+      "id": "S26",
+      "pointer": "TEXT_67807",
+      "article": "Soledar",
+      "section": "History",
+      "spans": [
+        [
+          633,
+          642
+        ],
+        [
+          727,
+          734
+        ]
+      ],
+      "date": "21 July 2014"
+    },
+    {
+      "id": "S20",
+      "pointer": "TEXT_87757",
+      "article": "War in Donbas",
+      "section": "First phase of the war (2014)",
+      "spans": [
+        [
+          14,
+          24
+        ],
+        [
+          26,
+          33
+        ]
+      ],
+      "date": "21 July 2014"
+    },
+    {
+      "id": "S9",
+      "pointer": "TEXT_22153",
+      "article": "Battle of Soledar",
+      "section": "Battle",
+      "spans": [
+        [
+          407,
+          417
+        ],
+        [
+          433,
+          440
+        ],
+        [
+          599,
+          614
+        ]
+      ],
+      "date": "27 December 2022, 29 December 2022"
+    },
+    {
+      "id": "S1",
+      "pointer": "TEXT_31091",
+      "article": "Eastern front of the Russo-Ukrainian war (2022–present)",
+      "section": "Campaign",
+      "spans": [
+        [
+          58,
+          65
+        ],
+        [
+          156,
+          163
+        ],
+        [
+          202,
+          209
+        ],
+        [
+          257,
+          264
+        ],
+        [
+          315,
+          322
+        ],
+        [
+          396,
+          403
+        ]
+      ],
+      "date": "16 January 2023"
+    },
+    {
+      "id": "S17",
+      "pointer": "TEXT_67810",
+      "article": "Soledar",
+      "section": "History",
+      "spans": [
+        [
+          666,
+          689
+        ],
+        [
+          896,
+          903
+        ]
+      ],
+      "date": "27 December 2022"
+    },
+    {
+      "id": "S38",
+      "pointer": "TEXT_22155",
+      "article": "Battle of Soledar",
+      "section": "Battle",
+      "spans": [
+        [
+          630,
+          637
+        ],
+        [
+          653,
+          656
+        ]
+      ]
+    },
+    {
+      "id": "S42",
+      "pointer": "TEXT_78710",
+      "article": "Timeline of the Russo-Ukrainian war (12 November 2022 – 7 June 2023)",
+      "section": "January 2023",
+      "spans": [
+        [
+          4,
+          6
+        ],
+        [
+          20,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "S32",
+      "pointer": "TEXT_31091",
+      "article": "Eastern front of the Russo-Ukrainian war (2022–present)",
+      "section": "Campaign",
+      "spans": [
+        [
+          315,
+          322
+        ],
+        [
+          664,
+          674
+        ]
+      ],
+      "date": "11 February 2023"
+    },
+    {
+      "id": "S16",
+      "pointer": "TEXT_67816",
+      "article": "Soledar",
+      "section": "Economy",
+      "spans": [
+        [
+          410,
+          417
+        ],
+        [
+          465,
+          471
+        ]
+      ],
+      "date": "1976"
+    },
+    {
+      "id": "S43",
+      "pointer": "TEXT_67819",
+      "article": "Soledar",
+      "section": "Economy",
+      "spans": [
+        [
+          125,
+          132
+        ],
+        [
+          183,
+          190
+        ]
+      ]
+    },
+    {
+      "id": "S15",
+      "pointer": "TEXT_67823",
+      "article": "Soledar",
+      "section": "Economy",
+      "spans": [
+        [
+          4,
+          12
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          116,
+          123
+        ]
+      ]
+    },
+    {
+      "id": "S37",
+      "pointer": "TEXT_67822",
+      "article": "Soledar",
+      "section": "Economy",
+      "spans": [
+        [
+          94,
+          109
+        ],
+        [
+          173,
+          180
+        ]
+      ]
+    },
+    {
+      "id": "S11",
+      "pointer": "TEXT_20956",
+      "article": "Battle of Bakhmut",
+      "spans": [
+        [
+          46,
+          53
+        ],
+        [
+          77,
+          92
+        ]
+      ]
+    },
+    {
+      "id": "S18",
+      "pointer": "TEXT_31085",
+      "article": "Eastern front of the Russo-Ukrainian war (2022–present)",
+      "section": "Campaign",
+      "spans": [
+        [
+          157,
+          172
+        ],
+        [
+          245,
+          250
+        ]
+      ]
+    },
+    {
+      "id": "S8",
+      "pointer": "TEXT_20399",
+      "article": "Bakhmut Raion",
+      "section": "History",
+      "spans": [
+        [
+          327,
+          334
+        ],
+        [
+          357,
+          364
+        ]
+      ],
+      "date": "June 2026"
+    }
+  ],
+  "sources": [
+    "TEXT_67802",
+    "TEXT_67804",
+    "TEXT_67807",
+    "TEXT_87757",
+    "TEXT_22153",
+    "TEXT_31091",
+    "TEXT_67810",
+    "TEXT_22155",
+    "TEXT_78710",
+    "TEXT_67816",
+    "TEXT_67819",
+    "TEXT_67823",
+    "TEXT_67822",
+    "TEXT_20956",
+    "TEXT_31085",
+    "TEXT_20399"
+  ],
+  "map": {
+    "bbox": [
+      38.00439,
+      48.65332,
+      38.15151,
+      48.73836
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "showing": "discussed",
+    "not_shown": 102
+  },
+  "follow_ups": [
+    "Which places are linked to Wagner Group?",
+    "What happened in Bakhmutske?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 110 places found (all go on the map); 72 described to the LLM",
+    "④ 387 more passages didn't fit the 2000-word budget (available for a 'show more' page)"
+  ],
+  "meta": {
+    "question_type": "follow_up",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.001801,
+    "seconds": 5.18,
+    "search": "normal"
+  }
+}

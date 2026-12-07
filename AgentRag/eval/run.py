@@ -5,15 +5,16 @@
     python eval/run.py flow --budget 1500                  # word budget for the evidence step
     python eval/run.py flow q11 v4                         # explicit question ids
     python eval/run.py flow --model google/gemini-2.5-flash --max-cost 0.10
+    python eval/run.py flow --set deeper --deep-model google/gemini-3.6-flash   # the "dig deeper" model
     python eval/run.py flow --reuse 8                      # reuse identical LLM answers from the last 8 hours
     python eval/run.py understand ...                      # shortcut for: flow --until understand
     python eval/run.py compare eval/results/A.json eval/results/B.json
 
-Sets: focus (default), core4, focus7, zelenskyy_pair, project14, understand_stress, all. Uses your OpenRouter key from
+Sets: focus (default), core4, focus7, zelenskyy_pair, project14, understand_stress, dates, deeper, all. Uses your OpenRouter key from
 AgentRag/.env; by default every run asks the LLM fresh. Each run writes to eval/results/: a JSON file,
 a table report (.md), a trace report (_trace.md) that follows each question step by step, and a _ui
 folder with each question's result exactly as the UI receives it.
---model is for comparing models only; the app always uses agent.MODEL. The steps run through
+--model and --deep-model are for comparing models only; the app always uses agent.MODEL and agent.DEEP_MODEL. The steps run through
 pipeline.run(), the same code georag_agent.query() runs.
 """
 import argparse
@@ -36,7 +37,7 @@ import pipeline  # noqa: E402
 from evidence import render_for_llm  # noqa: E402
 from planner import SYSTEM_PROMPT, Area, question_for_answer, summarize_history  # noqa: E402
 from resolver import PICK_PROMPT  # noqa: E402
-from writer import NO_DATA_PROMPT, WRITE_PROMPT  # noqa: E402
+from writer import DEEP_PROMPT, NO_DATA_PROMPT, WRITE_PROMPT  # noqa: E402
 
 BUILT_STEPS = pipeline.STEPS
 
@@ -74,7 +75,10 @@ def run_flow(args) -> None:
     if estimate > args.max_cost:
         sys.exit("estimate is over the cap: raise --max-cost or run fewer questions")
 
-    meta = {"stage": "+".join(BUILT_STEPS[:until + 1]), "model_requested": model, "cost_cap_usd": args.max_cost,
+    deep_model = args.deep_model or agent.DEEP_MODEL
+    meta = {"stage": "+".join(BUILT_STEPS[:until + 1]), "model_requested": model, "deep_model": deep_model,
+            "deep_model_compared": bool(args.deep_model),
+            "cost_cap_usd": args.max_cost,
             "question_set": args.set if not args.ids else "ids", "reuse_hours": args.reuse,
             "started": f"{datetime.now():%Y-%m-%d %H:%M}"}
     gi = None
@@ -88,6 +92,7 @@ def run_flow(args) -> None:
 
     ledger = harness.Ledger(args.max_cost)
     llm = harness.CachedLLM(agent.get_llm(model=model), model, ledger, reuse_hours=args.reuse)
+    deep_llm = harness.CachedLLM(agent.get_llm(model=deep_model, deep=True), deep_model, ledger, reuse_hours=args.reuse)
     results = []
     for q in questions:
         geo = q["geo"]
@@ -99,7 +104,7 @@ def run_flow(args) -> None:
         try:
             out = pipeline.run(q["text"], gi, llm, area=area, history=q["history"],
                                map_radius_m=geo.get("radius_m") if geo else None,
-                               until=args.until, budget_words=args.budget)
+                               until=args.until, budget_words=args.budget, deep_llm=deep_llm)
             plan = out["plan"]
             r = {"id": q["id"], "text": q["text"],
                  "inputs": {"map": describe_map(geo), "history": summarize_history(q["history"])},
@@ -110,6 +115,8 @@ def run_flow(args) -> None:
             if "evidence" in out:
                 r["evidence"] = {**out["evidence"].model_dump(mode="json", exclude_none=True),
                                  "llm_text": render_for_llm(out["evidence"], question_for_answer(plan))}
+            if "first" in out:   # dug deeper automatically: the answer it replaced (P2-82)
+                r["first_answer"] = out["first"]["result"].answer
         except harness.CostCapExceeded as e:
             meta["stopped_early"] = f"before {q['id']}: {e}"
             print(f"STOPPED: {e}")
@@ -126,6 +133,7 @@ def run_flow(args) -> None:
     if until >= 4:
         instructions["write"] = WRITE_PROMPT
         instructions["write (no graph data)"] = NO_DATA_PROMPT
+        instructions["write (dig deeper)"] = DEEP_PROMPT
     path = harness.write_report(results, meta, stage=meta["stage"], instructions=instructions)
     s = harness.summarize(results)
     print(f"\n{s['llm_calls']} LLM calls ({s['cached_calls']} reused), cost ${s['cost_usd']:.4f}, "
@@ -142,6 +150,7 @@ def main() -> None:
         p.add_argument("--set", default=harness.DEFAULT_SET, help=f"question set (default {harness.DEFAULT_SET})")
         p.add_argument("--until", default=default_until, choices=BUILT_STEPS, help="last step to run")
         p.add_argument("--model", help="compare a different model (the app always uses agent.MODEL)")
+        p.add_argument("--deep-model", help="compare a different model for dig deeper (the app uses agent.DEEP_MODEL)")
         p.add_argument("--max-cost", type=float, default=0.25, help="cost cap for this run, in USD (default 0.25)")
         p.add_argument("--budget", type=int, default=2000, help="word budget for step 4's evidence (default 2000)")
         p.add_argument("--reuse", type=float, metavar="HOURS",

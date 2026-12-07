@@ -1,0 +1,30 @@
+{
+  "answer": "No data from the graph — answer from the LLM only. The knowledge graph had nothing on this, and it's outside the Russia-Ukraine war corpus anyway. From general knowledge: a simple pasta is cook spaghetti in well-salted boiling water until al dente, then toss it with garlic sautéed in olive oil, a splash of pasta water, and grated Parmesan and black pepper. Adjust the garlic, chili flakes, or herbs to taste.",
+  "answer_plain": "No data from the graph — answer from the LLM only. The knowledge graph had nothing on this, and it's outside the Russia-Ukraine war corpus anyway. From general knowledge: a simple pasta is cook spaghetti in well-salted boiling water until al dente, then toss it with garlic sautéed in olive oil, a splash of pasta water, and grated Parmesan and black pepper. Adjust the garlic, chili flakes, or herbs to taste.",
+  "status": "out_of_scope",
+  "grounded": false,
+  "shape": "explain",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [],
+  "did_you_mean": [],
+  "notes": [
+    "③ question type 'out_of_scope' has no fixed route; it goes to the LLM tool-loop fallback, which isn't built yet"
+  ],
+  "meta": {
+    "question_type": "out_of_scope",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "search": "normal"
+  }
+}

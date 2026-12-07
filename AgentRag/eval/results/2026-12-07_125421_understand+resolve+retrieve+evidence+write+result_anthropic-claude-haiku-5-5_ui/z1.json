@@ -1,0 +1,911 @@
+{
+  "answer": "Volodymyr Oleksandrovych Zelenskyy (born 25 January 1978) is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019 [L1]. The graph links him to 35 places, all shown on the map. The strongest few are Kyiv [1], Washington [2], Paris [3], Zaporizhzhia [4] and Bakhmut [5], and most of the places sit in Ukraine, with Donetsk Oblast (4), Kharkiv Oblast (3), Zaporizhzhia Oblast (1) and Kherson Oblast (1) the named Ukrainian regions in the graph's hierarchy, plus three US places and several others abroad.",
+  "answer_plain": "Volodymyr Oleksandrovych Zelenskyy (born 25 January 1978) is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019. The graph links him to 35 places, all shown on the map. The strongest few are Kyiv, Washington, Paris, Zaporizhzhia and Bakhmut, and most of the places sit in Ukraine, with Donetsk Oblast (4), Kharkiv Oblast (3), Zaporizhzhia Oblast (1) and Kherson Oblast (1) the named Ukrainian regions in the graph's hierarchy, plus three US places and several others abroad.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "list",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Kyiv",
+      "label": "Kyiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5241361,
+          50.4500336
+        ]
+      },
+      "why": "VISITED in 5 records, LOCATED_IN in 2 records; 7 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_4815",
+        "TEXT_35669",
+        "TEXT_35676",
+        "TEXT_73855",
+        "TEXT_79243",
+        "TEXT_18380"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Washington",
+      "label": "Washington",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0363849,
+          38.8950982
+        ]
+      },
+      "why": "VISITED in 4 records; 4 matching paragraphs; 3% of the place's paragraphs",
+      "sources": [
+        "TEXT_82244",
+        "TEXT_7305",
+        "TEXT_82262",
+        "TEXT_7133"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Paris",
+      "label": "Paris",
+      "kind": "suburb",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.320041,
+          48.8588897
+        ]
+      },
+      "why": "VISITED in 2 records; 2 matching paragraphs; 3% of the place's paragraphs",
+      "sources": [
+        "TEXT_86799",
+        "TEXT_87842"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Zaporizhzhia",
+      "label": "Zaporizhzhia",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1182867,
+          47.8507859
+        ]
+      },
+      "why": "VISITED in 2 records; 2 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_78183",
+        "TEXT_79880"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Bakhmut",
+      "label": "Bakhmut",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0020994,
+          48.5894123
+        ]
+      },
+      "why": "VISITED in 2 records; 2 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_17166",
+        "TEXT_78666"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Moscow",
+      "label": "Moscow",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6174782,
+          55.7505412
+        ]
+      },
+      "why": "VISITED in 1 record, LOCATED_IN in 1 record; 2 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_56175",
+        "TEXT_86785"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Kherson",
+      "label": "Kherson",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6143922,
+          46.6401295
+        ]
+      },
+      "why": "VISITED in 2 records; 2 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_28632",
+        "TEXT_39176"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "10 Downing Street",
+      "label": "10 Downing Street",
+      "kind": "office",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276965,
+          51.5034878
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 100% of the place's paragraphs",
+      "sources": [
+        "TEXT_7329"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Chequers",
+      "label": "Chequers",
+      "kind": "building",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7821855,
+          51.7432915
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 100% of the place's paragraphs",
+      "sources": [
+        "TEXT_84468"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Hay–Adams Hotel",
+      "label": "Hay–Adams Hotel",
+      "kind": "tourism",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0368999,
+          38.900504
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 50% of the place's paragraphs",
+      "uncertain": "geocoded as a tourism with importance 0.29",
+      "sources": [
+        "TEXT_7317"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "Roosevelt Room",
+      "label": "Roosevelt Room",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.1090019,
+          40.100827
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 50% of the place's paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_7316"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "Élysée Palace",
+      "label": "Élysée Palace",
+      "kind": "office",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.3160687,
+          48.8703744
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 33% of the place's paragraphs",
+      "sources": [
+        "TEXT_86799"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "Kupiansk-Lyman",
+      "label": "Kupiansk-Lyman",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7062717,
+          49.7908984
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 25% of the place's paragraphs",
+      "sources": [
+        "TEXT_78328"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "Stockholm",
+      "label": "Stockholm",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0710935,
+          59.3251172
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 20% of the place's paragraphs",
+      "sources": [
+        "TEXT_79907"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "Hiroshima",
+      "label": "Hiroshima",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.4517589,
+          34.3917241
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 8% of the place's paragraphs",
+      "sources": [
+        "TEXT_78942"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "Athens",
+      "label": "Athens",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7348324,
+          37.9755648
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 7% of the place's paragraphs",
+      "sources": [
+        "TEXT_79917"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "Berlin",
+      "label": "Berlin",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3951309,
+          52.5173885
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 1% of the place's paragraphs",
+      "sources": [
+        "TEXT_86887"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "Brussels",
+      "label": "Brussels",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.352493,
+          50.8467372
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 1% of the place's paragraphs",
+      "sources": [
+        "TEXT_86838"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "Istanbul",
+      "label": "Istanbul",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9758715,
+          41.006381
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 1% of the place's paragraphs",
+      "sources": [
+        "TEXT_7114"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "Kupiansk",
+      "label": "Kupiansk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6141992,
+          49.7132963
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_75742"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "Avdiivka",
+      "label": "Avdiivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7466719,
+          48.1338824
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_75526"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "Donetsk",
+      "label": "Donetsk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8013407,
+          48.0158753
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_78183"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "Kharkiv",
+      "label": "Kharkiv",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2310146,
+          49.9923181
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_79316"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "Kherson Oblast",
+      "label": "Kherson Oblast",
+      "kind": "state",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.4079326,
+          46.5421715
+        ]
+      },
+      "why": "VISITED in 2 records; 2 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_28632",
+        "TEXT_39176"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "Kharkiv Oblast",
+      "label": "Kharkiv Oblast",
+      "kind": "state",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3788957,
+          49.8299582
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_78328"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "Donbas",
+      "label": "Donbas",
+      "kind": "region",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3480151,
+          48.59687505
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_56153"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "Turkey",
+      "label": "Turkey",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2316631,
+          39.294076
+        ]
+      },
+      "why": "VISITED in 4 records; 4 matching paragraphs; 1% of the place's paragraphs",
+      "sources": [
+        "TEXT_55434",
+        "TEXT_55451",
+        "TEXT_86899",
+        "TEXT_86901"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "UK",
+      "label": "UK",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2765753,
+          54.7023545
+        ]
+      },
+      "why": "VISITED in 4 records; 4 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_54690",
+        "TEXT_7318",
+        "TEXT_84467",
+        "TEXT_84468"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "US",
+      "label": "US",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "why": "VISITED in 4 records; 4 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_54688",
+        "TEXT_26068",
+        "TEXT_86841",
+        "TEXT_86865"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "Ukraine",
+      "label": "Ukraine",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2718321,
+          49.4871968
+        ]
+      },
+      "why": "LOCATED_IN in 2 records; 2 matching paragraphs",
+      "sources": [
+        "TEXT_28784",
+        "TEXT_79233"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "Russia",
+      "label": "Russia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "why": "VISITED in 1 record, LOCATED_IN in 1 record; 2 matching paragraphs",
+      "sources": [
+        "TEXT_74325",
+        "TEXT_86785"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "Oman",
+      "label": "Oman",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.0036901,
+          21.0000287
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 3% of the place's paragraphs",
+      "sources": [
+        "TEXT_86808"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "Netherlands",
+      "label": "Netherlands",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6343227,
+          52.2434979
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_79912"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "Germany",
+      "label": "Germany",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4478313,
+          51.1638175
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_75728"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "Poland",
+      "label": "Poland",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.134422,
+          52.215933
+        ]
+      },
+      "why": "VISITED in 1 record; 1 matching paragraphs; 0% of the place's paragraphs",
+      "sources": [
+        "TEXT_74325"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 12,
+      "places": [
+        1,
+        24,
+        25
+      ],
+      "children": [
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            5,
+            21,
+            22,
+            26
+          ],
+          "children": []
+        },
+        {
+          "id": "Kharkiv Oblast",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            13,
+            20,
+            23
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            4
+          ],
+          "children": []
+        },
+        {
+          "id": "Kherson Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            7
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "(no region in the graph)",
+      "count": 9,
+      "places": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "children": []
+    },
+    {
+      "id": "US",
+      "place_type": "country",
+      "count": 3,
+      "places": [
+        2,
+        10
+      ],
+      "children": [
+        {
+          "id": "Ohio",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            11
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "France",
+      "place_type": "country",
+      "count": 2,
+      "places": [],
+      "children": [
+        {
+          "id": "νῆσος",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            3,
+            12
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "UK",
+      "place_type": "country",
+      "count": 2,
+      "places": [],
+      "children": [
+        {
+          "id": "England",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            8,
+            9
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Moskva",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            6
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Sweden",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        14
+      ],
+      "children": []
+    },
+    {
+      "id": "Japan",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        15
+      ],
+      "children": []
+    },
+    {
+      "id": "Greece",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        16
+      ],
+      "children": []
+    },
+    {
+      "id": "Germany",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        17
+      ],
+      "children": []
+    },
+    {
+      "id": "Belgium",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        18
+      ],
+      "children": []
+    },
+    {
+      "id": "Turkey",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        19
+      ],
+      "children": []
+    }
+  ],
+  "entities": [],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_86767",
+      "article": "Volodymyr Zelenskyy",
+      "spans": [],
+      "date": "25 January 1978, 2019 …"
+    }
+  ],
+  "sources": [
+    "TEXT_86767"
+  ],
+  "map": {
+    "bbox": [
+      -88.54023,
+      37.7396,
+      49.50595,
+      51.60553
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "Which places are linked to Volodymyr Zelenskyy?",
+    "Who attacked Bakhmut?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 35 places found (all go on the map); 10 described to the LLM",
+    "④ list answer: no corpus sentences by design; each place has a data line, and 'tell me about number N' gives the details"
+  ],
+  "meta": {
+    "question_type": "entity_places",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.21,
+    "search": "normal"
+  }
+}

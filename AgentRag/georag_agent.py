@@ -75,6 +75,9 @@ def query(text_prompt: str, geo_location: Optional[dict] = None,
     chat_history  [{"query": "...", "response": <a dict query() returned earlier>}, ...]
     api_key       your OpenRouter key; if left out, OPENROUTER_API_KEY from AgentRag/.env
 
+    When an answer falls short and the corpus has more about the question, the agent digs deeper in the
+    same call: it takes about 10 s and the answer starts "I dug deeper for this answer ..." (P2-82).
+
     Returns the result dict (see AgentRag_README.md). Raises AgentError (or a subclass) with a
     message you can show to the user.
     """
@@ -87,7 +90,8 @@ def query(text_prompt: str, geo_location: Optional[dict] = None,
     llm = agent.get_llm(api_key)
     out = pipeline.run(req.text_prompt, get_graph(), llm, area=area,
                        history=[t.model_dump() for t in req.chat_history],
-                       map_radius_m=geo.radius_m if geo else None)
+                       map_radius_m=geo.radius_m if geo else None,
+                       deep_llm=agent.get_llm(api_key, deep=True))   # when an answer falls short, it digs deeper
     return out["result"].model_dump(mode="json", exclude_none=True)
 
 

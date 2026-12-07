@@ -1,0 +1,66 @@
+{
+  "answer": "The head of the Russian military is General of the Army Valery Vasilyevich Gerasimov, born 8 September 1955, a Russian officer who has been Chief of the General Staff of the Russian Armed Forces and first deputy minister of defense since 2012 [L1]. Passages describe him as chief of the General Staff who set out a novel type of warfare mixing propaganda, demoralization, distraction and political posturing, with social media central, and who suggested a 4:1 ratio of nonmilitary to military measures [S1].",
+  "answer_plain": "The head of the Russian military is General of the Army Valery Vasilyevich Gerasimov, born 8 September 1955, a Russian officer who has been Chief of the General Staff of the Russian Armed Forces and first deputy minister of defense since 2012. Passages describe him as chief of the General Staff who set out a novel type of warfare mixing propaganda, demoralization, distraction and political posturing, with social media central, and who suggested a 4:1 ratio of nonmilitary to military measures.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "fact",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [
+    {
+      "id": "Valery Gerasimov",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_85402",
+      "article": "Valery Gerasimov",
+      "spans": [],
+      "date": "8 September 1955, 2012"
+    },
+    {
+      "id": "S1",
+      "pointer": "TEXT_61170",
+      "article": "Russian information war against Ukraine",
+      "section": "Background",
+      "spans": [
+        [
+          31,
+          90
+        ],
+        [
+          0,
+          16
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "TEXT_85402",
+    "TEXT_61170"
+  ],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "Which places are linked to Valery Gerasimov?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "⑤ dropped follow-ups that name nothing in the material: Which places are linked to General Staff of the Armed Forces of the Russian Federation?"
+  ],
+  "meta": {
+    "question_type": "about",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.01,
+    "search": "normal"
+  }
+}

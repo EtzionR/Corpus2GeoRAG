@@ -3,7 +3,18 @@
 Found while running `ui/app.py` against the agent (2026-10-29, updated 2026-10-31). We changed
 nothing in `ui/`; each item says what we saw and the change we suggest.
 
-## New: the graph with dates (2026-11-20)
+## New: a new model, and the agent digs deeper (2026-12-07)
+
+1. **The agent runs on Claude Haiku 5.5:** OpenRouter dropped Gemini 2.5 Flash, so the app failed.
+   Same fields, same speed (2–11 s), about 0.12 cents a question. Nothing to change on your side.
+2. **It digs deeper by itself.** When an answer says the corpus doesn't answer the question and the
+   corpus has more about its subjects, the agent reads much more of it and answers again with a
+   stronger model, in the same call. The answer starts "I dug deeper for this answer, reading more of
+   the corpus about …". Nothing to change on your side: it's rare (3 of our 37 everyday questions),
+   and such a call takes about 10–11 s, inside your 45 s timeout. More in
+   [CONNECT_UI.md](CONNECT_UI.md), section 8.
+
+## The graph with dates (2026-11-20)
 
 We changed nothing in `ui/`, and nothing in it has to change: the result has the same fields, and
 your new features (sector cards, citation links, battle popups, the avatar) work against it. What's

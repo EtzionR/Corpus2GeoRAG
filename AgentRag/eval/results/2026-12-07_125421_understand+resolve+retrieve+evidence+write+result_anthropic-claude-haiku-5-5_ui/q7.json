@@ -1,0 +1,1331 @@
+{
+  "answer": "The siege of Mariupol began on 24 February 2022, as part of the Russian invasion of Ukraine, and lasted until 20 May. It was fighting between the Russian Armed Forces (alongside the Donetsk People's Republic People's Militia) and the Ukrainian Armed Forces for control of the city of Mariupol in southeastern Ukraine, and it ended in a victory for Russia and the DPR [L1]. The material found 52 places connected to it; the strongest are Mariupol [1], the city itself with 83 matching paragraphs, and Azovstal [2], the Iron and Steel Works where the last Ukrainian troops surrendered on 20 May 2022 [L1]. Most of the places sit in Ukraine, with 16 in Donetsk Oblast, so the map centres on the Donbas and the Azov coast, with further places in Russia and elsewhere.",
+  "answer_plain": "The siege of Mariupol began on 24 February 2022, as part of the Russian invasion of Ukraine, and lasted until 20 May. It was fighting between the Russian Armed Forces (alongside the Donetsk People's Republic People's Militia) and the Ukrainian Armed Forces for control of the city of Mariupol in southeastern Ukraine, and it ended in a victory for Russia and the DPR. The material found 52 places connected to it; the strongest are Mariupol, the city itself with 83 matching paragraphs, and Azovstal, the Iron and Steel Works where the last Ukrainian troops surrendered on 20 May 2022. Most of the places sit in Ukraine, with 16 in Donetsk Oblast, so the map centres on the Donbas and the Azov coast, with further places in Russia and elsewhere.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "list",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Mariupol",
+      "label": "Mariupol",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5499621,
+          47.0957648
+        ]
+      },
+      "why": "83 matching paragraphs",
+      "sources": [
+        "TEXT_67123",
+        "TEXT_67124",
+        "TEXT_67125",
+        "TEXT_67127",
+        "TEXT_67128",
+        "TEXT_67130",
+        "TEXT_67131",
+        "TEXT_67132",
+        "TEXT_67133",
+        "TEXT_67134"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Azovstal",
+      "label": "Azovstal",
+      "kind": "man_made",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5991312,
+          47.106171
+        ]
+      },
+      "why": "21 matching paragraphs",
+      "sources": [
+        "TEXT_67128",
+        "TEXT_67158",
+        "TEXT_67161",
+        "TEXT_67167",
+        "TEXT_67168",
+        "TEXT_67170",
+        "TEXT_67175",
+        "TEXT_67177",
+        "TEXT_67178",
+        "TEXT_67179"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Donetsk People's Republic",
+      "label": "Donetsk People's Republic",
+      "kind": "amenity",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8003465,
+          48.0089299
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.39",
+      "sources": [
+        "TEXT_67123",
+        "TEXT_67184",
+        "TEXT_67190",
+        "TEXT_67248"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Sartana",
+      "label": "Sartana",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6952892,
+          47.1701321
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_67138",
+        "TEXT_67144",
+        "TEXT_67215"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Illich",
+      "label": "Illich",
+      "kind": "shop",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7545657,
+          48.0721453
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "uncertain": "geocoded as a shop with importance 0.00",
+      "sources": [
+        "TEXT_67128",
+        "TEXT_67168",
+        "TEXT_67172"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Kyiv",
+      "label": "Kyiv",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5241361,
+          50.4500336
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_67140",
+        "TEXT_67181"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Moscow",
+      "label": "Moscow",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6174782,
+          55.7505412
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_67179",
+        "TEXT_67253"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "Volnovakha",
+      "label": "Volnovakha",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4934079,
+          47.6014517
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_67141",
+        "TEXT_67215"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Novoazovsk",
+      "label": "Novoazovsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0830911,
+          47.1138718
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_67130",
+        "TEXT_67187"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Primorsky District",
+      "label": "Primorsky District",
+      "kind": "administrative",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.194757,
+          60.02342
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_67175",
+        "TEXT_67178"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "Donetsk",
+      "label": "Donetsk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8013407,
+          48.0158753
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67177"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "Odesa",
+      "label": "Odesa",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7322878,
+          46.4843023
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67163"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "Zaporizhzhia",
+      "label": "Zaporizhzhia",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1182867,
+          47.8507859
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67146"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "Sumy",
+      "label": "Sumy",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8027723,
+          50.9119775
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67221"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "Vodiane",
+      "label": "Vodiane",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2511582,
+          48.0670233
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67144"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "Shyrokyne",
+      "label": "Shyrokyne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.81769,
+          47.09822
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67131"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "Pavlopil",
+      "label": "Pavlopil",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.779287,
+          47.2652488
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67137"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "Feodosia",
+      "label": "Feodosia",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3753628,
+          45.033669
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67173"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "Aleppo",
+      "label": "Aleppo",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.1637253,
+          36.19924
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67253"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "Buhas",
+      "label": "Buhas",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5647994,
+          47.637962
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67138"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "Kalmiuskyi District",
+      "label": "Kalmiuskyi District",
+      "kind": "borough",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5655191,
+          47.1280324
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67165"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "Tyumen",
+      "label": "Tyumen",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.542274,
+          57.153534
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67155"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "M14",
+      "label": "M14",
+      "kind": "railway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7455408,
+          35.674555
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67186"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "Azovstal plant",
+      "label": "Azovstal plant",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6277127,
+          47.1031448
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_67176"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "Port of Mariupol",
+      "label": "Port of Mariupol",
+      "kind": "industrial",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4925891,
+          47.0809101
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67190"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "Vynohradne",
+      "label": "Vynohradne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.85598,
+          48.6066
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67144"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "Cheremushky",
+      "label": "Cheremushky",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.839951,
+          49.038849
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67208"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "Mangush",
+      "label": "Mangush",
+      "kind": "aeroway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3051742,
+          47.0743672
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67216"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "Suleiman Mosque",
+      "label": "Suleiman Mosque",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1296427,
+          32.1320575
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_67153"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "Neptune swimming pool",
+      "label": "Neptune swimming pool",
+      "kind": "leisure",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.669431,
+          36.1739032
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67157"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "Illich steel",
+      "label": "Illich steel",
+      "kind": "man_made",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5535212,
+          47.1788641
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67170"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "Flotskaya street",
+      "label": "Flotskaya street",
+      "kind": "residential",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1055533,
+          45.0860395
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67175"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "Vinogradne",
+      "label": "Vinogradne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.452089,
+          48.69278
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67216"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "Maternity Hospital",
+      "label": "Maternity Hospital",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3986847,
+          31.1594215
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_67223"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "Donetsk Oblast",
+      "label": "Donetsk Oblast",
+      "kind": "state",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7809825,
+          47.9212914
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_67124",
+        "TEXT_67128",
+        "TEXT_67139",
+        "TEXT_67157",
+        "TEXT_67233"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "Donbas",
+      "label": "Donbas",
+      "kind": "region",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3480151,
+          48.59687505
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_67130",
+        "TEXT_67180",
+        "TEXT_67197"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "Crimea",
+      "label": "Crimea",
+      "kind": "peninsula",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.2008188,
+          45.2835044
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_67129",
+        "TEXT_67177"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "Chechnya",
+      "label": "Chechnya",
+      "kind": "state",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.7,
+          43.4
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67155"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "Rostov-on-Don",
+      "label": "Rostov-on-Don",
+      "kind": "county",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7249086,
+          47.2610441
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67244"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "Russia",
+      "label": "Russia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "why": "38 matching paragraphs",
+      "sources": [
+        "TEXT_67123",
+        "TEXT_67124",
+        "TEXT_67125",
+        "TEXT_67126",
+        "TEXT_67129",
+        "TEXT_67147",
+        "TEXT_67150",
+        "TEXT_67159",
+        "TEXT_67160",
+        "TEXT_67162"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "Ukraine",
+      "label": "Ukraine",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2718321,
+          49.4871968
+        ]
+      },
+      "why": "27 matching paragraphs",
+      "sources": [
+        "TEXT_67123",
+        "TEXT_67124",
+        "TEXT_67126",
+        "TEXT_67128",
+        "TEXT_67129",
+        "TEXT_67132",
+        "TEXT_67133",
+        "TEXT_67152",
+        "TEXT_67161",
+        "TEXT_67172"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "UK",
+      "label": "UK",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2765753,
+          54.7023545
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_67177",
+        "TEXT_67223",
+        "TEXT_67229",
+        "TEXT_67240",
+        "TEXT_67249"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "Sea of Azov",
+      "label": "Sea of Azov",
+      "kind": "sea",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.7357066,
+          46.196729
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_67128",
+        "TEXT_67129",
+        "TEXT_67132",
+        "TEXT_67137"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "US",
+      "label": "US",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_67137",
+        "TEXT_67217",
+        "TEXT_67225"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "Syria",
+      "label": "Syria",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.0494106,
+          34.6401861
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67253"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "Black Sea",
+      "label": "Black Sea",
+      "kind": "sea",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.9938077,
+          43.872824
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67132"
+      ]
+    },
+    {
+      "number": 47,
+      "id": "Europe",
+      "label": "Europe",
+      "kind": "continent",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0,
+          51.0
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67225"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "Turkey",
+      "label": "Turkey",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2316631,
+          39.294076
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67194"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "Kerch Strait",
+      "label": "Kerch Strait",
+      "kind": "strait",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5492396,
+          45.2810409
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67132"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "Greece",
+      "label": "Greece",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9877132,
+          38.9953683
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67138"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "Malta",
+      "label": "Malta",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3951627,
+          35.9311442
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67167"
+      ]
+    },
+    {
+      "number": 52,
+      "id": "Dominica",
+      "label": "Dominica",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.3653618,
+          15.4113138
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_67167"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 28,
+      "places": [
+        6,
+        35,
+        49
+      ],
+      "children": [
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 16,
+          "places": [
+            1,
+            2,
+            3,
+            4,
+            8,
+            9,
+            11,
+            16,
+            17,
+            20,
+            21,
+            24,
+            25,
+            28,
+            31,
+            36
+          ],
+          "children": []
+        },
+        {
+          "id": "Autonomous Republic of Crimea",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            18,
+            37
+          ],
+          "children": []
+        },
+        {
+          "id": "Odesa Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            12
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            13
+          ],
+          "children": []
+        },
+        {
+          "id": "Sumy Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            14
+          ],
+          "children": []
+        },
+        {
+          "id": "Dnipropetrovsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            15
+          ],
+          "children": []
+        },
+        {
+          "id": "Ternopil Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            26
+          ],
+          "children": []
+        },
+        {
+          "id": "Poltava Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            27
+          ],
+          "children": []
+        },
+        {
+          "id": "Vinnytsia Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            33
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "(no region in the graph)",
+      "count": 11,
+      "places": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        50,
+        51,
+        52
+      ],
+      "children": []
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 6,
+      "places": [
+        38
+      ],
+      "children": [
+        {
+          "id": "Moskva",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            7
+          ],
+          "children": []
+        },
+        {
+          "id": "Leningrad",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            10
+          ],
+          "children": []
+        },
+        {
+          "id": "Tyumen Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            22
+          ],
+          "children": []
+        },
+        {
+          "id": "Krasnodar Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            32
+          ],
+          "children": []
+        },
+        {
+          "id": "Rostov Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            39
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Austria",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Lower Austria",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            5
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Syria",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Aleppo Governorate",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            19
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Japan",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        23
+      ],
+      "children": []
+    },
+    {
+      "id": "Libya",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        29
+      ],
+      "children": []
+    },
+    {
+      "id": "US",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Missouri",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            30
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "China",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        34
+      ],
+      "children": []
+    },
+    {
+      "id": "Germany",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        47
+      ],
+      "children": []
+    }
+  ],
+  "entities": [],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_67123",
+      "article": "Siege of Mariupol",
+      "spans": [],
+      "date": "24 February 2022, 20 May 2022"
+    }
+  ],
+  "sources": [
+    "TEXT_67123"
+  ],
+  "map": {
+    "bbox": [
+      37.52492,
+      47.00445,
+      37.82538,
+      48.10025
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "What happened in Azovstal?",
+    "Which places are linked to Donetsk People's Republic?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 52 places found (all go on the map); 10 described to the LLM",
+    "④ list answer: no corpus sentences by design; each place has a data line, and 'tell me about number N' gives the details"
+  ],
+  "meta": {
+    "question_type": "event_places",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 1,
+    "cost_usd": 0.0,
+    "seconds": 0.19,
+    "search": "normal"
+  }
+}

@@ -129,7 +129,8 @@ A real run (Gemini 2.5 Flash, 2.2 s; the outline is shortened here):
 }
 ```
 
-A question takes 1–6 s with Gemini 2.5 Flash in our tests, plus the graph load on the first call.
+A question takes 2–11 s with Claude Haiku 5.5 in our tests (4–5 s on average), plus the graph load on
+the first call. (The run above is from Gemini 2.5 Flash, which OpenRouter has since dropped.)
 Free models are usually slower and rate-limited.
 
 ### 4. Run the tests
@@ -147,13 +148,18 @@ agent expects (it's skipped if the file is missing).
 `eval/run.py` runs the real flow on the project's test questions with your key and writes to
 `eval/results/`: a table, a step-by-step trace (`_trace.md`), and a `_ui` folder with each
 question's result exactly as `query()` returns it (`python eval/run.py --help`). It has a cost cap;
-ten questions on Gemini 2.5 Flash cost about $0.02.
+the 37 project and variant questions cost about $0.05 on Claude Haiku 5.5, plus about 3 cents for each
+one the agent digs deeper into; the `all` set (82, with the hard questions of the `deeper` and
+`deeper_new` sets, which dig deeper on Claude Sonnet 5.5) about $0.80.
 
 **On the model:** `MODEL` is a hardcoded constant in `agent.py`, never read from `.env` or from the
 caller. This is intentional: changing it is a deliberate, reviewed code change, not a per-person
-setting. Today it's Gemini 2.5 Flash (`google/gemini-2.5-flash`): 2–3 s an answer and about 0.15
+setting. Today it's Claude Haiku 5.5 (`anthropic/claude-haiku-5.5`): 4–5 s an answer and about 0.12
 cents a question, so your OpenRouter key needs a little credit (a few dollars lasts thousands of
-questions). Without credit, OpenRouter falls back to its free router: slower, and answers vary.
+questions). Without credit, or if OpenRouter drops the model (as it dropped Gemini 2.5 Flash in
+December 2026, see DECISIONS_LOG P2-81), each call falls back to OpenRouter's free router: slower,
+and answers vary. `DEEP_MODEL` (Claude Sonnet 5.5) writes only the deeper answers, when a first
+answer falls short ([dig deeper](#dig-deeper)).
 
 ## Interface
 
@@ -184,7 +190,7 @@ Input rules (breaking one raises `InvalidRequestError` naming the field):
 | `answer_plain` | The same answer without the marks, for showing it plain. |
 | `status` | `answered`; `no_data` (nothing in the graph); `out_of_scope` (not about the corpus); `llm_failed` (the write call failed: the places are still there; retry). |
 | `grounded` | `false` when the graph had nothing: the answer then starts with "No data from the graph — answer from the LLM only." |
-| `shape` | How the answer is written: `list` (more than 10 places: the strongest few and the regions), `fact` (where is / who is), `drilldown` (one person at one place), `explain` (a short result described place by place, a question about something, or a request for detail). |
+| `shape` | How the answer is written: `list` (more than 10 places: the strongest few and the regions), `fact` (where is / who is), `drilldown` (one person at one place), `explain` (a short result described place by place, a question about something, or a request for detail), `deeper` (a dig-deeper answer). |
 | `geo_locations` | **Every place found**, strongest first, numbered as the answer cites them. Big lists can hold hundreds (500 for "places connected to Zelenskyy"). |
 | `regions` | For lists: country → oblast tree, each with `count` (places inside) and `places` (numbers directly in it). Empty for short answers. |
 | `entities` | People and organizations involved (id, `PER`/`ORG`, role relative to the question, record count). |
@@ -194,7 +200,7 @@ Input rules (breaking one raises `InvalidRequestError` naming the field):
 | `follow_ups` | Up to 3 suggested next questions, ready to send as typed. |
 | `did_you_mean` | Other graph entries the question's names could have meant. |
 | `notes` | What each step noticed (prefixed ①–⑤), e.g. "Kyiv is inside: Ukraine", "the map point may be wrong". For debugging and transparency. |
-| `meta` | Question type (`date` for "What happened on 24 February 2022?"), model, number of LLM calls, cost in USD, seconds. |
+| `meta` | Question type (`date` for "What happened on 24 February 2022?"), model, number of LLM calls, cost in USD, seconds, and `search`: `deeper` for a dig-deeper answer, else `normal`. |
 
 Each entry of `geo_locations`:
 
@@ -228,6 +234,28 @@ paragraph), or show `answer_plain` instead.
 Send previous results back in `chat_history`. "Tell me about number 13" then means place 13 of
 the previous result, including places on the map that the answer didn't discuss. "What about
 Soledar?" or "Tell me about Zelenskyy in the White House" work as well.
+
+### Dig deeper
+
+Some answers are in the corpus but spread over a long article: "Who commanded the defence of
+Mariupol?" reads 600 words chosen by the graph's links, and may answer that the passages don't name
+the commander. A **deeper search** reads whole paragraphs, up to 4,000 words: what the first answer
+read, the best of the main event article ("Siege of Mariupol", "Snake Island campaign"), and the
+best of the subjects' articles and of paragraphs elsewhere that name a subject with the question's
+words. It writes the answer with `DEEP_MODEL`. Citations are checked as in any answer (`deep.py`,
+P2-82).
+
+- **Automatic, with a notice.** When an answer about the war says its material doesn't answer the
+  question (the writer marks it `partly` or `no` **and** says what the passages don't say), and the
+  corpus has more about its subjects, the agent digs deeper in the same call. The answer starts "I
+  dug deeper for this answer, reading more of the corpus about …". It's rare: 3 of the 37 everyday
+  test questions. Never for lists, "where" questions or questions outside the corpus. Such a call
+  takes about 10–11 s in all (a normal one 2–5 s).
+- **Typing** "dig deeper" or "try harder" (with the chat history), or "Dig deeper: <a question>",
+  digs into the previous question, for one the automatic check passed over. After a deeper answer,
+  or a question outside the corpus, it gets a short reply with no LLM call.
+- **Cost:** a deeper answer costs about 3 cents (the first answer 0.12): it runs only when the first
+  answer falls short, reads at most 4,000 words, and never digs twice into one question.
 
 ### Dates (the graph with dates)
 
@@ -283,9 +311,10 @@ evidence.py       ④ evidence            writer.py     ⑤ write
 result.py         ⑥ result              schema.py     the input and output contract
 graph_index.py    loads the graph and builds the name indexes
 dates.py          the question's time words as a calendar range; each passage's date
+deep.py           dig deeper: when to dig, what it reads, the deeper answer
 geo.py            distances, point-in-polygon, WKT, outline simplification (plain Python)
 llm_calls.py      every LLM call, with its model, tokens, cost and time
-agent.py          MODEL, get_llm() and the error classes
+agent.py          MODEL, DEEP_MODEL, get_llm() and the error classes
 eval/             the test harness: questions, runs, reports
 tests/            pytest
 launch.py         what RUN_GEORAG.bat runs: Python environment, key, graph check, starts ui/

@@ -8,13 +8,14 @@ data. A plan is built in one of three ways, tried in order:
                          dies here
 The reasons behind each rule are in DECISIONS_LOG.md (P2-7, P2-21 to P2-25).
 """
+import json
 import logging
 import re
-from typing import Literal, Optional
+from typing import Literal, Optional, get_origin
 
 import openai
 from langchain_core.exceptions import OutputParserException
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import BaseModel, Field, ValidationError, ValidationInfo, field_validator
 
 from dates import Period, parse_period
 from llm_calls import LLMCall, structured_call
@@ -79,7 +80,41 @@ _GENERIC_KEYWORDS = {"happened", "happen", "happens", "happening", "event", "eve
 
 # --- The plan --------------------------------------------------------------------------------
 
-class EntityMention(BaseModel):
+def _unquote(value):
+    """'"locations"' -> 'locations'. Claude Haiku 5.5 sometimes writes a value as a JSON string inside
+    the string; the fixed-choice fields would then reject the whole plan (P2-81)."""
+    if isinstance(value, str):
+        value = value.strip()
+        while len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+            value = value[1:-1].strip()
+        return value
+    if isinstance(value, list):
+        return [_unquote(v) for v in value]
+    return value
+
+
+class _Tolerant(BaseModel):
+    """What the LLM fills in: stray quotes around a value are removed before the checks, and a list written
+    as text ('["short_text"]') is read as the list, or as its one value for a field that takes one value."""
+
+    @field_validator("*", mode="before")
+    @classmethod
+    def _strip_stray_quotes(cls, value, info: ValidationInfo):
+        value = _unquote(value)
+        if isinstance(value, str) and value.startswith("[") and value.endswith("]"):
+            try:
+                items = json.loads(value)
+            except ValueError:
+                return value
+            if isinstance(items, list):
+                if get_origin(cls.model_fields[info.field_name].annotation) is list:
+                    return _unquote(items)
+                if len(items) == 1:
+                    return _unquote(items[0])
+        return value
+
+
+class EntityMention(_Tolerant):
     text: str = Field(description="The name exactly as the user wrote it.")
     name: str = Field(description="The name in its common English Wikipedia spelling "
                                   "(e.g. 'Kharkov' -> 'Kharkiv', 'Zelensky' -> 'Volodymyr Zelenskyy').")
@@ -87,12 +122,12 @@ class EntityMention(BaseModel):
         default="UNKNOWN", description="PER person, ORG organization, LOC place, EVENT battle/attack/siege.")
 
 
-class ConceptCandidate(BaseModel):
+class ConceptCandidate(_Tolerant):
     name: str
     kind: Literal["ORG", "LOC"]
 
 
-class Concept(BaseModel):
+class Concept(_Tolerant):
     text: str = Field(description="A thing the question refers to without naming it, "
                                   "e.g. 'the Russian military', 'the Ukrainian government'.")
     candidates: list[ConceptCandidate] = Field(
@@ -100,6 +135,19 @@ class Concept(BaseModel):
         description="Names of ORGANIZATIONS or PLACES that could stand for it in a Wikipedia-based "
                     "graph, e.g. 'General Staff', 'Ministry of Defence'. Never a person, and never "
                     "the answer to the question.")
+
+    @field_validator("candidates", mode="before")
+    @classmethod
+    def _keep_organizations_and_places(cls, value):
+        """A candidate of another kind (an event, a person) is dropped, not the whole plan (P2-81)."""
+        if not isinstance(value, list):
+            return value
+        kept = []
+        for candidate in value:
+            kind = candidate.get("kind") if isinstance(candidate, dict) else getattr(candidate, "kind", None)
+            if _unquote(kind) in ("ORG", "LOC"):
+                kept.append(candidate)
+        return kept
 
 
 class Area(BaseModel):
@@ -139,7 +187,7 @@ class QueryPlan(BaseModel):
 
 # --- What the LLM fills in -------------------------------------------------------------------
 
-class PlanDraft(BaseModel):
+class PlanDraft(_Tolerant):
     type: QuestionType
     entities: list[EntityMention] = Field(default_factory=list,
         description="Every named person, organization, place or event in the question.")

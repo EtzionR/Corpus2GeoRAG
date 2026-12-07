@@ -1,0 +1,1541 @@
+{
+  "answer": "Kharkiv [1] is the city where most of the drone attacks in 2024 were recorded, and the material also names several districts inside it. The strongest few places are Kharkiv [1], Haharina [2], Kyivskyi [3], Slobidskyi [4], and Kholodnohirskyi [5]; the region overview shows these concentrate in the city itself. Most of the passages that carry 2024 dates are about Kharkiv as a whole, not the districts.\n\nKharkiv [1] itself dominates the 2024 record. In early 2024, a Russian strike on 2 January hit Kyiv and Kharkiv, and Russia launched a wave of 35 Shahed-136/131 drones [S13]. In February, airstrikes were reported in Kharkiv during a wave of missile and drone attacks [S30]. On 22 March, Kharkiv was among the cities hit in a combined missile and drone attack [S9]. On 6 April, Ukrainian authorities said Russian missile attacks killed seven people and wounded a dozen, and Kharkiv police said drones were used during the rescue operations [S12]. In April, four people were killed and twelve injured in overnight Russian drone strikes on Kharkiv [S42]. In May, Russian strikes on 19 and 23 May killed people in and around Kharkiv [S10]. On 13 December, a Shahed-136 drone struck the roof of a five-storey block of flats in Kharkiv [S24]. The material does not give separate district-level counts for these 2024 events.\n\nHaharina [2] appears only in a December 2024 passage about the Battle of Chasiv Yar, where Ukrainian forces advanced through Haharina and Parkova streets and drone use was hampered by winter weather [S2]. This is a street-level reference and does not describe a drone attack in Kharkiv. The graph's link to Kharkiv is therefore weak.\n\nKyivskyi [3] and Kholodnohirskyi [5] are Kharkiv city districts. A February 2025 passage reports nine Russian drone strikes in the Kyivskyi, Shevchenkivskyi and Kholodnohirskyi districts, which damaged a medical facility and injured seven people [S3]. These dates fall in 2025, not 2024. Kyivskyi [3] also appears in a September 2026 passage about FPV drone attacks [S7], outside the period asked.\n\nSlobidskyi [4] is named in a 2025 passage: on 11 June 2025, drones hit buildings and public facilities, and Slobidskyi and Osnovianskyi were among the main affected areas [S4]. Those events are also in 2025, so the material gives no 2024 attack for Slobidskyi.\n\nOsnovianskyi [6] and Heroiv Pratsi Street [7] are the weakest matches. Osnovianskyi [6] is mentioned in the same June 2025 passage [S4], which is outside 2024. Heroiv Pratsi Street [7] appears in a May 2026 passage about Kostiantynivka, where drones were present during evacuations [S5]. The graph's point for both may be wrong, since they were geocoded as roads, and neither is a 2024 Kharkiv attack.",
+  "answer_plain": "Kharkiv is the city where most of the drone attacks in 2024 were recorded, and the material also names several districts inside it. The strongest few places are Kharkiv, Haharina, Kyivskyi, Slobidskyi, and Kholodnohirskyi; the region overview shows these concentrate in the city itself. Most of the passages that carry 2024 dates are about Kharkiv as a whole, not the districts.\n\nKharkiv itself dominates the 2024 record. In early 2024, a Russian strike on 2 January hit Kyiv and Kharkiv, and Russia launched a wave of 35 Shahed-136/131 drones. In February, airstrikes were reported in Kharkiv during a wave of missile and drone attacks. On 22 March, Kharkiv was among the cities hit in a combined missile and drone attack. On 6 April, Ukrainian authorities said Russian missile attacks killed seven people and wounded a dozen, and Kharkiv police said drones were used during the rescue operations. In April, four people were killed and twelve injured in overnight Russian drone strikes on Kharkiv. In May, Russian strikes on 19 and 23 May killed people in and around Kharkiv. On 13 December, a Shahed-136 drone struck the roof of a five-storey block of flats in Kharkiv. The material does not give separate district-level counts for these 2024 events.\n\nHaharina appears only in a December 2024 passage about the Battle of Chasiv Yar, where Ukrainian forces advanced through Haharina and Parkova streets and drone use was hampered by winter weather. This is a street-level reference and does not describe a drone attack in Kharkiv. The graph's link to Kharkiv is therefore weak.\n\nKyivskyi and Kholodnohirskyi are Kharkiv city districts. A February 2025 passage reports nine Russian drone strikes in the Kyivskyi, Shevchenkivskyi and Kholodnohirskyi districts, which damaged a medical facility and injured seven people. These dates fall in 2025, not 2024. Kyivskyi also appears in a September 2026 passage about FPV drone attacks, outside the period asked.\n\nSlobidskyi is named in a 2025 passage: on 11 June 2025, drones hit buildings and public facilities, and Slobidskyi and Osnovianskyi were among the main affected areas. Those events are also in 2025, so the material gives no 2024 attack for Slobidskyi.\n\nOsnovianskyi and Heroiv Pratsi Street are the weakest matches. Osnovianskyi is mentioned in the same June 2025 passage, which is outside 2024. Heroiv Pratsi Street appears in a May 2026 passage about Kostiantynivka, where drones were present during evacuations. The graph's point for both may be wrong, since they were geocoded as roads, and neither is a 2024 Kharkiv attack.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "explain",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Kharkiv",
+      "label": "Kharkiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2310146,
+          49.9923181
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.10555,
+              49.983
+            ],
+            [
+              36.11411,
+              49.98175
+            ],
+            [
+              36.11399,
+              49.97903
+            ],
+            [
+              36.11502,
+              49.97654
+            ],
+            [
+              36.1183,
+              49.97704
+            ],
+            [
+              36.1188,
+              49.974
+            ],
+            [
+              36.11979,
+              49.97356
+            ],
+            [
+              36.12722,
+              49.97378
+            ],
+            [
+              36.12929,
+              49.96621
+            ],
+            [
+              36.12585,
+              49.96298
+            ],
+            [
+              36.1289,
+              49.9615
+            ],
+            [
+              36.12874,
+              49.95891
+            ],
+            [
+              36.13464,
+              49.95827
+            ],
+            [
+              36.12859,
+              49.95837
+            ],
+            [
+              36.12796,
+              49.95678
+            ],
+            [
+              36.12873,
+              49.95367
+            ],
+            [
+              36.12761,
+              49.95355
+            ],
+            [
+              36.12752,
+              49.95262
+            ],
+            [
+              36.13088,
+              49.95197
+            ],
+            [
+              36.13192,
+              49.95086
+            ],
+            [
+              36.13137,
+              49.95021
+            ],
+            [
+              36.13219,
+              49.94959
+            ],
+            [
+              36.13066,
+              49.94757
+            ],
+            [
+              36.13251,
+              49.94081
+            ],
+            [
+              36.13472,
+              49.94025
+            ],
+            [
+              36.12993,
+              49.92572
+            ],
+            [
+              36.13019,
+              49.92286
+            ],
+            [
+              36.13102,
+              49.92229
+            ],
+            [
+              36.13905,
+              49.92417
+            ],
+            [
+              36.13966,
+              49.92304
+            ],
+            [
+              36.14168,
+              49.92302
+            ],
+            [
+              36.1447,
+              49.92522
+            ],
+            [
+              36.14842,
+              49.92379
+            ],
+            [
+              36.14934,
+              49.9242
+            ],
+            [
+              36.1473,
+              49.92698
+            ],
+            [
+              36.14952,
+              49.92875
+            ],
+            [
+              36.15734,
+              49.92795
+            ],
+            [
+              36.15734,
+              49.92595
+            ],
+            [
+              36.159,
+              49.92666
+            ],
+            [
+              36.15854,
+              49.92719
+            ],
+            [
+              36.15982,
+              49.92786
+            ],
+            [
+              36.15939,
+              49.92882
+            ],
+            [
+              36.16012,
+              49.92943
+            ],
+            [
+              36.16201,
+              49.9295
+            ],
+            [
+              36.17054,
+              49.92768
+            ],
+            [
+              36.17009,
+              49.9255
+            ],
+            [
+              36.16576,
+              49.92218
+            ],
+            [
+              36.16446,
+              49.92021
+            ],
+            [
+              36.16318,
+              49.92026
+            ],
+            [
+              36.1632,
+              49.91757
+            ],
+            [
+              36.1651,
+              49.91698
+            ],
+            [
+              36.17115,
+              49.91791
+            ],
+            [
+              36.17579,
+              49.92103
+            ],
+            [
+              36.18454,
+              49.92093
+            ],
+            [
+              36.18439,
+              49.9201
+            ],
+            [
+              36.19133,
+              49.92118
+            ],
+            [
+              36.19882,
+              49.92016
+            ],
+            [
+              36.2041,
+              49.91562
+            ],
+            [
+              36.2041,
+              49.9145
+            ],
+            [
+              36.20515,
+              49.91411
+            ],
+            [
+              36.20508,
+              49.91225
+            ],
+            [
+              36.2127,
+              49.91179
+            ],
+            [
+              36.21792,
+              49.90716
+            ],
+            [
+              36.21569,
+              49.90482
+            ],
+            [
+              36.21457,
+              49.90251
+            ],
+            [
+              36.21483,
+              49.90084
+            ],
+            [
+              36.21245,
+              49.89967
+            ],
+            [
+              36.21216,
+              49.89106
+            ],
+            [
+              36.21353,
+              49.89086
+            ],
+            [
+              36.21575,
+              49.88887
+            ],
+            [
+              36.21822,
+              49.88876
+            ],
+            [
+              36.22452,
+              49.88572
+            ],
+            [
+              36.23135,
+              49.88977
+            ],
+            [
+              36.23551,
+              49.89037
+            ],
+            [
+              36.23764,
+              49.88682
+            ],
+            [
+              36.23855,
+              49.88263
+            ],
+            [
+              36.2424,
+              49.87921
+            ],
+            [
+              36.24536,
+              49.87962
+            ],
+            [
+              36.2457,
+              49.87864
+            ],
+            [
+              36.2491,
+              49.87848
+            ],
+            [
+              36.24902,
+              49.88048
+            ],
+            [
+              36.24996,
+              49.88062
+            ],
+            [
+              36.25049,
+              49.88217
+            ],
+            [
+              36.25737,
+              49.88303
+            ],
+            [
+              36.25826,
+              49.8821
+            ],
+            [
+              36.26048,
+              49.88321
+            ],
+            [
+              36.25877,
+              49.88386
+            ],
+            [
+              36.26101,
+              49.88582
+            ],
+            [
+              36.26783,
+              49.88676
+            ],
+            [
+              36.27131,
+              49.88558
+            ],
+            [
+              36.27645,
+              49.88185
+            ],
+            [
+              36.28276,
+              49.88231
+            ],
+            [
+              36.28422,
+              49.88163
+            ],
+            [
+              36.29153,
+              49.88358
+            ],
+            [
+              36.29954,
+              49.88208
+            ],
+            [
+              36.29981,
+              49.8829
+            ],
+            [
+              36.29704,
+              49.88339
+            ],
+            [
+              36.29053,
+              49.88665
+            ],
+            [
+              36.2779,
+              49.91148
+            ],
+            [
+              36.28506,
+              49.91268
+            ],
+            [
+              36.28805,
+              49.91224
+            ],
+            [
+              36.29,
+              49.91905
+            ],
+            [
+              36.29478,
+              49.92146
+            ],
+            [
+              36.31019,
+              49.9243
+            ],
+            [
+              36.30934,
+              49.92269
+            ],
+            [
+              36.31285,
+              49.92138
+            ],
+            [
+              36.31357,
+              49.92331
+            ],
+            [
+              36.31783,
+              49.92368
+            ],
+            [
+              36.31903,
+              49.92512
+            ],
+            [
+              36.32101,
+              49.92511
+            ],
+            [
+              36.3241,
+              49.92263
+            ],
+            [
+              36.33707,
+              49.91777
+            ],
+            [
+              36.34595,
+              49.92587
+            ],
+            [
+              36.35552,
+              49.93031
+            ],
+            [
+              36.35757,
+              49.93269
+            ],
+            [
+              36.36099,
+              49.93161
+            ],
+            [
+              36.36925,
+              49.92635
+            ],
+            [
+              36.37147,
+              49.92615
+            ],
+            [
+              36.37176,
+              49.92271
+            ],
+            [
+              36.37312,
+              49.92059
+            ],
+            [
+              36.37995,
+              49.91617
+            ],
+            [
+              36.37521,
+              49.91315
+            ],
+            [
+              36.38042,
+              49.90854
+            ],
+            [
+              36.38345,
+              49.90886
+            ],
+            [
+              36.38479,
+              49.90819
+            ],
+            [
+              36.38808,
+              49.90901
+            ],
+            [
+              36.39345,
+              49.90754
+            ],
+            [
+              36.39429,
+              49.90588
+            ],
+            [
+              36.38754,
+              49.90154
+            ],
+            [
+              36.39205,
+              49.89877
+            ],
+            [
+              36.39875,
+              49.9031
+            ],
+            [
+              36.40638,
+              49.8982
+            ],
+            [
+              36.41043,
+              49.8999
+            ],
+            [
+              36.41863,
+              49.90149
+            ],
+            [
+              36.42947,
+              49.89748
+            ],
+            [
+              36.43246,
+              49.90216
+            ],
+            [
+              36.4325,
+              49.90397
+            ],
+            [
+              36.44971,
+              49.90476
+            ],
+            [
+              36.45037,
+              49.90637
+            ],
+            [
+              36.45291,
+              49.90681
+            ],
+            [
+              36.45275,
+              49.90801
+            ],
+            [
+              36.45545,
+              49.90822
+            ],
+            [
+              36.45152,
+              49.91488
+            ],
+            [
+              36.45056,
+              49.91812
+            ],
+            [
+              36.45124,
+              49.91878
+            ],
+            [
+              36.44946,
+              49.92029
+            ],
+            [
+              36.44912,
+              49.92207
+            ],
+            [
+              36.45069,
+              49.92562
+            ],
+            [
+              36.45249,
+              49.92588
+            ],
+            [
+              36.45334,
+              49.92702
+            ],
+            [
+              36.43664,
+              49.93381
+            ],
+            [
+              36.43784,
+              49.93432
+            ],
+            [
+              36.43635,
+              49.93661
+            ],
+            [
+              36.43738,
+              49.94154
+            ],
+            [
+              36.43659,
+              49.94152
+            ],
+            [
+              36.43588,
+              49.94678
+            ],
+            [
+              36.41224,
+              50.00444
+            ],
+            [
+              36.40882,
+              50.00975
+            ],
+            [
+              36.41078,
+              50.01088
+            ],
+            [
+              36.40981,
+              50.01158
+            ],
+            [
+              36.41004,
+              50.01229
+            ],
+            [
+              36.40747,
+              50.01264
+            ],
+            [
+              36.40724,
+              50.01193
+            ],
+            [
+              36.40626,
+              50.01206
+            ],
+            [
+              36.38606,
+              50.02782
+            ],
+            [
+              36.36401,
+              50.05134
+            ],
+            [
+              36.36488,
+              50.05317
+            ],
+            [
+              36.36415,
+              50.05322
+            ],
+            [
+              36.36595,
+              50.05542
+            ],
+            [
+              36.36242,
+              50.05731
+            ],
+            [
+              36.36145,
+              50.05734
+            ],
+            [
+              36.36001,
+              50.05562
+            ],
+            [
+              36.35443,
+              50.06088
+            ],
+            [
+              36.33383,
+              50.07531
+            ],
+            [
+              36.33298,
+              50.07485
+            ],
+            [
+              36.34773,
+              50.06457
+            ],
+            [
+              36.33865,
+              50.06205
+            ],
+            [
+              36.33568,
+              50.06281
+            ],
+            [
+              36.3357,
+              50.06053
+            ],
+            [
+              36.33281,
+              50.05958
+            ],
+            [
+              36.32765,
+              50.05935
+            ],
+            [
+              36.32768,
+              50.05854
+            ],
+            [
+              36.31811,
+              50.05364
+            ],
+            [
+              36.31177,
+              50.05279
+            ],
+            [
+              36.31006,
+              50.05937
+            ],
+            [
+              36.30745,
+              50.05914
+            ],
+            [
+              36.30374,
+              50.06299
+            ],
+            [
+              36.30234,
+              50.06306
+            ],
+            [
+              36.30342,
+              50.06412
+            ],
+            [
+              36.30071,
+              50.06718
+            ],
+            [
+              36.29861,
+              50.06717
+            ],
+            [
+              36.29839,
+              50.06625
+            ],
+            [
+              36.29697,
+              50.06562
+            ],
+            [
+              36.29169,
+              50.06448
+            ],
+            [
+              36.28927,
+              50.06754
+            ],
+            [
+              36.27749,
+              50.07052
+            ],
+            [
+              36.27762,
+              50.07192
+            ],
+            [
+              36.27482,
+              50.07488
+            ],
+            [
+              36.27419,
+              50.08003
+            ],
+            [
+              36.26869,
+              50.07957
+            ],
+            [
+              36.26109,
+              50.08351
+            ],
+            [
+              36.26056,
+              50.0855
+            ],
+            [
+              36.26055,
+              50.08698
+            ],
+            [
+              36.26299,
+              50.08753
+            ],
+            [
+              36.26293,
+              50.08859
+            ],
+            [
+              36.26589,
+              50.09352
+            ],
+            [
+              36.26576,
+              50.095
+            ],
+            [
+              36.26505,
+              50.09532
+            ],
+            [
+              36.26764,
+              50.09923
+            ],
+            [
+              36.2735,
+              50.10046
+            ],
+            [
+              36.27166,
+              50.10161
+            ],
+            [
+              36.27027,
+              50.10475
+            ],
+            [
+              36.26557,
+              50.10252
+            ],
+            [
+              36.25452,
+              50.10136
+            ],
+            [
+              36.25239,
+              50.09999
+            ],
+            [
+              36.25261,
+              50.09919
+            ],
+            [
+              36.25083,
+              50.0994
+            ],
+            [
+              36.25074,
+              50.09845
+            ],
+            [
+              36.24972,
+              50.09845
+            ],
+            [
+              36.24507,
+              50.09519
+            ],
+            [
+              36.24452,
+              50.09323
+            ],
+            [
+              36.24058,
+              50.09298
+            ],
+            [
+              36.23964,
+              50.09183
+            ],
+            [
+              36.22142,
+              50.08807
+            ],
+            [
+              36.21833,
+              50.08624
+            ],
+            [
+              36.21583,
+              50.08424
+            ],
+            [
+              36.21671,
+              50.08379
+            ],
+            [
+              36.20633,
+              50.07608
+            ],
+            [
+              36.20651,
+              50.07505
+            ],
+            [
+              36.20472,
+              50.07608
+            ],
+            [
+              36.19566,
+              50.06863
+            ],
+            [
+              36.1995,
+              50.06686
+            ],
+            [
+              36.19661,
+              50.06368
+            ],
+            [
+              36.18928,
+              50.06023
+            ],
+            [
+              36.19004,
+              50.05974
+            ],
+            [
+              36.18463,
+              50.05578
+            ],
+            [
+              36.17811,
+              50.05543
+            ],
+            [
+              36.17908,
+              50.05469
+            ],
+            [
+              36.17888,
+              50.0535
+            ],
+            [
+              36.16899,
+              50.05017
+            ],
+            [
+              36.17268,
+              50.04254
+            ],
+            [
+              36.17166,
+              50.0423
+            ],
+            [
+              36.16971,
+              50.04392
+            ],
+            [
+              36.16889,
+              50.04738
+            ],
+            [
+              36.16811,
+              50.04728
+            ],
+            [
+              36.16772,
+              50.04939
+            ],
+            [
+              36.16835,
+              50.05001
+            ],
+            [
+              36.15422,
+              50.04611
+            ],
+            [
+              36.15618,
+              50.04195
+            ],
+            [
+              36.15881,
+              50.03904
+            ],
+            [
+              36.16404,
+              50.0355
+            ],
+            [
+              36.1617,
+              50.03307
+            ],
+            [
+              36.15797,
+              50.03273
+            ],
+            [
+              36.1579,
+              50.03204
+            ],
+            [
+              36.16161,
+              50.03002
+            ],
+            [
+              36.16023,
+              50.01747
+            ],
+            [
+              36.16575,
+              50.00927
+            ],
+            [
+              36.16113,
+              50.0098
+            ],
+            [
+              36.14753,
+              50.0085
+            ],
+            [
+              36.13957,
+              50.01118
+            ],
+            [
+              36.13931,
+              50.01193
+            ],
+            [
+              36.13175,
+              50.01349
+            ],
+            [
+              36.12919,
+              50.01306
+            ],
+            [
+              36.12718,
+              50.0165
+            ],
+            [
+              36.12149,
+              50.01739
+            ],
+            [
+              36.12021,
+              50.01056
+            ],
+            [
+              36.12074,
+              50.00948
+            ],
+            [
+              36.1193,
+              50.00778
+            ],
+            [
+              36.12409,
+              50.00631
+            ],
+            [
+              36.12591,
+              50.00412
+            ],
+            [
+              36.12406,
+              50.00163
+            ],
+            [
+              36.128,
+              49.99765
+            ],
+            [
+              36.1277,
+              49.99159
+            ],
+            [
+              36.11023,
+              49.99012
+            ],
+            [
+              36.10555,
+              49.983
+            ]
+          ]
+        ]
+      },
+      "why": "10 paragraphs dated 2024; ATTACKED in 4 records; 73 matching paragraphs",
+      "sources": [
+        "TEXT_133",
+        "TEXT_1681",
+        "TEXT_8307",
+        "TEXT_8885",
+        "TEXT_9003",
+        "TEXT_9921",
+        "TEXT_11562",
+        "TEXT_13561",
+        "TEXT_17649",
+        "TEXT_29588"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Haharina",
+      "label": "Haharina",
+      "kind": "railway",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2431139,
+          49.9809137
+        ]
+      },
+      "why": "1 paragraphs dated 2024; 1 matching paragraphs",
+      "sources": [
+        "TEXT_21173"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Kyivskyi",
+      "label": "Kyivskyi",
+      "kind": "office",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2401101,
+          50.0050521
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_76180",
+        "TEXT_78106"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Slobidskyi",
+      "label": "Slobidskyi",
+      "kind": "railway",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.276323,
+          49.9741755
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_38951",
+        "TEXT_38952"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Kholodnohirskyi",
+      "label": "Kholodnohirskyi",
+      "kind": "office",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2137598,
+          49.9891242
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76180"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Osnovianskyi",
+      "label": "Osnovianskyi",
+      "kind": "road",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2338724,
+          49.9685276
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "uncertain": "geocoded as a road with importance 0.05",
+      "sources": [
+        "TEXT_38951"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Heroiv Pratsi Street",
+      "label": "Heroiv Pratsi Street",
+      "kind": "road",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3392355,
+          50.0230179
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "uncertain": "geocoded as a road with importance 0.25",
+      "sources": [
+        "TEXT_21689"
+      ]
+    }
+  ],
+  "regions": [],
+  "entities": [],
+  "citations": [
+    {
+      "id": "S13",
+      "pointer": "TEXT_62974",
+      "article": "Russian strikes against Ukrainian infrastructure",
+      "section": "Timeline",
+      "spans": [
+        [
+          176,
+          183
+        ],
+        [
+          257,
+          263
+        ],
+        [
+          596,
+          602
+        ]
+      ],
+      "date": "2 January 2024"
+    },
+    {
+      "id": "S30",
+      "pointer": "TEXT_75684",
+      "article": "Timeline of the Russo-Ukrainian war (1 December 2023 – 31 March 2024)",
+      "section": "February 2024",
+      "spans": [
+        [
+          38,
+          43
+        ],
+        [
+          167,
+          173
+        ],
+        [
+          262,
+          269
+        ]
+      ]
+    },
+    {
+      "id": "S9",
+      "pointer": "TEXT_8307",
+      "article": "22 March 2024 Russian strikes on Ukraine",
+      "spans": [
+        [
+          89,
+          94
+        ],
+        [
+          223,
+          229
+        ],
+        [
+          231,
+          238
+        ]
+      ],
+      "date": "22 March 2024"
+    },
+    {
+      "id": "S12",
+      "pointer": "TEXT_60691",
+      "article": "Russian attacks on civilians in the Russo-Ukrainian war (2022–present)",
+      "section": "Kharkiv Oblast",
+      "spans": [
+        [
+          120,
+          127
+        ],
+        [
+          246,
+          253
+        ],
+        [
+          343,
+          349
+        ]
+      ],
+      "date": "6 April 2024"
+    },
+    {
+      "id": "S42",
+      "pointer": "TEXT_74253",
+      "article": "Timeline of the Russo-Ukrainian war (1 April – 31 July 2024)",
+      "section": "April 2024",
+      "spans": [
+        [
+          76,
+          81
+        ],
+        [
+          93,
+          100
+        ]
+      ]
+    },
+    {
+      "id": "S10",
+      "pointer": "TEXT_8885",
+      "article": "25 May 2024 Kharkiv missile strikes",
+      "section": "Background",
+      "spans": [
+        [
+          71,
+          78
+        ],
+        [
+          157,
+          163
+        ],
+        [
+          301,
+          308
+        ]
+      ],
+      "date": "19 May 2024, 23 May 2024"
+    },
+    {
+      "id": "S24",
+      "pointer": "TEXT_36218",
+      "article": "Intensive shelling of Ukraine on 13 December 2024",
+      "section": "Consequences",
+      "spans": [
+        [
+          130,
+          137
+        ],
+        [
+          151,
+          158
+        ],
+        [
+          173,
+          178
+        ]
+      ]
+    },
+    {
+      "id": "S2",
+      "pointer": "TEXT_21173",
+      "article": "Battle of Chasiv Yar",
+      "section": "Battle",
+      "spans": [
+        [
+          101,
+          109
+        ],
+        [
+          141,
+          146
+        ],
+        [
+          294,
+          300
+        ]
+      ],
+      "date": "9 December 2024"
+    },
+    {
+      "id": "S3",
+      "pointer": "TEXT_76180",
+      "article": "Timeline of the Russo-Ukrainian war (1 January 2025 – 31 May 2025)",
+      "section": "February 2025",
+      "spans": [
+        [
+          29,
+          34
+        ],
+        [
+          50,
+          58
+        ]
+      ]
+    },
+    {
+      "id": "S7",
+      "pointer": "TEXT_78106",
+      "article": "Timeline of the Russo-Ukrainian war (1 September 2026 – present)",
+      "section": "September 2026",
+      "spans": [
+        [
+          49,
+          54
+        ],
+        [
+          66,
+          83
+        ]
+      ]
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_38951",
+      "article": "Kharkiv strikes (2022–present)",
+      "section": "2025",
+      "spans": [
+        [
+          30,
+          36
+        ],
+        [
+          191,
+          197
+        ],
+        [
+          237,
+          247
+        ]
+      ],
+      "date": "11 June 2025"
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_21689",
+      "article": "Battle of Kostiantynivka",
+      "section": "Battle",
+      "spans": [
+        [
+          791,
+          811
+        ],
+        [
+          1025,
+          1030
+        ]
+      ],
+      "date": "20 May 2026"
+    }
+  ],
+  "sources": [
+    "TEXT_62974",
+    "TEXT_75684",
+    "TEXT_8307",
+    "TEXT_60691",
+    "TEXT_74253",
+    "TEXT_8885",
+    "TEXT_36218",
+    "TEXT_21173",
+    "TEXT_76180",
+    "TEXT_78106",
+    "TEXT_38951",
+    "TEXT_21689"
+  ],
+  "map": {
+    "bbox": [
+      36.07056,
+      49.85585,
+      36.49044,
+      50.12738
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "What happened in Slobidskyi?",
+    "Which places are linked to Kharkiv strikes (2022–present)?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "③ searching for drone; ignoring the generic attack",
+    "③ period 2024: 3761 paragraphs are dated in it; 2 of 7 places and 0 of 0 records have one, and come first",
+    "④ 7 places found (all go on the map); 7 described to the LLM",
+    "④ 12 more passages didn't fit the 2000-word budget (available for a 'show more' page)"
+  ],
+  "meta": {
+    "question_type": "area_topic",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.16,
+    "search": "normal"
+  }
+}

@@ -121,6 +121,15 @@ class Meta(BaseModel):
     llm_calls: int = 0
     cost_usd: float = 0.0
     seconds: float = 0.0
+    search: Literal["normal", "deeper"] = "normal"   # "deeper": this answer came from "dig deeper" (P2-82)
+
+
+class DigDeeper(BaseModel):
+    """The agent offers a deeper search: the answer was incomplete and the corpus has more text to read (P2-82)."""
+    prompt: str = "Dig deeper"          # send this as the next question (with the chat history) to run it
+    question: str                       # the question it will dig into
+    about: list[str] = Field(default_factory=list)   # the subjects whose articles it will read
+    note: str = ""                      # one line for the user: what it does
 
 
 class Result(BaseModel):
@@ -136,6 +145,7 @@ class Result(BaseModel):
     sources: list[str] = Field(default_factory=list)   # pointers of everything the answer cites
     map: MapHint = Field(default_factory=MapHint)
     follow_ups: list[str] = Field(default_factory=list)
+    dig_deeper: Optional[DigDeeper] = None   # never set by query(): pipeline deep_dive="later" only (P2-82)
     did_you_mean: list[Alternative] = Field(default_factory=list)
     notes: list[str] = Field(default_factory=list)
     meta: Meta

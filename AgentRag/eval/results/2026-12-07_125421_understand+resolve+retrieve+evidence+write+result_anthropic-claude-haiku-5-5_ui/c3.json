@@ -1,0 +1,31 @@
+{
+  "answer": "No data from the graph — answer from the LLM only. The Battle of Waterloo (18 June 1815) was won by the Seventh Coalition: the Duke of Wellington's Anglo-allied army together with Prussian forces under Field Marshal Blücher, which defeated Napoleon Bonaparte's French army. This ended Napoleon's rule during the Hundred Days.",
+  "answer_plain": "No data from the graph — answer from the LLM only. The Battle of Waterloo (18 June 1815) was won by the Seventh Coalition: the Duke of Wellington's Anglo-allied army together with Prussian forces under Field Marshal Blücher, which defeated Napoleon Bonaparte's French army. This ended Napoleon's rule during the Hundred Days.",
+  "status": "out_of_scope",
+  "grounded": false,
+  "shape": "explain",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [],
+  "did_you_mean": [],
+  "notes": [
+    "② 'Battle of Waterloo': no graph node or article matches",
+    "③ question type 'out_of_scope' has no fixed route; it goes to the LLM tool-loop fallback, which isn't built yet"
+  ],
+  "meta": {
+    "question_type": "out_of_scope",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.07,
+    "search": "normal"
+  }
+}

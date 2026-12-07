@@ -1,0 +1,30 @@
+{
+  "answer": "No data from the graph — answer from the LLM only. The 2018 FIFA World Cup was won by France, who defeated Croatia 4–2 in the final held in Moscow on 15 July 2018. This answer is from general knowledge, not from the Russia-Ukraine war corpus, which returned nothing for this question.",
+  "answer_plain": "No data from the graph — answer from the LLM only. The 2018 FIFA World Cup was won by France, who defeated Croatia 4–2 in the final held in Moscow on 15 July 2018. This answer is from general knowledge, not from the Russia-Ukraine war corpus, which returned nothing for this question.",
+  "status": "out_of_scope",
+  "grounded": false,
+  "shape": "explain",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [],
+  "did_you_mean": [],
+  "notes": [
+    "③ question type 'out_of_scope' has no fixed route; it goes to the LLM tool-loop fallback, which isn't built yet"
+  ],
+  "meta": {
+    "question_type": "out_of_scope",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "search": "normal"
+  }
+}

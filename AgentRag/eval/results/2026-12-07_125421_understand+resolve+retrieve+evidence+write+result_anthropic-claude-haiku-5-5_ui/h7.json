@@ -1,0 +1,105 @@
+{
+  "answer": "Yevgeny Prigozhin led the Wagner Group rebellion. He was the Wagner Group's leader and a close confidant of Putin until he launched a one-day rebellion on 23 June 2023 [L2][L1]. The rebellion was the climax of the Wagner Group–Ministry of Defense conflict, and Prigozhin stood down after reaching an agreement a day later [L1]. The rivalry with Sergei Shoigu, which began in 2022, ultimately led to the rebellion on 23 and 24 June 2023 [S5].",
+  "answer_plain": "Yevgeny Prigozhin led the Wagner Group rebellion. He was the Wagner Group's leader and a close confidant of Putin until he launched a one-day rebellion on 23 June 2023. The rebellion was the climax of the Wagner Group–Ministry of Defense conflict, and Prigozhin stood down after reaching an agreement a day later. The rivalry with Sergei Shoigu, which began in 2022, ultimately led to the rebellion on 23 and 24 June 2023.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "fact",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [
+    {
+      "id": "Prigozhin",
+      "type": "PER",
+      "role": "acts",
+      "records": 13
+    },
+    {
+      "id": "Putin",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Sergei Shoigu",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Vladlen Tatarsky",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Ivan Maslov",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Sergey Kim",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "L2",
+      "pointer": "TEXT_88429",
+      "article": "Yevgeny Prigozhin",
+      "spans": [],
+      "date": "1 June 1961, 23 August 2023 …"
+    },
+    {
+      "id": "L1",
+      "pointer": "TEXT_87293",
+      "article": "Wagner Group rebellion",
+      "spans": [],
+      "date": "23 June 2023"
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_87384",
+      "article": "Wagner Group–Russian Ministry of Defence conflict",
+      "spans": [
+        [
+          78,
+          91
+        ],
+        [
+          60,
+          72
+        ]
+      ],
+      "date": "2022, June 2023"
+    }
+  ],
+  "sources": [
+    "TEXT_88429",
+    "TEXT_87293",
+    "TEXT_87384"
+  ],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "Which places are linked to Wagner Group rebellion?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 4 more passages didn't fit the 600-word budget (available for a 'show more' page)",
+    "⑤ dropped follow-ups that name nothing in the material: Who attacked Bakhmut?"
+  ],
+  "meta": {
+    "question_type": "relation",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.000605,
+    "seconds": 1.71,
+    "search": "normal"
+  }
+}
