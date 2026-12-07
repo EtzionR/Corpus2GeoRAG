@@ -9,7 +9,8 @@
     "understand_stress": ["v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10", "v11", "v12", "v13", "v14"],
     "dates": ["d1", "d2", "d3", "d4", "d5", "d6"],
     "deeper": ["h1", "h1d", "h2", "h2d", "h3", "h3d", "h4", "h4d", "h5", "h5d", "h6", "h6d", "h7", "h7d", "h8", "h8d",
-               "v13", "v13d", "v14", "v14d", "h9", "c1", "c1d", "c2", "c2d", "c3", "c3d"]
+               "v13", "v13d", "v14", "v14d", "h9", "c1", "c1d", "c2", "c2d", "c3", "c3d"],
+    "deeper_new": ["n1", "n1d", "n2", "n2d", "n3", "n3d", "n4", "n4d", "n5", "n5d", "n6", "n6d", "n7", "n7d", "n8", "n8d", "n9", "n9d", "n10", "n10d"]
   },
   "fixtures": {
     "kyiv_centre_point": {"type": "point", "coordinates": [30.5234, 50.4501]},
@@ -83,6 +84,26 @@
     {"id": "c2", "text": "Who won the 2018 World Cup?", "note": "off-topic: no offer"},
     {"id": "c2d", "text": "Dig deeper", "follows": "c2", "note": "off-topic: refused without an LLM call"},
     {"id": "c3", "text": "Who won the Battle of Waterloo?", "note": "off-topic history: no offer"},
-    {"id": "c3d", "text": "Dig deeper", "follows": "c3", "note": "off-topic: refused without an LLM call"}
+    {"id": "c3d", "text": "Dig deeper", "follows": "c3", "note": "off-topic: refused without an LLM call"},
+    {"id": "n1", "text": "Who commanded the Kherson counteroffensive?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n1d", "text": "Dig deeper", "follows": "n1", "note": "dig deeper into n1"},
+    {"id": "n2", "text": "Who led the 2024 Kursk incursion?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n2d", "text": "Dig deeper", "follows": "n2", "note": "dig deeper into n2"},
+    {"id": "n3", "text": "What sank the cruiser Moskva?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n3d", "text": "Dig deeper", "follows": "n3", "note": "dig deeper into n3"},
+    {"id": "n4", "text": "Who commanded the defence of Sievierodonetsk?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n4d", "text": "Dig deeper", "follows": "n4", "note": "dig deeper into n4"},
+    {"id": "n5", "text": "Who was the overall Russian commander of the invasion in 2022?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n5d", "text": "Dig deeper", "follows": "n5", "note": "dig deeper into n5"},
+    {"id": "n6", "text": "Who destroyed the Kakhovka Dam?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n6d", "text": "Dig deeper", "follows": "n6", "note": "dig deeper into n6"},
+    {"id": "n7", "text": "Which Ukrainian unit defended Snake Island?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n7d", "text": "Dig deeper", "follows": "n7", "note": "dig deeper into n7"},
+    {"id": "n8", "text": "Who ordered the missile strike on the Kramatorsk railway station?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n8d", "text": "Dig deeper", "follows": "n8", "note": "dig deeper into n8"},
+    {"id": "n9", "text": "Which Russian units were in Bucha during the massacre?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n9d", "text": "Dig deeper", "follows": "n9", "note": "dig deeper into n9"},
+    {"id": "n10", "text": "Who commanded the Russian forces at Vuhledar?", "note": "new hard question, not used to build dig deeper"},
+    {"id": "n10d", "text": "Dig deeper", "follows": "n10", "note": "dig deeper into n10"}
   ]
 }

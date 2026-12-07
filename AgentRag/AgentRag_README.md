@@ -148,8 +148,9 @@ agent expects (it's skipped if the file is missing).
 `eval/run.py` runs the real flow on the project's test questions with your key and writes to
 `eval/results/`: a table, a step-by-step trace (`_trace.md`), and a `_ui` folder with each
 question's result exactly as `query()` returns it (`python eval/run.py --help`). It has a cost cap;
-the 37 project and variant questions cost about $0.05 on Claude Haiku 5.5; the `all` set (62, with the
-`deeper` set's 11 dig-deeper answers on Claude Sonnet 5.5) about $0.42.
+the 37 project and variant questions cost about $0.05 on Claude Haiku 5.5, plus about 3 cents for each
+one the agent digs deeper into; the `all` set (82, with the hard questions of the `deeper` and
+`deeper_new` sets, which dig deeper on Claude Sonnet 5.5) about $0.80.
 
 **On the model:** `MODEL` is a hardcoded constant in `agent.py`, never read from `.env` or from the
 caller. This is intentional: changing it is a deliberate, reviewed code change, not a per-person
@@ -157,15 +158,15 @@ setting. Today it's Claude Haiku 5.5 (`anthropic/claude-haiku-5.5`): 4–5 s an 
 cents a question, so your OpenRouter key needs a little credit (a few dollars lasts thousands of
 questions). Without credit, or if OpenRouter drops the model (as it dropped Gemini 2.5 Flash in
 December 2026, see DECISIONS_LOG P2-81), each call falls back to OpenRouter's free router: slower,
-and answers vary. `DEEP_MODEL` (Claude Sonnet 5.5) writes only the answers the user asks to
-[dig deeper](#dig-deeper) into.
+and answers vary. `DEEP_MODEL` (Claude Sonnet 5.5) writes only the deeper answers, when a first
+answer falls short ([dig deeper](#dig-deeper)).
 
 ## Interface
 
 Coordinates are `[longitude, latitude]` (GeoJSON order) everywhere. Inputs and outputs are plain
 Python dicts and lists.
 
-### `query(text_prompt, geo_location=None, chat_history=None, api_key=None) -> dict`
+### `query(text_prompt, geo_location=None, chat_history=None, api_key=None, deep_dive="auto") -> dict`
 
 | Argument | Value |
 |---|---|
@@ -173,6 +174,7 @@ Python dicts and lists.
 | `geo_location` | `None`; a point `{"type": "Point", "coordinates": [lon, lat], "radius_m": 500}` (a distance in the question, like "within 2 km", wins; then `radius_m`; then 1 km); or a polygon `{"type": "Polygon", "coordinates": [[[lon, lat], ...]]}`. Lower-case `"point"` / `"polygon"` are accepted too. |
 | `chat_history` | Previous turns, oldest first: `[{"query": "...", "response": <a dict query() returned>}, ...]`. Keep each result dict as it came. |
 | `api_key` | Your OpenRouter key; optional if `OPENROUTER_API_KEY` is in `AgentRag/.env`. |
+| `deep_dive` | When an answer falls short, [dig deeper](#dig-deeper): `"auto"` (default) in the same call; `"later"` returns the first answer with `dig_deeper`, for a UI that then asks for the deeper one; `"off"` never. |
 
 Input rules (breaking one raises `InvalidRequestError` naming the field):
 
@@ -197,7 +199,7 @@ Input rules (breaking one raises `InvalidRequestError` naming the field):
 | `sources` | The pointers of everything the answer cites. |
 | `map` | `bbox` `[west, south, east, north]` to zoom to (around the places the question is about; with none, the places the answer discusses), and `highlight` (the discussed places' numbers). |
 | `follow_ups` | Up to 3 suggested next questions, ready to send as typed. |
-| `dig_deeper` | Present when the agent offers a deeper search (see [Dig deeper](#dig-deeper)): `prompt` to send (`"Dig deeper"`), the `question` it will dig into, the subjects it will read `about`, and a one-line `note`. |
+| `dig_deeper` | Only with `deep_dive="later"`, when the agent will dig deeper (see [Dig deeper](#dig-deeper)): the `prompt` to send next (`"Dig deeper"`), the `question` it will dig into, the subjects it will read `about`, and a one-line `note`. |
 | `did_you_mean` | Other graph entries the question's names could have meant. |
 | `notes` | What each step noticed (prefixed ①–⑤), e.g. "Kyiv is inside: Ukraine", "the map point may be wrong". For debugging and transparency. |
 | `meta` | Question type (`date` for "What happened on 24 February 2022?"), model, number of LLM calls, cost in USD, seconds, and `search`: `deeper` for a dig-deeper answer, else `normal`. |
@@ -239,17 +241,26 @@ Soledar?" or "Tell me about Zelenskyy in the White House" work as well.
 
 Some answers are in the corpus but spread over a long article: "Who commanded the defence of
 Mariupol?" reads 600 words chosen by the graph's links, and may answer that the passages don't name
-the commander. A **deeper search** reads whole paragraphs from the articles about the question's
-subjects, and paragraphs elsewhere that mention them with the question's words (up to 4,000 words),
-and writes the answer with `DEEP_MODEL`. Citations are checked as in any answer (`deep.py`, P2-82).
+the commander. A **deeper search** reads whole paragraphs, up to 4,000 words: what the first answer
+read, the best of the main event article ("Siege of Mariupol", "Snake Island campaign"), and the
+best of the subjects' articles and of paragraphs elsewhere that name a subject with the question's
+words. It writes the answer with `DEEP_MODEL`. Citations are checked as in any answer (`deep.py`,
+P2-82).
 
-- **Never automatic.** When an answer about the war is incomplete (the writer says so, or the answer
-  says the passages don't say) and the corpus has more about its subjects, the result carries
-  `dig_deeper` and the answer ends with "I can dig deeper: type “dig deeper” …".
-- **Asked by typing** "dig deeper" or "try harder" (with the chat history), or "Dig deeper: <a
-  question>". It answers the previous question again: 6–9 s and about 3 cents in our tests.
-- **Not for questions outside the corpus:** "dig deeper" after one gets a short reply, with no LLM
-  call; a deeper answer doesn't offer to dig deeper again.
+- **Automatic, with a notice.** When an answer about the war says its material doesn't answer the
+  question (the writer marks it `partly` or `no` **and** says what the passages don't say), and the
+  corpus has more about its subjects, the agent digs deeper in the same call. The answer starts "I
+  dug deeper for this answer, reading more of the corpus about …". It's rare: 3 of the 37 everyday
+  test questions. Never for lists, "where" questions or questions outside the corpus. Such a call
+  takes about 10–11 s in all (a normal one 2–5 s).
+- **`deep_dive`** in `query()`: `"auto"` (default, as above); `"later"`: the first answer comes back
+  at once, ending "I'm digging deeper …", with `dig_deeper`, and sending `dig_deeper.prompt` with the
+  chat history returns the deeper answer (CONNECT_UI.md §8); `"off"`: never.
+- **Typing** "dig deeper" or "try harder" (with the chat history), or "Dig deeper: <a question>",
+  digs into the previous question, for one the automatic check passed over. After a deeper answer,
+  or a question outside the corpus, it gets a short reply with no LLM call.
+- **Cost:** a deeper answer costs about 3 cents (the first answer 0.12): it runs only when the first
+  answer falls short, reads at most 4,000 words, and never digs twice into one question.
 
 ### Dates (the graph with dates)
 
@@ -305,7 +316,7 @@ evidence.py       ④ evidence            writer.py     ⑤ write
 result.py         ⑥ result              schema.py     the input and output contract
 graph_index.py    loads the graph and builds the name indexes
 dates.py          the question's time words as a calendar range; each passage's date
-deep.py           dig deeper: when to offer it, what it reads, the second answer
+deep.py           dig deeper: when to dig, what it reads, the deeper answer
 geo.py            distances, point-in-polygon, WKT, outline simplification (plain Python)
 llm_calls.py      every LLM call, with its model, tokens, cost and time
 agent.py          MODEL, DEEP_MODEL, get_llm() and the error classes

@@ -66,7 +66,7 @@ def get_graph() -> GraphIndex:
 
 
 def query(text_prompt: str, geo_location: Optional[dict] = None,
-          chat_history: Optional[list] = None, api_key: Optional[str] = None) -> dict:
+          chat_history: Optional[list] = None, api_key: Optional[str] = None, deep_dive: str = "auto") -> dict:
     """Answer one question from the knowledge graph.
 
     text_prompt   the user's question
@@ -74,6 +74,10 @@ def query(text_prompt: str, geo_location: Optional[dict] = None,
                   or {"type": "Polygon", "coordinates": [[[lon, lat], ...]]}
     chat_history  [{"query": "...", "response": <a dict query() returned earlier>}, ...]
     api_key       your OpenRouter key; if left out, OPENROUTER_API_KEY from AgentRag/.env
+    deep_dive     when an answer falls short and the corpus has more about the question, the agent digs deeper:
+                  "auto" (default) in this call, the answer starting "I dug deeper ..."; "later": this call
+                  returns the first answer with result["dig_deeper"], and sending its "prompt" (with this turn
+                  in chat_history) returns the deeper answer; "off": never (typing "dig deeper" still works)
 
     Returns the result dict (see AgentRag_README.md). Raises AgentError (or a subclass) with a
     message you can show to the user.
@@ -82,13 +86,15 @@ def query(text_prompt: str, geo_location: Optional[dict] = None,
         req = QueryInput(text_prompt=text_prompt, geo_location=geo_location, chat_history=chat_history or [])
     except ValidationError as e:
         raise InvalidRequestError(f"Invalid request: {e}") from e
+    if deep_dive not in pipeline.deep.DEEP_DIVE_MODES:
+        raise InvalidRequestError(f"Invalid request: deep_dive must be one of {pipeline.deep.DEEP_DIVE_MODES}")
     geo = req.geo_location
     area = Area(kind=geo.type.lower(), coordinates=geo.coordinates) if geo else None
     llm = agent.get_llm(api_key)
     out = pipeline.run(req.text_prompt, get_graph(), llm, area=area,
                        history=[t.model_dump() for t in req.chat_history],
                        map_radius_m=geo.radius_m if geo else None,
-                       deep_llm=agent.get_llm(api_key, deep=True))   # used only when the user asks to dig deeper
+                       deep_llm=agent.get_llm(api_key, deep=True), deep_dive=deep_dive)
     return out["result"].model_dump(mode="json", exclude_none=True)
 
 

@@ -27,8 +27,8 @@ What's different in the values:
   itself. `GRAPH_PATH` in `AgentRag/.env` switches to the graph without dates; `ui/geo_agent.py` only
   clears a stale path to the old uncompressed `.json`, so both work.
 
-What's new, to use when you're ready: a "Show citations" toggle (section 6), the other new
-fields (section 7), and a "Dig deeper" button (section 8).
+What's new, to use when you're ready: a "Show citations" toggle (section 6) and the other new
+fields (section 7). New and needing nothing from you: the agent digs deeper by itself (section 8).
 
 ## 1. Your own OpenRouter key
 
@@ -157,48 +157,53 @@ Suggestions, all optional:
   numbers in `places` match the pins.
 - **Follow-ups:** buttons that send the text as a new question.
 
-## 8. New: "Dig deeper" (a request for a button)
+## 8. New: the agent digs deeper by itself (nothing to change)
 
-Some answers say the corpus doesn't answer the question ("The passages don't name the commander"),
-although the answer is in the corpus, spread over a long article. For those, the agent now offers a
-**deeper search**: it reads much more of the articles about the question's subjects and writes the
-answer with a stronger model. It never runs by itself: the user asks for it.
+Some answers said the corpus doesn't answer the question ("The passages don't name the commander"),
+although the answer is in the corpus, spread over a long article. Now, when an answer falls short
+and the corpus has more about the question's subjects, the agent **digs deeper by itself, in the
+same call**: it reads much more of the articles about those subjects (and the battles named after
+them) and writes the answer again with a stronger model. The answer you get starts with a notice:
 
-It already works by typing, with no change on your side: the answer ends with a line like
+> I dug deeper for this answer, reading more of the corpus about Siege of Mariupol.
 
-> I can dig deeper: type “dig deeper” and I'll read more of the corpus about Siege of Mariupol with
-> a stronger model (about 10 seconds).
+Your app needs no change. Good to know:
 
-and typing "dig deeper" (or "try harder") answers the previous question again. Your `agent_turns`
-already send what it needs.
+- It's rare: 3 of our 37 everyday test questions, mostly hard "who commanded …" questions. Never for
+  lists, "where" questions or questions outside the corpus.
+- Such a call takes longer, about 10–11 s in all (a normal answer 2–5 s), inside your 45 s timeout, and costs about 3 cents.
+- The result has `meta["search"] == "deeper"` and `shape == "deeper"`. A "Deeper search" badge on it
+  would help users see what happened (optional).
+- Typing "dig deeper" (or "try harder") still works: it digs into the previous question.
 
-**The request:** when `result["dig_deeper"]` is present, show a **Dig deeper** button under the
-answer, next to the follow-up buttons, that sends `result["dig_deeper"]["prompt"]` (it's
-`"Dig deeper"`) as the next question, with the chat history as usual:
+**Optional: show the first answer at once.** If you'd like users to read the first answer while the
+deeper one is written, pass `deep_dive="later"`. The first answer then comes back right away, ending
+with "I'm digging deeper into the corpus about … for a fuller answer…", and carries
+`result["dig_deeper"]`. Send its `prompt` as the next question, with the chat history as usual, and
+show the deeper answer under the first:
 
 ```python
-dig = result.get("dig_deeper")          # absent when there's nothing more to read
-if dig and st.button("🔎 Dig deeper", help=dig["note"]):
-    ask(dig["prompt"])                  # the same path as a follow-up button
+result = query(prompt, geo_location=geo, chat_history=agent_turns, api_key=key, deep_dive="later")
+show(result)                                  # the first answer, at once
+agent_turns.append({"query": prompt, "response": result})
+dig = result.get("dig_deeper")                # present only when the agent will dig deeper
+if dig:
+    with st.spinner("Digging deeper…"):
+        deeper = query(dig["prompt"], geo_location=geo, chat_history=agent_turns, api_key=key,
+                       deep_dive="later")
+    show(deeper)                              # starts "I dug deeper for this answer …"
+    agent_turns.append({"query": dig["prompt"], "response": deeper})
 ```
 
-`dig["question"]` is the question it will dig into, and `dig["about"]` the subjects it will read
-about, if you want to show them. Good to know:
-
-- It takes longer, 6–9 s in our tests (a normal answer takes 2–11 s), and costs about 3 cents. Your
-  45 s timeout is enough.
-- The deeper answer has `meta["search"] == "deeper"` and `shape == "deeper"`, and it never offers to
-  dig deeper again. A "Deeper search" badge on it would help users see what happened.
-- With the button, you may hide the offer line at the end of `answer`: it's the last paragraph,
-  starting "I can dig deeper:".
-- Questions outside the corpus are never dug into: "dig deeper" after one gets a short reply, with no
-  LLM call.
+`show()` stands for however you add an answer to the chat and the map. The two answers come as two
+messages. `deep_dive="off"` turns digging off (typing "dig deeper" still works).
 
 ## 9. Good to know
 
 - The agent uses Claude Haiku 5.5 (Gemini 2.5 Flash until OpenRouter dropped it in December 2026): a
   question takes 2–11 s and about 0.12 cents, so your OpenRouter key needs a little credit. Without
-  credit it falls back to a free model: much slower. A deeper search uses Claude Sonnet 5.5.
+  credit it falls back to a free model: much slower. A deeper search (section 8) uses Claude Sonnet
+  5.5: about 3 cents.
 - A rate limit or network failure doesn't raise: you get `status: "llm_failed"` (or a short
   template answer for lists) with the places still filled in. Retrying usually works.
 - Errors that do raise are all `AgentError`: `InvalidRequestError` (bad argument),

@@ -107,7 +107,7 @@ The agent answers from the graph only, in six steps:
 | Write | Writes the answer with citations, and code removes any citation that points at nothing | Yes |
 | Result | Builds the numbered places, outlines and sources for the map | No |
 
-Coordinates and sources always come from the graph, never from the LLM. The agent runs on Claude Haiku 5.5 through OpenRouter (Gemini 2.5 Flash until OpenRouter dropped it in December 2026): on 37 test questions, those that needed the LLM took 4–5 seconds on average, and a question costs about 0.12 cents. When an answer is incomplete and the corpus holds more, the agent offers to **dig deeper**: typing "dig deeper" reads much more of the articles about the question's subjects and answers again with Claude Sonnet 5.5 (6–9 seconds, about 3 cents). Every design choice and its evidence is in the [decisions log](AgentRag/DECISIONS_LOG.md).
+Coordinates and sources always come from the graph, never from the LLM. The agent runs on Claude Haiku 5.5 through OpenRouter (Gemini 2.5 Flash until OpenRouter dropped it in December 2026): on 37 test questions, those that needed the LLM took 4–5 seconds on average, and a question costs about 0.12 cents. When an answer falls short and the corpus holds more, the agent **digs deeper** by itself: it reads much more of the articles about the question's subjects and answers again with Claude Sonnet 5.5, and the answer says so (about 10 seconds and 3 cents in all; 3 of 37 everyday test questions). Every design choice and its evidence is in the [decisions log](AgentRag/DECISIONS_LOG.md).
 
 ## 7. The interface
 

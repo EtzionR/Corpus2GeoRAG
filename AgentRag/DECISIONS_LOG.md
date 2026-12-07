@@ -1263,8 +1263,8 @@ before.
 **P2-82. Dig deeper** (owner's idea and go, 2026-12-07). Some answers say the material doesn't
 answer the question although the corpus does: "Who commanded the defence of Mariupol?" read 600 words
 chosen by the graph's links and answered that no passage names the commander, while "Siege of
-Mariupol" and Denys Prokopenko's article name him. A second, slower try, **offered by the agent and
-never automatic** (`deep.py`):
+Mariupol" and Denys Prokopenko's article name him. A second, slower try (`deep.py`). First built
+as an offer the user accepts; **made automatic the same day** (the update below):
 - **Asked by typing** "dig deeper" or "try harder" with the chat history (the previous question is
   answered again), or "Dig deeper: <question>". The UI team is asked for a button (CONNECT_UI.md §8):
   `result.dig_deeper.prompt`.
@@ -1305,6 +1305,41 @@ gives the fullest answers (h4: Zaluzhnyi's plan, Tarnavskyi's southern effort, Z
 brigades) and is the fastest of the stronger models; Haiku is more hedged ("no single overall
 commander, but …"). `DEEP_MODEL` is Claude Sonnet 5.5, with Haiku and the free router behind it: a
 deeper answer takes 6–9 s in all and costs about 3 cents, only when the user asks for it.
+
+*Update: automatic, with a notice* (owner's decision, 2026-12-07). An offer and a button add a step
+users must understand, and the UI shows an answer only when the call returns. So when the check above
+passes, the agent digs deeper in the same call (`deep_dive="auto"`, the default) and the answer starts
+"I dug deeper for this answer, reading more of the corpus about …" (subjects, not countries). The first
+answer's calls are counted in the cost, and it stays in the trace. If the deeper call fails or finds
+nothing more, the first answer stands. `deep_dive="later"` returns the first answer at once with
+`dig_deeper`, for a UI that can show a second answer after it (CONNECT_UI.md §8); `"off"` never digs.
+Typing "dig deeper" still works, for a question the check passed over.
+- **Reading, fixed on 10 new hard questions** (set `deeper_new`). Two of them failed because what
+  was read was the wrong text: "Snake Island" lost to "Ukraine" (14,395 paragraphs), and the articles
+  named after a subject ("Snake Island campaign", "Battle of Vuhledar") weren't read. Now: events named
+  after a subject (not after a country) are read; a subject in over 2,000 paragraphs is broad, and a
+  paragraph found only through it is dropped when there's a narrower one; with only broad subjects,
+  articles whose title has the question's words ("List of Russian generals killed …"). The first
+  automatic run showed three more faults, now fixed: a deeper answer could lose what the first one read
+  (z2 lost the Oval Office meeting), so those paragraphs come first (up to half the budget); the main
+  event article gets up to 40% (the question's own event, else the event article with most paragraphs
+  that match: "Battle of Avdiivka (2023–2024)", not "(2017)"); and a paragraph naming two of the
+  question's subjects ranks higher, by its text too ("Chechen" is linked in only 7 paragraphs).
+- *Measured* (all 82, 2026-12-07, `eval/results/2026-12-07_125421_*`): it dug into 3 of the 37
+  everyday questions (z2, v13, d5; each answer fuller) and 18 of the 19 hard ones (h7 was answered at
+  once). 15 found the answer: Prokopenko, Wagner, Syrskyi (Avdiivka, Kyiv, Kursk), Zaluzhnyi and
+  Tarnavskyi, Delimkhanov, four named generals, Sokolov, Kovalchuk, Neptune, Dvornikov then Surovikin
+  then Gerasimov, the 13 border guards of the Izmail Border Detachment, the 76th Division's 234th
+  Regiment and the 64th Brigade at Bucha, Muradov. 3 say what the corpus doesn't name (one commander
+  for Sievierodonetsk, who ordered the Kramatorsk strike, who blew up the Kakhovka Dam) and give what
+  it has. No citation was removed. A deeper call takes 5.9 s on average (9.1 at most) and costs 3.4
+  cents; a whole question that digs, timed outside the harness, 10.6 s.
+- **The model stays Claude Sonnet 5.5** (the owner: fine for the POC if the cost stays small). Every model found the facts; Sonnet writes the
+  fullest answers and is the fastest of the stronger ones. The cost stays small because digging is
+  rare and bounded: only when the first answer falls short, at most 4,000 words, never twice into one
+  question, never outside the corpus. On the everyday questions that's about 0.4 cents a question on
+  average (0.12 without). Claude Haiku 5.5 (0.2 cents a dig, more hedged answers) is a one-line change
+  (`DEEP_MODEL` in `agent.py`) if the budget needs it.
 
 ### ④ Evidence pack
 

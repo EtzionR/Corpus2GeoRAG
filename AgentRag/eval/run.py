@@ -115,6 +115,8 @@ def run_flow(args) -> None:
             if "evidence" in out:
                 r["evidence"] = {**out["evidence"].model_dump(mode="json", exclude_none=True),
                                  "llm_text": render_for_llm(out["evidence"], question_for_answer(plan))}
+            if "first" in out:   # dug deeper automatically: the answer it replaced (P2-82)
+                r["first_answer"] = out["first"]["result"].answer
         except harness.CostCapExceeded as e:
             meta["stopped_early"] = f"before {q['id']}: {e}"
             print(f"STOPPED: {e}")
