@@ -11,8 +11,7 @@ nothing in `ui/`; each item says what we saw and the change we suggest.
    corpus has more about its subjects, the agent reads much more of it and answers again with a
    stronger model, in the same call. The answer starts "I dug deeper for this answer, reading more of
    the corpus about …". Nothing to change on your side: it's rare (3 of our 37 everyday questions),
-   and such a call takes about 10–11 s, inside your 45 s timeout. **Optional:** to show the first
-   answer at once and the deeper one after it, call with `deep_dive="later"`: the code is in
+   and such a call takes about 10–11 s, inside your 45 s timeout. More in
    [CONNECT_UI.md](CONNECT_UI.md), section 8.
 
 ## The graph with dates (2026-11-20)

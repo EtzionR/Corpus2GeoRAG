@@ -162,41 +162,14 @@ Suggestions, all optional:
 Some answers said the corpus doesn't answer the question ("The passages don't name the commander"),
 although the answer is in the corpus, spread over a long article. Now, when an answer falls short
 and the corpus has more about the question's subjects, the agent **digs deeper by itself, in the
-same call**: it reads much more of the articles about those subjects (and the battles named after
-them) and writes the answer again with a stronger model. The answer you get starts with a notice:
+same call**: it reads much more of the articles about those subjects and writes the answer again
+with a stronger model. The answer starts with a notice:
 
 > I dug deeper for this answer, reading more of the corpus about Siege of Mariupol.
 
-Your app needs no change. Good to know:
-
-- It's rare: 3 of our 37 everyday test questions, mostly hard "who commanded …" questions. Never for
-  lists, "where" questions or questions outside the corpus.
-- Such a call takes longer, about 10–11 s in all (a normal answer 2–5 s), inside your 45 s timeout, and costs about 3 cents.
-- The result has `meta["search"] == "deeper"` and `shape == "deeper"`. A "Deeper search" badge on it
-  would help users see what happened (optional).
-- Typing "dig deeper" (or "try harder") still works: it digs into the previous question.
-
-**Optional: show the first answer at once.** If you'd like users to read the first answer while the
-deeper one is written, pass `deep_dive="later"`. The first answer then comes back right away, ending
-with "I'm digging deeper into the corpus about … for a fuller answer…", and carries
-`result["dig_deeper"]`. Send its `prompt` as the next question, with the chat history as usual, and
-show the deeper answer under the first:
-
-```python
-result = query(prompt, geo_location=geo, chat_history=agent_turns, api_key=key, deep_dive="later")
-show(result)                                  # the first answer, at once
-agent_turns.append({"query": prompt, "response": result})
-dig = result.get("dig_deeper")                # present only when the agent will dig deeper
-if dig:
-    with st.spinner("Digging deeper…"):
-        deeper = query(dig["prompt"], geo_location=geo, chat_history=agent_turns, api_key=key,
-                       deep_dive="later")
-    show(deeper)                              # starts "I dug deeper for this answer …"
-    agent_turns.append({"query": dig["prompt"], "response": deeper})
-```
-
-`show()` stands for however you add an answer to the chat and the map. The two answers come as two
-messages. `deep_dive="off"` turns digging off (typing "dig deeper" still works).
+Your app needs no change. It's rare (3 of our 37 everyday test questions, mostly hard "who
+commanded …" questions), and such a call takes about 10–11 s (a normal answer 2–5 s), inside your
+45 s timeout. Typing "dig deeper" (or "try harder") also works: it digs into the previous question.
 
 ## 9. Good to know
 

@@ -1308,12 +1308,15 @@ deeper answer takes 6–9 s in all and costs about 3 cents, only when the user a
 
 *Update: automatic, with a notice* (owner's decision, 2026-12-07). An offer and a button add a step
 users must understand, and the UI shows an answer only when the call returns. So when the check above
-passes, the agent digs deeper in the same call (`deep_dive="auto"`, the default) and the answer starts
+passes, the agent digs deeper in the same call (pipeline `deep_dive="auto"`, what `query()` always uses) and
+the answer starts
 "I dug deeper for this answer, reading more of the corpus about …" (subjects, not countries). The first
 answer's calls are counted in the cost, and it stays in the trace. If the deeper call fails or finds
-nothing more, the first answer stands. `deep_dive="later"` returns the first answer at once with
-`dig_deeper`, for a UI that can show a second answer after it (CONNECT_UI.md §8); `"off"` never digs.
-Typing "dig deeper" still works, for a question the check passed over.
+nothing more, the first answer stands. Typing "dig deeper" still works, for a question the check passed
+over. **For the MVP the UI team is asked for nothing** (owner): a deeper answer just takes longer
+(about 10 s) and says so. The pipeline also has `deep_dive="later"` (the first answer at once, with
+`dig_deeper`, then the deeper one when asked) and `"off"`, tested but not exposed in `query()`: kept
+for later UI work (ideas list).
 - **Reading, fixed on 10 new hard questions** (set `deeper_new`). Two of them failed because what
   was read was the wrong text: "Snake Island" lost to "Ukraine" (14,395 paragraphs), and the articles
   named after a subject ("Snake Island campaign", "Battle of Vuhledar") weren't read. Now: events named
@@ -1428,3 +1431,5 @@ Things we chose not to do yet, kept here so we can pick them up if the results c
 | v14 ("head of the Russian military"): when the Russian Armed Forces have no LEADS records, search the linked organizations of the same country first (General Staff holds Gerasimov's) | ③ Retrieve | Seen on the graph with dates (P2-79); not a project question | 2026-11-20 |
 | An event list with a period ("battles in 2023"): keep the events whose article is dated in it | ③ Retrieve | After the presentation (P2-80) | 2026-11-20 |
 | q10: a `common` question whose text says "country" gets the country filter even when the plan doesn't (one line in `_common`); the planner adds it in 2 of 6 tries | ③ Retrieve | Owner to decide (P2-79) | 2026-11-20 |
+| A cheaper `DEEP_MODEL`: Claude Haiku 5.5 (0.2 cents a dig, more hedged) or Gemini 3.8 Flash (1.1 cents, slower), one line in `agent.py` | ⑤ Write (dig deeper) | Owner: Claude Sonnet 5.5 for the MVP presentation, then switch (P2-82) | 2026-12-07 |
+| Show the first answer while the agent digs deeper (`deep_dive="later"` exists in the pipeline: the UI shows the first answer, then sends `dig_deeper.prompt`), or a "Dig deeper" button | UI + ⑥ | Owner: not for the MVP; the UI team isn't asked to change anything (P2-82) | 2026-12-07 |

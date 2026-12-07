@@ -166,7 +166,7 @@ answer falls short ([dig deeper](#dig-deeper)).
 Coordinates are `[longitude, latitude]` (GeoJSON order) everywhere. Inputs and outputs are plain
 Python dicts and lists.
 
-### `query(text_prompt, geo_location=None, chat_history=None, api_key=None, deep_dive="auto") -> dict`
+### `query(text_prompt, geo_location=None, chat_history=None, api_key=None) -> dict`
 
 | Argument | Value |
 |---|---|
@@ -174,7 +174,6 @@ Python dicts and lists.
 | `geo_location` | `None`; a point `{"type": "Point", "coordinates": [lon, lat], "radius_m": 500}` (a distance in the question, like "within 2 km", wins; then `radius_m`; then 1 km); or a polygon `{"type": "Polygon", "coordinates": [[[lon, lat], ...]]}`. Lower-case `"point"` / `"polygon"` are accepted too. |
 | `chat_history` | Previous turns, oldest first: `[{"query": "...", "response": <a dict query() returned>}, ...]`. Keep each result dict as it came. |
 | `api_key` | Your OpenRouter key; optional if `OPENROUTER_API_KEY` is in `AgentRag/.env`. |
-| `deep_dive` | When an answer falls short, [dig deeper](#dig-deeper): `"auto"` (default) in the same call; `"later"` returns the first answer with `dig_deeper`, for a UI that then asks for the deeper one; `"off"` never. |
 
 Input rules (breaking one raises `InvalidRequestError` naming the field):
 
@@ -199,7 +198,6 @@ Input rules (breaking one raises `InvalidRequestError` naming the field):
 | `sources` | The pointers of everything the answer cites. |
 | `map` | `bbox` `[west, south, east, north]` to zoom to (around the places the question is about; with none, the places the answer discusses), and `highlight` (the discussed places' numbers). |
 | `follow_ups` | Up to 3 suggested next questions, ready to send as typed. |
-| `dig_deeper` | Only with `deep_dive="later"`, when the agent will dig deeper (see [Dig deeper](#dig-deeper)): the `prompt` to send next (`"Dig deeper"`), the `question` it will dig into, the subjects it will read `about`, and a one-line `note`. |
 | `did_you_mean` | Other graph entries the question's names could have meant. |
 | `notes` | What each step noticed (prefixed ①–⑤), e.g. "Kyiv is inside: Ukraine", "the map point may be wrong". For debugging and transparency. |
 | `meta` | Question type (`date` for "What happened on 24 February 2022?"), model, number of LLM calls, cost in USD, seconds, and `search`: `deeper` for a dig-deeper answer, else `normal`. |
@@ -253,9 +251,6 @@ P2-82).
   dug deeper for this answer, reading more of the corpus about …". It's rare: 3 of the 37 everyday
   test questions. Never for lists, "where" questions or questions outside the corpus. Such a call
   takes about 10–11 s in all (a normal one 2–5 s).
-- **`deep_dive`** in `query()`: `"auto"` (default, as above); `"later"`: the first answer comes back
-  at once, ending "I'm digging deeper …", with `dig_deeper`, and sending `dig_deeper.prompt` with the
-  chat history returns the deeper answer (CONNECT_UI.md §8); `"off"`: never.
 - **Typing** "dig deeper" or "try harder" (with the chat history), or "Dig deeper: <a question>",
   digs into the previous question, for one the automatic check passed over. After a deeper answer,
   or a question outside the corpus, it gets a short reply with no LLM call.

@@ -145,7 +145,7 @@ class Result(BaseModel):
     sources: list[str] = Field(default_factory=list)   # pointers of everything the answer cites
     map: MapHint = Field(default_factory=MapHint)
     follow_ups: list[str] = Field(default_factory=list)
-    dig_deeper: Optional[DigDeeper] = None   # present when the agent offers a deeper search (P2-82)
+    dig_deeper: Optional[DigDeeper] = None   # never set by query(): pipeline deep_dive="later" only (P2-82)
     did_you_mean: list[Alternative] = Field(default_factory=list)
     notes: list[str] = Field(default_factory=list)
     meta: Meta

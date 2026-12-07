@@ -4,9 +4,9 @@ both run exactly the same steps.
 
 Digging deeper (deep.py, P2-82): when the answer says its material doesn't answer the question and the
 corpus has more about the question's subjects, steps ④ and ⑤ run again with more of the corpus and a
-stronger model. deep_dive says when: "auto" (default) in the same call, the answer starting with a notice;
-"later" returns the first answer with Result.dig_deeper, for a UI that then asks for the deeper one;
-"off" never. Typing "dig deeper" runs it on the previous question.
+stronger model. deep_dive says when: "auto" (default, and what the app uses) in the same call, the answer
+starting with a notice; "later" returns the first answer with Result.dig_deeper, for a future UI that
+then asks for the deeper one (ideas list); "off" never. Typing "dig deeper" runs it on the previous question.
 """
 import time
 from typing import Optional
