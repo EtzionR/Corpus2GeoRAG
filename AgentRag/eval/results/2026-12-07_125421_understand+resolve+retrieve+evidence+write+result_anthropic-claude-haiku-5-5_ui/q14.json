@@ -1,0 +1,4394 @@
+{
+  "answer": "The map area holds 205 places whose paragraphs mention drones and attacks, though no summary passage or passage text was supplied, so this overview rests only on the graph counts. The strongest few by attack records are Donetsk [1] (2 attack records, 58 matching paragraphs), Avdiivka [2] (3 attack records, 42 paragraphs) and Mariupol [3] (2 attack records, 32 paragraphs), followed by Bakhmut [4] and Chasiv Yar [5]. Most of the places sit in Donetsk Oblast (157), with 22 in Luhansk Oblast and 9 in Zaporizhzhia Oblast; Taganrog [7] is the one place listed in Russia (Rostov Oblast).",
+  "answer_plain": "The map area holds 205 places whose paragraphs mention drones and attacks, though no summary passage or passage text was supplied, so this overview rests only on the graph counts. The strongest few by attack records are Donetsk (2 attack records, 58 matching paragraphs), Avdiivka (3 attack records, 42 paragraphs) and Mariupol (2 attack records, 32 paragraphs), followed by Bakhmut and Chasiv Yar. Most of the places sit in Donetsk Oblast (157), with 22 in Luhansk Oblast and 9 in Zaporizhzhia Oblast; Taganrog is the one place listed in Russia (Rostov Oblast).",
+  "status": "answered",
+  "grounded": true,
+  "shape": "list",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Donetsk",
+      "label": "Donetsk",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8013407,
+          48.0158753
+        ]
+      },
+      "why": "ATTACKED in 2 records; 58 matching paragraphs",
+      "sources": [
+        "TEXT_133",
+        "TEXT_3126",
+        "TEXT_6122",
+        "TEXT_9003",
+        "TEXT_12764",
+        "TEXT_18689",
+        "TEXT_18942",
+        "TEXT_24253",
+        "TEXT_30260",
+        "TEXT_30539"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Avdiivka",
+      "label": "Avdiivka",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7466719,
+          48.1338824
+        ]
+      },
+      "why": "ATTACKED in 3 records; 42 matching paragraphs",
+      "sources": [
+        "TEXT_445",
+        "TEXT_2411",
+        "TEXT_6190",
+        "TEXT_12367",
+        "TEXT_18806",
+        "TEXT_20844",
+        "TEXT_20852",
+        "TEXT_20853",
+        "TEXT_20854",
+        "TEXT_20858"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Mariupol",
+      "label": "Mariupol",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5499621,
+          47.0957648
+        ]
+      },
+      "why": "ATTACKED in 2 records; 32 matching paragraphs",
+      "sources": [
+        "TEXT_797",
+        "TEXT_12151",
+        "TEXT_15496",
+        "TEXT_18910",
+        "TEXT_21907",
+        "TEXT_28485",
+        "TEXT_35899",
+        "TEXT_36118",
+        "TEXT_47337",
+        "TEXT_47343"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Bakhmut",
+      "label": "Bakhmut",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0020994,
+          48.5894123
+        ]
+      },
+      "why": "ATTACKED in 2 records; 29 matching paragraphs",
+      "sources": [
+        "TEXT_6135",
+        "TEXT_11502",
+        "TEXT_13379",
+        "TEXT_15975",
+        "TEXT_18244",
+        "TEXT_20975",
+        "TEXT_21005",
+        "TEXT_21185",
+        "TEXT_21187",
+        "TEXT_21689"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Chasiv Yar",
+      "label": "Chasiv Yar",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8373367,
+          48.5873911
+        ]
+      },
+      "why": "ATTACKED in 1 record; 27 matching paragraphs",
+      "sources": [
+        "TEXT_8364",
+        "TEXT_11519",
+        "TEXT_11535",
+        "TEXT_21108",
+        "TEXT_21110",
+        "TEXT_21113",
+        "TEXT_21115",
+        "TEXT_21126",
+        "TEXT_21138",
+        "TEXT_21139"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Pokrovsk",
+      "label": "Pokrovsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.1772482,
+          48.2771086
+        ]
+      },
+      "why": "26 matching paragraphs",
+      "sources": [
+        "TEXT_2154",
+        "TEXT_7269",
+        "TEXT_7458",
+        "TEXT_8933",
+        "TEXT_11520",
+        "TEXT_12764",
+        "TEXT_15769",
+        "TEXT_20884",
+        "TEXT_21151",
+        "TEXT_21689"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Taganrog",
+      "label": "Taganrog",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.928362,
+          47.215495
+        ]
+      },
+      "why": "ATTACKED in 1 record; 21 matching paragraphs",
+      "sources": [
+        "TEXT_6581",
+        "TEXT_18591",
+        "TEXT_56572",
+        "TEXT_56578",
+        "TEXT_75316",
+        "TEXT_75822",
+        "TEXT_76589",
+        "TEXT_76771",
+        "TEXT_76773",
+        "TEXT_76787"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "Vodiane",
+      "label": "Vodiane",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2511582,
+          48.0670233
+        ]
+      },
+      "why": "ATTACKED in 1 record; 20 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80415",
+        "TEXT_80426",
+        "TEXT_80428",
+        "TEXT_80432",
+        "TEXT_80433",
+        "TEXT_80437",
+        "TEXT_80439",
+        "TEXT_80441"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Kostiantynivka",
+      "label": "Kostiantynivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6923755,
+          48.5348985
+        ]
+      },
+      "why": "ATTACKED in 1 record; 14 matching paragraphs",
+      "sources": [
+        "TEXT_11632",
+        "TEXT_21688",
+        "TEXT_21689",
+        "TEXT_22144",
+        "TEXT_30446",
+        "TEXT_43293",
+        "TEXT_74954",
+        "TEXT_75764",
+        "TEXT_76155",
+        "TEXT_76167"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Marinka",
+      "label": "Marinka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5022312,
+          47.9401242
+        ]
+      },
+      "why": "14 matching paragraphs",
+      "sources": [
+        "TEXT_21907",
+        "TEXT_21913",
+        "TEXT_22454",
+        "TEXT_58099",
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80430",
+        "TEXT_80434",
+        "TEXT_80441",
+        "TEXT_80478"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "Kramatorsk",
+      "label": "Kramatorsk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5843812,
+          48.7389415
+        ]
+      },
+      "why": "ATTACKED in 1 record; 11 matching paragraphs",
+      "sources": [
+        "TEXT_121",
+        "TEXT_30446",
+        "TEXT_32291",
+        "TEXT_39665",
+        "TEXT_42536",
+        "TEXT_63234",
+        "TEXT_76690",
+        "TEXT_77725",
+        "TEXT_77804",
+        "TEXT_78119"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "Pisky",
+      "label": "Pisky",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67452,
+          48.06604
+        ]
+      },
+      "why": "13 matching paragraphs",
+      "sources": [
+        "TEXT_12764",
+        "TEXT_58099",
+        "TEXT_80317",
+        "TEXT_80370",
+        "TEXT_80415",
+        "TEXT_80426",
+        "TEXT_80444",
+        "TEXT_80465",
+        "TEXT_80502",
+        "TEXT_80507"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "Krasnohorivka",
+      "label": "Krasnohorivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.50449,
+          48.01068
+        ]
+      },
+      "why": "12 matching paragraphs",
+      "sources": [
+        "TEXT_12764",
+        "TEXT_13379",
+        "TEXT_20854",
+        "TEXT_21727",
+        "TEXT_58099",
+        "TEXT_80370",
+        "TEXT_80444",
+        "TEXT_80464",
+        "TEXT_80480",
+        "TEXT_80484"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "Shyrokyne",
+      "label": "Shyrokyne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.81769,
+          47.09822
+        ]
+      },
+      "why": "ATTACKED in 1 record; 9 matching paragraphs",
+      "sources": [
+        "TEXT_80317",
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80415",
+        "TEXT_80474",
+        "TEXT_80478",
+        "TEXT_80481",
+        "TEXT_80483",
+        "TEXT_80513"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "Luhanske",
+      "label": "Luhanske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.25542,
+          48.43048
+        ]
+      },
+      "why": "11 matching paragraphs",
+      "sources": [
+        "TEXT_78220",
+        "TEXT_80308",
+        "TEXT_80317",
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80390",
+        "TEXT_80437",
+        "TEXT_80438",
+        "TEXT_80464",
+        "TEXT_80465"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "Huliaipole",
+      "label": "Huliaipole",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2656849,
+          47.6655382
+        ]
+      },
+      "why": "ATTACKED in 1 record; 7 matching paragraphs",
+      "sources": [
+        "TEXT_35323",
+        "TEXT_35325",
+        "TEXT_35327",
+        "TEXT_35332",
+        "TEXT_77544",
+        "TEXT_79537",
+        "TEXT_79677"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "Talakivka",
+      "label": "Talakivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7253016,
+          47.1929562
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_80370",
+        "TEXT_80390",
+        "TEXT_80392",
+        "TEXT_80439",
+        "TEXT_80465",
+        "TEXT_80474",
+        "TEXT_80485",
+        "TEXT_80502",
+        "TEXT_80515"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "Ivanivske",
+      "label": "Ivanivske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.924595,
+          48.574936
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_11535",
+        "TEXT_13379",
+        "TEXT_21110",
+        "TEXT_21115",
+        "TEXT_21167",
+        "TEXT_31102",
+        "TEXT_31104",
+        "TEXT_37021",
+        "TEXT_31109"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "Druzhkivka",
+      "label": "Druzhkivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.524945,
+          48.6198614
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_30720",
+        "TEXT_30723",
+        "TEXT_30725",
+        "TEXT_42534",
+        "TEXT_76690",
+        "TEXT_77725",
+        "TEXT_77727",
+        "TEXT_78114"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "Klishchiivka",
+      "label": "Klishchiivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9588768,
+          48.5276741
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_6135",
+        "TEXT_6137",
+        "TEXT_11502",
+        "TEXT_11534",
+        "TEXT_31102",
+        "TEXT_31104",
+        "TEXT_31109",
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "Dobropillia",
+      "label": "Dobropillia",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.0903243,
+          48.4683035
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_6776",
+        "TEXT_7458",
+        "TEXT_60672",
+        "TEXT_66585",
+        "TEXT_75824",
+        "TEXT_76208",
+        "TEXT_76265",
+        "TEXT_77271"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "Stepove",
+      "label": "Stepove",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.453964,
+          47.88707
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_11531",
+        "TEXT_20852",
+        "TEXT_20853",
+        "TEXT_20854",
+        "TEXT_20865",
+        "TEXT_35323",
+        "TEXT_44794",
+        "TEXT_72777"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "Lyman",
+      "label": "Lyman",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8168012,
+          48.9801314
+        ]
+      },
+      "why": "ATTACKED in 1 record; 5 matching paragraphs",
+      "sources": [
+        "TEXT_32583",
+        "TEXT_55629",
+        "TEXT_63234",
+        "TEXT_77178",
+        "TEXT_78318"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "Zaitseve",
+      "label": "Zaitseve",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.02643,
+          48.40087
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_79505",
+        "TEXT_80343",
+        "TEXT_80426",
+        "TEXT_80465",
+        "TEXT_80474",
+        "TEXT_80484",
+        "TEXT_80518"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "Opytne",
+      "label": "Opytne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7192788,
+          48.0965542
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_12764",
+        "TEXT_58097",
+        "TEXT_80343",
+        "TEXT_80415",
+        "TEXT_80474",
+        "TEXT_80478",
+        "TEXT_80484"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "Andriivka",
+      "label": "Andriivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.643724,
+          47.4688005
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_6135",
+        "TEXT_6137",
+        "TEXT_11534",
+        "TEXT_11535",
+        "TEXT_31102",
+        "TEXT_31104",
+        "TEXT_31109"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "Novoluhanske",
+      "label": "Novoluhanske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.1734964,
+          48.4290318
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80431",
+        "TEXT_80443",
+        "TEXT_80464",
+        "TEXT_80502",
+        "TEXT_80503"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "Alchevsk",
+      "label": "Alchevsk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8010178,
+          48.4701987
+        ]
+      },
+      "why": "ATTACKED in 2 records; 3 matching paragraphs",
+      "sources": [
+        "TEXT_76787",
+        "TEXT_77360",
+        "TEXT_77836"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "Horlivka",
+      "label": "Horlivka",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0027664,
+          48.3058686
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_55203",
+        "TEXT_75037",
+        "TEXT_75580",
+        "TEXT_75950",
+        "TEXT_76295",
+        "TEXT_80124"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "Siverskyi Donets River",
+      "label": "Siverskyi Donets River",
+      "kind": "river",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.2624823,
+          49.0235376
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_77413",
+        "TEXT_47381",
+        "TEXT_6135",
+        "TEXT_21120",
+        "TEXT_21138",
+        "TEXT_21143"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "Popasna",
+      "label": "Popasna",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3777033,
+          48.6322687
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_503",
+        "TEXT_80317",
+        "TEXT_80390",
+        "TEXT_80433",
+        "TEXT_80438",
+        "TEXT_80518"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "Pavlopil",
+      "label": "Pavlopil",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.779287,
+          47.2652488
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80443",
+        "TEXT_80444",
+        "TEXT_80484",
+        "TEXT_80516"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "Krymske",
+      "label": "Krymske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8664382,
+          48.4096137
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80390",
+        "TEXT_80405",
+        "TEXT_80480",
+        "TEXT_80507"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "Svitlodarsk",
+      "label": "Svitlodarsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.22349,
+          48.43803
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80429",
+        "TEXT_80441",
+        "TEXT_80474",
+        "TEXT_80517"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "Novozvanivka",
+      "label": "Novozvanivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.362202,
+          48.584629
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_80317",
+        "TEXT_80390",
+        "TEXT_80480",
+        "TEXT_80483",
+        "TEXT_80503"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "Novomykhailivka",
+      "label": "Novomykhailivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4863822,
+          47.8552316
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_13379",
+        "TEXT_21913",
+        "TEXT_31109",
+        "TEXT_80415",
+        "TEXT_80507"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "Shumy",
+      "label": "Shumy",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9333,
+          48.38096
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_80428",
+        "TEXT_80431",
+        "TEXT_80465",
+        "TEXT_80483",
+        "TEXT_80502"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "Hranitne",
+      "label": "Hranitne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.866983,
+          47.4593941
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_503",
+        "TEXT_22429",
+        "TEXT_77410",
+        "TEXT_80489",
+        "TEXT_80518"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "Sloviansk",
+      "label": "Sloviansk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6058241,
+          48.8522691
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_30446",
+        "TEXT_63232",
+        "TEXT_76592",
+        "TEXT_77725"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "Izium",
+      "label": "Izium",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2784093,
+          49.1913202
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_21478",
+        "TEXT_37095",
+        "TEXT_63232",
+        "TEXT_69452"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "Toretsk",
+      "label": "Toretsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8501378,
+          48.3970469
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_83",
+        "TEXT_21151",
+        "TEXT_76102",
+        "TEXT_78268"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "Soledar",
+      "label": "Soledar",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0671791,
+          48.6956698
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_22144",
+        "TEXT_22157",
+        "TEXT_31087",
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "Vuhledar",
+      "label": "Vuhledar",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2460771,
+          47.7809924
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_2896",
+        "TEXT_22290",
+        "TEXT_30471",
+        "TEXT_42528"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "Donetsk International Airport",
+      "label": "Donetsk International Airport",
+      "kind": "aeroway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7408016,
+          48.0713844
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_76814",
+        "TEXT_77349",
+        "TEXT_77849",
+        "TEXT_78031"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "Velyka Novosilka",
+      "label": "Velyka Novosilka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8396472,
+          47.8436751
+        ]
+      },
+      "why": "ATTACKED in 1 record; 2 matching paragraphs",
+      "sources": [
+        "TEXT_29288",
+        "TEXT_35323"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "Hnutove",
+      "label": "Hnutove",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7501111,
+          47.2069911
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80405",
+        "TEXT_80503",
+        "TEXT_80515"
+      ]
+    },
+    {
+      "number": 47,
+      "id": "Balakliia",
+      "label": "Balakliia",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8397826,
+          49.4521336
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_57360",
+        "TEXT_77713",
+        "TEXT_77879",
+        "TEXT_11531"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "Olenivka",
+      "label": "Olenivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6486936,
+          47.829391
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_15756",
+        "TEXT_18689",
+        "TEXT_65127",
+        "TEXT_78448"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "Novhorodske",
+      "label": "Novhorodske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8365875,
+          48.3320198
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_80370",
+        "TEXT_80464",
+        "TEXT_80465",
+        "TEXT_80474"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "Starohnativka",
+      "label": "Starohnativka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7738961,
+          47.5420582
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_80433",
+        "TEXT_80474",
+        "TEXT_80478",
+        "TEXT_80485"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "Yenakiieve",
+      "label": "Yenakiieve",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.185045,
+          48.2305107
+        ]
+      },
+      "why": "ATTACKED in 1 record; 2 matching paragraphs",
+      "sources": [
+        "TEXT_77259",
+        "TEXT_77346"
+      ]
+    },
+    {
+      "number": 52,
+      "id": "Novomykolaivka",
+      "label": "Novomykolaivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.37411,
+          48.56335
+        ]
+      },
+      "why": "ATTACKED in 1 record; 2 matching paragraphs",
+      "sources": [
+        "TEXT_35323",
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 53,
+      "id": "Zolote-4",
+      "label": "Zolote-4",
+      "kind": "building",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.5064646,
+          48.7079981
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "uncertain": "geocoded as a building with importance 0.00",
+      "sources": [
+        "TEXT_80390",
+        "TEXT_80432",
+        "TEXT_80443",
+        "TEXT_80474"
+      ]
+    },
+    {
+      "number": 54,
+      "id": "Donetsk People's Republic",
+      "label": "Donetsk People's Republic",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8003465,
+          48.0089299
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.39",
+      "sources": [
+        "TEXT_50621",
+        "TEXT_61720",
+        "TEXT_66586"
+      ]
+    },
+    {
+      "number": 55,
+      "id": "Volnovakha",
+      "label": "Volnovakha",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4934079,
+          47.6014517
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_503",
+        "TEXT_76024",
+        "TEXT_78107"
+      ]
+    },
+    {
+      "number": 56,
+      "id": "Kurakhove",
+      "label": "Kurakhove",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2826414,
+          47.9835214
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_11441",
+        "TEXT_11756",
+        "TEXT_41088"
+      ]
+    },
+    {
+      "number": 57,
+      "id": "Myrnohrad",
+      "label": "Myrnohrad",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2591,
+          48.30791
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_55841",
+        "TEXT_55842",
+        "TEXT_75824"
+      ]
+    },
+    {
+      "number": 58,
+      "id": "Novoazovsk",
+      "label": "Novoazovsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0830911,
+          47.1138718
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_75744",
+        "TEXT_77375",
+        "TEXT_80058"
+      ]
+    },
+    {
+      "number": 59,
+      "id": "Nevelske",
+      "label": "Nevelske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5718822,
+          48.0623215
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_56122",
+        "TEXT_80480",
+        "TEXT_80517"
+      ]
+    },
+    {
+      "number": 60,
+      "id": "Yasynuvata",
+      "label": "Yasynuvata",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8590172,
+          48.1270606
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_58099",
+        "TEXT_77049",
+        "TEXT_77179"
+      ]
+    },
+    {
+      "number": 61,
+      "id": "Shakhove",
+      "label": "Shakhove",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3304983,
+          48.4649139
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_66585",
+        "TEXT_66586",
+        "TEXT_66589"
+      ]
+    },
+    {
+      "number": 62,
+      "id": "Chermalyk",
+      "label": "Chermalyk",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.806064,
+          47.3144247
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80370",
+        "TEXT_80441"
+      ]
+    },
+    {
+      "number": 63,
+      "id": "Rodynske",
+      "label": "Rodynske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.203369,
+          48.3539878
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_7458",
+        "TEXT_18942",
+        "TEXT_77094"
+      ]
+    },
+    {
+      "number": 64,
+      "id": "Pyshchevyk",
+      "label": "Pyshchevyk",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.79236,
+          47.24147
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_80415",
+        "TEXT_80465",
+        "TEXT_80516"
+      ]
+    },
+    {
+      "number": 65,
+      "id": "Berdychi",
+      "label": "Berdychi",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6462656,
+          48.1956421
+        ]
+      },
+      "why": "ATTACKED in 1 record; 1 matching paragraphs",
+      "sources": [
+        "TEXT_74392"
+      ]
+    },
+    {
+      "number": 66,
+      "id": "Synelnykove Raion",
+      "label": "Synelnykove Raion",
+      "kind": "district",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0605474,
+          48.2395358
+        ]
+      },
+      "why": "ATTACKED in 1 record; 1 matching paragraphs",
+      "sources": [
+        "TEXT_61995"
+      ]
+    },
+    {
+      "number": 67,
+      "id": "Kotliarivka",
+      "label": "Kotliarivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.9340687,
+          48.1412691
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_12766",
+        "TEXT_48500",
+        "TEXT_77702"
+      ]
+    },
+    {
+      "number": 68,
+      "id": "20 Donetsk – Kramatorsk",
+      "label": "20 Donetsk – Kramatorsk",
+      "kind": "building",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3719395,
+          48.6766812
+        ]
+      },
+      "why": "ATTACKED in 1 record; 1 matching paragraphs",
+      "uncertain": "geocoded as a building with importance 0.00",
+      "sources": [
+        "TEXT_21688"
+      ]
+    },
+    {
+      "number": 69,
+      "id": "Debaltseve",
+      "label": "Debaltseve",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3999096,
+          48.3396839
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_503",
+        "TEXT_76585"
+      ]
+    },
+    {
+      "number": 70,
+      "id": "Azovstal",
+      "label": "Azovstal",
+      "kind": "man_made",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5991312,
+          47.106171
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_57363",
+        "TEXT_82854"
+      ]
+    },
+    {
+      "number": 71,
+      "id": "Kreminna",
+      "label": "Kreminna",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.2178525,
+          49.0463189
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_19821",
+        "TEXT_43560"
+      ]
+    },
+    {
+      "number": 72,
+      "id": "Makiivka",
+      "label": "Makiivka",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9635093,
+          48.0448144
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_77179",
+        "TEXT_78696"
+      ]
+    },
+    {
+      "number": 73,
+      "id": "Starobilsk",
+      "label": "Starobilsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.897386,
+          49.2822424
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_7812",
+        "TEXT_7826"
+      ]
+    },
+    {
+      "number": 74,
+      "id": "Novotroitske",
+      "label": "Novotroitske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5817221,
+          47.7167369
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_80343",
+        "TEXT_80465"
+      ]
+    },
+    {
+      "number": 75,
+      "id": "Mykolaivka",
+      "label": "Mykolaivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7619191,
+          48.8610868
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_11531",
+        "TEXT_76649"
+      ]
+    },
+    {
+      "number": 76,
+      "id": "Katerynivka",
+      "label": "Katerynivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3455878,
+          47.8756389
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_80438",
+        "TEXT_80483"
+      ]
+    },
+    {
+      "number": 77,
+      "id": "Shakhtarsk",
+      "label": "Shakhtarsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.4459474,
+          48.0550423
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_77844",
+        "TEXT_77899"
+      ]
+    },
+    {
+      "number": 78,
+      "id": "Ivanivka",
+      "label": "Ivanivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.9352,
+          48.23788
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_11531",
+        "TEXT_76171"
+      ]
+    },
+    {
+      "number": 79,
+      "id": "Urozhaine",
+      "label": "Urozhaine",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8174941,
+          47.7528856
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_6119",
+        "TEXT_77314"
+      ]
+    },
+    {
+      "number": 80,
+      "id": "Kadiivka",
+      "label": "Kadiivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6499847,
+          48.5595971
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_12696",
+        "TEXT_76845"
+      ]
+    },
+    {
+      "number": 81,
+      "id": "Staromaiorske",
+      "label": "Staromaiorske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.7961136,
+          47.7528807
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_6119",
+        "TEXT_29288"
+      ]
+    },
+    {
+      "number": 82,
+      "id": "Berezove",
+      "label": "Berezove",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5815729,
+          47.7676968
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_35323",
+        "TEXT_80516"
+      ]
+    },
+    {
+      "number": 83,
+      "id": "Pervomaiske",
+      "label": "Pervomaiske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.77693,
+          47.99446
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_20844",
+        "TEXT_58099"
+      ]
+    },
+    {
+      "number": 84,
+      "id": "Khromove",
+      "label": "Khromove",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9453103,
+          48.599054
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_11534",
+        "TEXT_70532"
+      ]
+    },
+    {
+      "number": 85,
+      "id": "Zhuravka",
+      "label": "Zhuravka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3674476,
+          48.226722
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_7241",
+        "TEXT_51916"
+      ]
+    },
+    {
+      "number": 86,
+      "id": "Kirovske",
+      "label": "Kirovske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3545249,
+          48.1456309
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_77391",
+        "TEXT_79759"
+      ]
+    },
+    {
+      "number": 87,
+      "id": "Lozova",
+      "label": "Lozova",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3160254,
+          48.8842428
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_60712",
+        "TEXT_77220"
+      ]
+    },
+    {
+      "number": 88,
+      "id": "Kurdiumivka",
+      "label": "Kurdiumivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9568757,
+          48.4683008
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_31102",
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 89,
+      "id": "Berkhivka Reservoir",
+      "label": "Berkhivka Reservoir",
+      "kind": "reservoir",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9482475,
+          48.637313
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_31102",
+        "TEXT_31104"
+      ]
+    },
+    {
+      "number": 90,
+      "id": "Myrne",
+      "label": "Myrne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7344444,
+          47.4242451
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_77367",
+        "TEXT_36218"
+      ]
+    },
+    {
+      "number": 91,
+      "id": "Khartsyzk",
+      "label": "Khartsyzk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.149804,
+          48.0339524
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_75966",
+        "TEXT_77065"
+      ]
+    },
+    {
+      "number": 92,
+      "id": "Zuhres",
+      "label": "Zuhres",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.2699093,
+          48.0181156
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_77884",
+        "TEXT_77899"
+      ]
+    },
+    {
+      "number": 93,
+      "id": "Bilozerske",
+      "label": "Bilozerske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.05791,
+          48.53313
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_6776",
+        "TEXT_77271"
+      ]
+    },
+    {
+      "number": 94,
+      "id": "Bilytske",
+      "label": "Bilytske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.176481,
+          48.4078477
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_7458",
+        "TEXT_18942"
+      ]
+    },
+    {
+      "number": 95,
+      "id": "Illinivka",
+      "label": "Illinivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6694494,
+          48.493953
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_21688",
+        "TEXT_21689"
+      ]
+    },
+    {
+      "number": 96,
+      "id": "Nykanorivka",
+      "label": "Nykanorivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.257187,
+          48.4192667
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_6776",
+        "TEXT_44627"
+      ]
+    },
+    {
+      "number": 97,
+      "id": "Taganrog-Central",
+      "label": "Taganrog-Central",
+      "kind": "aeroway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8481297,
+          47.24448
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_76908",
+        "TEXT_78053"
+      ]
+    },
+    {
+      "number": 98,
+      "id": "Sievierodonetsk",
+      "label": "Sievierodonetsk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.4936475,
+          48.9478698
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_22112"
+      ]
+    },
+    {
+      "number": 99,
+      "id": "Bilohorivka",
+      "label": "Bilohorivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.2472032,
+          48.924437
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_22333"
+      ]
+    },
+    {
+      "number": 100,
+      "id": "Rubizhne",
+      "label": "Rubizhne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3725819,
+          49.0329045
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_79277"
+      ]
+    },
+    {
+      "number": 101,
+      "id": "Zolote",
+      "label": "Zolote",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.5121584,
+          48.6901104
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80343"
+      ]
+    },
+    {
+      "number": 102,
+      "id": "Novopavlivka",
+      "label": "Novopavlivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2285647,
+          48.2509926
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_9003"
+      ]
+    },
+    {
+      "number": 103,
+      "id": "Svatove",
+      "label": "Svatove",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.1456729,
+          49.4176663
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_75427"
+      ]
+    },
+    {
+      "number": 104,
+      "id": "Selydove",
+      "label": "Selydove",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3018277,
+          48.1478202
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76585"
+      ]
+    },
+    {
+      "number": 105,
+      "id": "Ocheretyne",
+      "label": "Ocheretyne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6129934,
+          48.2428705
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_21151"
+      ]
+    },
+    {
+      "number": 106,
+      "id": "Snizhne",
+      "label": "Snizhne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7634612,
+          48.0220754
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76903"
+      ]
+    },
+    {
+      "number": 107,
+      "id": "Zalizne",
+      "label": "Zalizne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8822759,
+          48.3734757
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_13379"
+      ]
+    },
+    {
+      "number": 108,
+      "id": "Torez",
+      "label": "Torez",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.618137,
+          48.0261217
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77899"
+      ]
+    },
+    {
+      "number": 109,
+      "id": "Blahodatne",
+      "label": "Blahodatne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4193794,
+          47.6992867
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 110,
+      "id": "Hrodivka",
+      "label": "Hrodivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.37892,
+          48.26294
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_1965"
+      ]
+    },
+    {
+      "number": 111,
+      "id": "Pivnichne",
+      "label": "Pivnichne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9018986,
+          48.3866143
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_78268"
+      ]
+    },
+    {
+      "number": 112,
+      "id": "Dokuchaievsk",
+      "label": "Dokuchaievsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6715943,
+          47.7499257
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77899"
+      ]
+    },
+    {
+      "number": 113,
+      "id": "Kalmius River",
+      "label": "Kalmius River",
+      "kind": "river",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9336879,
+          47.5174974
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80489"
+      ]
+    },
+    {
+      "number": 114,
+      "id": "Volodymyrivka",
+      "label": "Volodymyrivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.405817,
+          47.7266739
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_66589"
+      ]
+    },
+    {
+      "number": 115,
+      "id": "Lozove",
+      "label": "Lozove",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.64062,
+          48.0038678
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_58099"
+      ]
+    },
+    {
+      "number": 116,
+      "id": "Pokrovske",
+      "label": "Pokrovske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2333808,
+          47.9808528
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77778"
+      ]
+    },
+    {
+      "number": 117,
+      "id": "Novohryhorivka",
+      "label": "Novohryhorivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4194003,
+          48.5760732
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76585"
+      ]
+    },
+    {
+      "number": 118,
+      "id": "Trokhizbenka",
+      "label": "Trokhizbenka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.967495,
+          48.754524
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_13151"
+      ]
+    },
+    {
+      "number": 119,
+      "id": "Uspenivka",
+      "label": "Uspenivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2291246,
+          47.9172764
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 120,
+      "id": "Hirnyk",
+      "label": "Hirnyk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3723976,
+          48.0567943
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76549"
+      ]
+    },
+    {
+      "number": 121,
+      "id": "Starobesheve",
+      "label": "Starobesheve",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0252111,
+          47.749822
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80058"
+      ]
+    },
+    {
+      "number": 122,
+      "id": "Taramchuk",
+      "label": "Taramchuk",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5805371,
+          47.8033221
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80518"
+      ]
+    },
+    {
+      "number": 123,
+      "id": "Lastochkyne",
+      "label": "Lastochkyne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6817229,
+          48.1484198
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_20937"
+      ]
+    },
+    {
+      "number": 124,
+      "id": "Orikhovo-Vasylivka",
+      "label": "Orikhovo-Vasylivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.88944,
+          48.6763
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_31104"
+      ]
+    },
+    {
+      "number": 125,
+      "id": "Polohy Raion",
+      "label": "Polohy Raion",
+      "kind": "district",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.4483018,
+          47.4240821
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77286"
+      ]
+    },
+    {
+      "number": 126,
+      "id": "Prohres",
+      "label": "Prohres",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4927159,
+          48.2441121
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_55794"
+      ]
+    },
+    {
+      "number": 127,
+      "id": "Torske",
+      "label": "Torske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9561085,
+          49.0234501
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_8651"
+      ]
+    },
+    {
+      "number": 128,
+      "id": "Kruta Balka",
+      "label": "Kruta Balka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8209919,
+          48.1477166
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_56122"
+      ]
+    },
+    {
+      "number": 129,
+      "id": "Sieverne",
+      "label": "Sieverne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6855636,
+          48.0829812
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_20844"
+      ]
+    },
+    {
+      "number": 130,
+      "id": "Vremivka",
+      "label": "Vremivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8145,
+          47.8343
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_25655"
+      ]
+    },
+    {
+      "number": 131,
+      "id": "Paraskoviivka",
+      "label": "Paraskoviivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4445154,
+          47.8681484
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 132,
+      "id": "Slavne",
+      "label": "Slavne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5674078,
+          47.8364665
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80474"
+      ]
+    },
+    {
+      "number": 133,
+      "id": "Hryshyne",
+      "label": "Hryshyne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.0807676,
+          48.3268147
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_18942"
+      ]
+    },
+    {
+      "number": 134,
+      "id": "Komyshuvakha",
+      "label": "Komyshuvakha",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.45582,
+          48.64025
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77725"
+      ]
+    },
+    {
+      "number": 135,
+      "id": "Lebedynske",
+      "label": "Lebedynske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.75065,
+          47.12611
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80415"
+      ]
+    },
+    {
+      "number": 136,
+      "id": "Nikolske",
+      "label": "Nikolske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3162144,
+          47.2004406
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_6122"
+      ]
+    },
+    {
+      "number": 137,
+      "id": "Staromykhailivka",
+      "label": "Staromykhailivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.583087,
+          48.0001996
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_58099"
+      ]
+    },
+    {
+      "number": 138,
+      "id": "Berkhivka",
+      "label": "Berkhivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.96188,
+          48.64317
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 139,
+      "id": "Krasna Hora",
+      "label": "Krasna Hora",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0156184,
+          48.6626919
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 140,
+      "id": "Mineralne",
+      "label": "Mineralne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.83288,
+          48.10252
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80439"
+      ]
+    },
+    {
+      "number": 141,
+      "id": "Novohnativka",
+      "label": "Novohnativka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6963315,
+          47.6404875
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80485"
+      ]
+    },
+    {
+      "number": 142,
+      "id": "Dobropillia–Kramatorsk",
+      "label": "Dobropillia–Kramatorsk",
+      "kind": "historic",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.0885556,
+          48.4702022
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_6776"
+      ]
+    },
+    {
+      "number": 143,
+      "id": "Industrialnyi",
+      "label": "Industrialnyi",
+      "kind": "neighbourhood",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7787631,
+          48.4706868
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_29636"
+      ]
+    },
+    {
+      "number": 144,
+      "id": "Kurakhivka",
+      "label": "Kurakhivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.37171,
+          48.02982
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76549"
+      ]
+    },
+    {
+      "number": 145,
+      "id": "Solodke",
+      "label": "Solodke",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4922207,
+          47.7895397
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 146,
+      "id": "Stupochky",
+      "label": "Stupochky",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8269375,
+          48.5366353
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_21167"
+      ]
+    },
+    {
+      "number": 147,
+      "id": "Ternove",
+      "label": "Ternove",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.5581407,
+          48.0076081
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35323"
+      ]
+    },
+    {
+      "number": 148,
+      "id": "Zelene",
+      "label": "Zelene",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.1961186,
+          48.2152336
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_6663"
+      ]
+    },
+    {
+      "number": 149,
+      "id": "Chornukhyne",
+      "label": "Chornukhyne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.50193,
+          48.32783
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80343"
+      ]
+    },
+    {
+      "number": 150,
+      "id": "Holmivskyi",
+      "label": "Holmivskyi",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0884035,
+          48.4043865
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_75580"
+      ]
+    },
+    {
+      "number": 151,
+      "id": "Kotlyne",
+      "label": "Kotlyne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.0501236,
+          48.2553656
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_8933"
+      ]
+    },
+    {
+      "number": 152,
+      "id": "Preobrazhenka",
+      "label": "Preobrazhenka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.9830534,
+          48.1150065
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77367"
+      ]
+    },
+    {
+      "number": 153,
+      "id": "Sofiivka",
+      "label": "Sofiivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.513553,
+          48.7411144
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_79677"
+      ]
+    },
+    {
+      "number": 154,
+      "id": "Stepne",
+      "label": "Stepne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5472476,
+          47.7955881
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_56122"
+      ]
+    },
+    {
+      "number": 155,
+      "id": "Lozuvatske",
+      "label": "Lozuvatske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5147521,
+          48.2756795
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_55794"
+      ]
+    },
+    {
+      "number": 156,
+      "id": "Oleksiievo-Druzhkivka",
+      "label": "Oleksiievo-Druzhkivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6044657,
+          48.5785754
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_21688"
+      ]
+    },
+    {
+      "number": 157,
+      "id": "Ozarianivka",
+      "label": "Ozarianivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9548643,
+          48.450343
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_58097"
+      ]
+    },
+    {
+      "number": 158,
+      "id": "Pryiutne",
+      "label": "Pryiutne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.666794,
+          47.729904
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_42526"
+      ]
+    },
+    {
+      "number": 159,
+      "id": "Vysoke",
+      "label": "Vysoke",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0602064,
+          47.94279
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35327"
+      ]
+    },
+    {
+      "number": 160,
+      "id": "Yanchur river",
+      "label": "Yanchur river",
+      "kind": "stream",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.4547396,
+          47.7410117
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 161,
+      "id": "Dalnie",
+      "label": "Dalnie",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.27069,
+          47.94451
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76729"
+      ]
+    },
+    {
+      "number": 162,
+      "id": "Hrodivka settlement hromada",
+      "label": "Hrodivka settlement hromada",
+      "kind": "municipality",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4439048,
+          48.2935212
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_66589"
+      ]
+    },
+    {
+      "number": 163,
+      "id": "Markyne",
+      "label": "Markyne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.1805343,
+          47.1873152
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_75341"
+      ]
+    },
+    {
+      "number": 164,
+      "id": "Nadiivka",
+      "label": "Nadiivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5625,
+          49.09687
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_37897"
+      ]
+    },
+    {
+      "number": 165,
+      "id": "Novoselivka Persha",
+      "label": "Novoselivka Persha",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.53015,
+          48.1971
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_78107"
+      ]
+    },
+    {
+      "number": 166,
+      "id": "Novoselydivka",
+      "label": "Novoselydivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2920551,
+          48.0555204
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_51914"
+      ]
+    },
+    {
+      "number": 167,
+      "id": "Shevchenko Pershe",
+      "label": "Shevchenko Pershe",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4030464,
+          48.3711462
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_55831"
+      ]
+    },
+    {
+      "number": 168,
+      "id": "Ternivka",
+      "label": "Ternivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0713859,
+          48.522139
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76605"
+      ]
+    },
+    {
+      "number": 169,
+      "id": "Uzhivka",
+      "label": "Uzhivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.853096,
+          47.143864
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_80437"
+      ]
+    },
+    {
+      "number": 170,
+      "id": "Yelyzavetivka",
+      "label": "Yelyzavetivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3034198,
+          47.8868463
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_25282"
+      ]
+    },
+    {
+      "number": 171,
+      "id": "Zherebets River",
+      "label": "Zherebets River",
+      "kind": "river",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9778636,
+          49.182168
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77178"
+      ]
+    },
+    {
+      "number": 172,
+      "id": "Aidar River",
+      "label": "Aidar River",
+      "kind": "river",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.9648215,
+          49.4187006
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77395"
+      ]
+    },
+    {
+      "number": 173,
+      "id": "Balahan",
+      "label": "Balahan",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2971422,
+          48.2927468
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_55841"
+      ]
+    },
+    {
+      "number": 174,
+      "id": "Berestok",
+      "label": "Berestok",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6947513,
+          48.478384
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_21688"
+      ]
+    },
+    {
+      "number": 175,
+      "id": "Koptieve",
+      "label": "Koptieve",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.36519,
+          48.38138
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_55831"
+      ]
+    },
+    {
+      "number": 176,
+      "id": "Krasnohirske",
+      "label": "Krasnohirske",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.352119,
+          47.817471
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 177,
+      "id": "Novouspenivske",
+      "label": "Novouspenivske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3905902,
+          47.7425301
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 178,
+      "id": "Novyi Svit",
+      "label": "Novyi Svit",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0211415,
+          47.8066532
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77863"
+      ]
+    },
+    {
+      "number": 179,
+      "id": "Oleksandrivskyi",
+      "label": "Oleksandrivskyi",
+      "kind": "borough",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7951167,
+          47.9758001
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_89187"
+      ]
+    },
+    {
+      "number": 180,
+      "id": "Olhivske",
+      "label": "Olhivske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.53297,
+          47.735592
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35323"
+      ]
+    },
+    {
+      "number": 181,
+      "id": "Pokrovka",
+      "label": "Pokrovka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.2779014,
+          47.9347466
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_55286"
+      ]
+    },
+    {
+      "number": 182,
+      "id": "Rybne",
+      "label": "Rybne",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.342297,
+          47.813103
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 183,
+      "id": "Viroliubivka",
+      "label": "Viroliubivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7140902,
+          48.6128952
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_74954"
+      ]
+    },
+    {
+      "number": 184,
+      "id": "Yablukove",
+      "label": "Yablukove",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.325951,
+          47.727699
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 185,
+      "id": "Dacha",
+      "label": "Dacha",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0431462,
+          48.4423992
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_79505"
+      ]
+    },
+    {
+      "number": 186,
+      "id": "Druzhne",
+      "label": "Druzhne",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.28186,
+          48.19805
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76866"
+      ]
+    },
+    {
+      "number": 187,
+      "id": "Dubovo-Vasylivka",
+      "label": "Dubovo-Vasylivka",
+      "kind": "hamlet",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9303,
+          48.64952
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_31104"
+      ]
+    },
+    {
+      "number": 188,
+      "id": "Karlivske Reservoir",
+      "label": "Karlivske Reservoir",
+      "kind": "water",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5017545,
+          48.1195031
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_78979"
+      ]
+    },
+    {
+      "number": 189,
+      "id": "Sarabash",
+      "label": "Sarabash",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.791248,
+          47.761341
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_24253"
+      ]
+    },
+    {
+      "number": 190,
+      "id": "Matveyev Kurgan",
+      "label": "Matveyev Kurgan",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.861942,
+          47.568459
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77749"
+      ]
+    },
+    {
+      "number": 191,
+      "id": "Okhotnyche",
+      "label": "Okhotnyche",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.07532,
+          48.09196
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_35325"
+      ]
+    },
+    {
+      "number": 192,
+      "id": "Vovchoiarivka",
+      "label": "Vovchoiarivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3714519,
+          48.8419048
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_22144"
+      ]
+    },
+    {
+      "number": 193,
+      "id": "Chervonohvardiiske",
+      "label": "Chervonohvardiiske",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.7530254,
+          48.5945087
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77314"
+      ]
+    },
+    {
+      "number": 194,
+      "id": "Huselske",
+      "label": "Huselske",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.1160642,
+          47.9956542
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76884"
+      ]
+    },
+    {
+      "number": 195,
+      "id": "Kosmichnyi district",
+      "label": "Kosmichnyi district",
+      "kind": "residential",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6152159,
+          47.156728
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_89185"
+      ]
+    },
+    {
+      "number": 196,
+      "id": "Kyivskyi Avenue",
+      "label": "Kyivskyi Avenue",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7782917,
+          48.0507099
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "uncertain": "geocoded as a road with importance 0.05",
+      "sources": [
+        "TEXT_76712"
+      ]
+    },
+    {
+      "number": 197,
+      "id": "Novokrasnianka",
+      "label": "Novokrasnianka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.267101,
+          49.139439
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_76578"
+      ]
+    },
+    {
+      "number": 198,
+      "id": "Osykove",
+      "label": "Osykove",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6219388,
+          48.5655563
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_21688"
+      ]
+    },
+    {
+      "number": 199,
+      "id": "Sultan Suleiman Mosque",
+      "label": "Sultan Suleiman Mosque",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5189954,
+          47.0772902
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.35",
+      "sources": [
+        "TEXT_63086"
+      ]
+    },
+    {
+      "number": 200,
+      "id": "Sviatohorivka",
+      "label": "Sviatohorivka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.0399262,
+          48.4855523
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77271"
+      ]
+    },
+    {
+      "number": 201,
+      "id": "Taganrog Airport",
+      "label": "Taganrog Airport",
+      "kind": "aeroway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.8595825,
+          47.1967834
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_51845"
+      ]
+    },
+    {
+      "number": 202,
+      "id": "Vasylkivka",
+      "label": "Vasylkivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.03035,
+          48.21041
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_77132"
+      ]
+    },
+    {
+      "number": 203,
+      "id": "Donetsk Oblast",
+      "label": "Donetsk Oblast",
+      "kind": "state",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7809825,
+          47.9212914
+        ]
+      },
+      "why": "ATTACKED in 2 records; 81 matching paragraphs",
+      "sources": [
+        "TEXT_1491",
+        "TEXT_2896",
+        "TEXT_8651",
+        "TEXT_8933",
+        "TEXT_11535",
+        "TEXT_11690",
+        "TEXT_11755",
+        "TEXT_12764",
+        "TEXT_12766",
+        "TEXT_19821"
+      ]
+    },
+    {
+      "number": 204,
+      "id": "Luhansk Oblast",
+      "label": "Luhansk Oblast",
+      "kind": "state",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.9150477,
+          49.2724587
+        ]
+      },
+      "why": "33 matching paragraphs",
+      "sources": [
+        "TEXT_7812",
+        "TEXT_35899",
+        "TEXT_43560",
+        "TEXT_47370",
+        "TEXT_55631",
+        "TEXT_74388",
+        "TEXT_74432",
+        "TEXT_75076",
+        "TEXT_75130",
+        "TEXT_75427"
+      ]
+    },
+    {
+      "number": 205,
+      "id": "Donbas",
+      "label": "Donbas",
+      "kind": "region",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3480151,
+          48.59687505
+        ]
+      },
+      "why": "17 matching paragraphs",
+      "sources": [
+        "TEXT_11459",
+        "TEXT_15715",
+        "TEXT_20329",
+        "TEXT_22429",
+        "TEXT_31189",
+        "TEXT_35925",
+        "TEXT_56122",
+        "TEXT_57174",
+        "TEXT_57363",
+        "TEXT_69452"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 201,
+      "places": [
+        203,
+        204
+      ],
+      "children": [
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 157,
+          "places": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            20,
+            21,
+            23,
+            24,
+            25,
+            26,
+            27,
+            29,
+            32,
+            33,
+            34,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            48,
+            49,
+            50,
+            51,
+            52,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            67,
+            68,
+            69,
+            70,
+            72,
+            74,
+            75,
+            76,
+            77,
+            79,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            102,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            117,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            144,
+            145,
+            146,
+            147,
+            148,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            159,
+            161,
+            162,
+            163,
+            165,
+            166,
+            167,
+            169,
+            170,
+            173,
+            174,
+            175,
+            178,
+            179,
+            181,
+            183,
+            185,
+            186,
+            187,
+            188,
+            189,
+            194,
+            195,
+            196,
+            198,
+            199,
+            200,
+            205
+          ],
+          "children": []
+        },
+        {
+          "id": "Luhansk Oblast",
+          "place_type": "state",
+          "count": 22,
+          "places": [
+            28,
+            30,
+            31,
+            35,
+            53,
+            71,
+            73,
+            78,
+            80,
+            98,
+            99,
+            100,
+            101,
+            103,
+            118,
+            143,
+            149,
+            171,
+            172,
+            192,
+            193,
+            197
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 9,
+          "places": [
+            16,
+            125,
+            158,
+            160,
+            176,
+            177,
+            180,
+            182,
+            184
+          ],
+          "children": []
+        },
+        {
+          "id": "Dnipropetrovsk Oblast",
+          "place_type": "state",
+          "count": 7,
+          "places": [
+            8,
+            22,
+            66,
+            116,
+            168,
+            191,
+            202
+          ],
+          "children": []
+        },
+        {
+          "id": "Kharkiv Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            40,
+            47,
+            87,
+            164
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 4,
+      "places": [],
+      "children": [
+        {
+          "id": "Rostov Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            7,
+            97,
+            190,
+            201
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "bbox": [
+      37.41212,
+      46.9464,
+      39.0662,
+      48.73878
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "Who attacked Donetsk?",
+    "What happened in Avdiivka?",
+    "What happened in Mariupol?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "③ searching for drone; ignoring the generic attack",
+    "④ 205 places found (all go on the map); 10 described to the LLM",
+    "④ list answer: no corpus sentences by design; each place has a data line, and 'tell me about number N' gives the details"
+  ],
+  "meta": {
+    "question_type": "area_topic",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 1.29,
+    "search": "normal"
+  }
+}

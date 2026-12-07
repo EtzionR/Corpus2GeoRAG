@@ -1,0 +1,1472 @@
+{
+  "answer": "The Battle of Avdiivka was a major battle between the Russian and Ukrainian Armed Forces for control of Avdiivka, a city in Donetsk Oblast, which began with a Russian offensive on 10 October 2023 after more than a year and a half of intermittent fighting on the city's outskirts [L1]. The material finds 48 places linked to major battles. The strongest few are Avdiivka [1], Chasiv Yar [2], Bakhmut [3], Donetsk [4] and Kharkiv [5]. Most of them sit in Ukraine: the region overview shows 47 places there, 23 of them in Donetsk Oblast, with one place in Syria.",
+  "answer_plain": "The Battle of Avdiivka was a major battle between the Russian and Ukrainian Armed Forces for control of Avdiivka, a city in Donetsk Oblast, which began with a Russian offensive on 10 October 2023 after more than a year and a half of intermittent fighting on the city's outskirts. The material finds 48 places linked to major battles. The strongest few are Avdiivka, Chasiv Yar, Bakhmut, Donetsk and Kharkiv. Most of them sit in Ukraine: the region overview shows 47 places there, 23 of them in Donetsk Oblast, with one place in Syria.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "list",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Avdiivka",
+      "label": "Avdiivka",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7466719,
+          48.1338824
+        ]
+      },
+      "why": "event: Battle of Avdiivka (2023–2024) in 85 records, event: Battle of Avdiivka (2017) in 10 records; 85 matching paragraphs",
+      "sources": [
+        "TEXT_20819",
+        "TEXT_20820",
+        "TEXT_20822",
+        "TEXT_20823",
+        "TEXT_20824",
+        "TEXT_20825",
+        "TEXT_20827",
+        "TEXT_20828",
+        "TEXT_20829",
+        "TEXT_20830"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Chasiv Yar",
+      "label": "Chasiv Yar",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8373367,
+          48.5873911
+        ]
+      },
+      "why": "event: Battle of Chasiv Yar in 74 records; 74 matching paragraphs",
+      "sources": [
+        "TEXT_21097",
+        "TEXT_21098",
+        "TEXT_21099",
+        "TEXT_21100",
+        "TEXT_21101",
+        "TEXT_21102",
+        "TEXT_21103",
+        "TEXT_21104",
+        "TEXT_21105",
+        "TEXT_21106"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Bakhmut",
+      "label": "Bakhmut",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0020994,
+          48.5894123
+        ]
+      },
+      "why": "event: Battle of Bakhmut in 71 records, event: Battle of Artemivsk in 13 records; 71 matching paragraphs",
+      "sources": [
+        "TEXT_20954",
+        "TEXT_20955",
+        "TEXT_20956",
+        "TEXT_20957",
+        "TEXT_20958",
+        "TEXT_20959",
+        "TEXT_20960",
+        "TEXT_20961",
+        "TEXT_20962",
+        "TEXT_20963"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Donetsk",
+      "label": "Donetsk",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8013407,
+          48.0158753
+        ]
+      },
+      "why": "event: Battle of Donbas (2022) in 14 records, event: Battle of Yasynuvata in 2 records; 14 matching paragraphs",
+      "sources": [
+        "TEXT_21273",
+        "TEXT_21274",
+        "TEXT_21279",
+        "TEXT_21280",
+        "TEXT_21284",
+        "TEXT_21285",
+        "TEXT_21292",
+        "TEXT_21294",
+        "TEXT_21295",
+        "TEXT_21316"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Kharkiv",
+      "label": "Kharkiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2310146,
+          49.9923181
+        ]
+      },
+      "why": "event: Battle of Kharkiv (2022) in 41 records; 41 matching paragraphs",
+      "sources": [
+        "TEXT_21513",
+        "TEXT_21514",
+        "TEXT_21515",
+        "TEXT_21516",
+        "TEXT_21517",
+        "TEXT_21518",
+        "TEXT_21519",
+        "TEXT_21521",
+        "TEXT_21522",
+        "TEXT_21523"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Sevastopol",
+      "label": "Sevastopol",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.5220842,
+          44.6054434
+        ]
+      },
+      "why": "event: Battle of Crimea (2022–present) in 13 records; 13 matching paragraphs",
+      "sources": [
+        "TEXT_21204",
+        "TEXT_21207",
+        "TEXT_21208",
+        "TEXT_21209",
+        "TEXT_21210",
+        "TEXT_21212",
+        "TEXT_21213",
+        "TEXT_21214",
+        "TEXT_21219",
+        "TEXT_21221"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Sievierodonetsk",
+      "label": "Sievierodonetsk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.4936475,
+          48.9478698
+        ]
+      },
+      "why": "event: Battle of Sievierodonetsk (2022) in 32 records; 32 matching paragraphs",
+      "sources": [
+        "TEXT_22082",
+        "TEXT_22083",
+        "TEXT_22085",
+        "TEXT_22086",
+        "TEXT_22087",
+        "TEXT_22088",
+        "TEXT_22090",
+        "TEXT_22091",
+        "TEXT_22092",
+        "TEXT_22093"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "Kyiv",
+      "label": "Kyiv",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5241361,
+          50.4500336
+        ]
+      },
+      "why": "event: Battle of Antonov Airport in 13 records, event: Battle of Kyiv (2022) in 26 records; 13 matching paragraphs",
+      "sources": [
+        "TEXT_20716",
+        "TEXT_20717",
+        "TEXT_20720",
+        "TEXT_20721",
+        "TEXT_20723",
+        "TEXT_20732",
+        "TEXT_20733",
+        "TEXT_20734",
+        "TEXT_20735",
+        "TEXT_20759"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Khasham",
+      "label": "Khasham",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.2864169,
+          35.306769
+        ]
+      },
+      "why": "event: Battle of Khasham in 9 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_21587",
+        "TEXT_21597",
+        "TEXT_21601",
+        "TEXT_21602",
+        "TEXT_21608",
+        "TEXT_21609",
+        "TEXT_21628",
+        "TEXT_21630",
+        "TEXT_21632"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Ilovaisk",
+      "label": "Ilovaisk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.1976205,
+          47.9248328
+        ]
+      },
+      "why": "event: Battle of Ilovaisk in 15 records; 15 matching paragraphs",
+      "sources": [
+        "TEXT_21407",
+        "TEXT_21413",
+        "TEXT_21415",
+        "TEXT_21416",
+        "TEXT_21417",
+        "TEXT_21418",
+        "TEXT_21419",
+        "TEXT_21423",
+        "TEXT_21424",
+        "TEXT_21425"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "Izium",
+      "label": "Izium",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2784093,
+          49.1913202
+        ]
+      },
+      "why": "event: Battle of Izium in 35 records; 35 matching paragraphs",
+      "sources": [
+        "TEXT_21472",
+        "TEXT_21473",
+        "TEXT_21474",
+        "TEXT_21475",
+        "TEXT_21476",
+        "TEXT_21477",
+        "TEXT_21478",
+        "TEXT_21479",
+        "TEXT_21481",
+        "TEXT_21483"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "Mykolaiv",
+      "label": "Mykolaiv",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.9939666,
+          46.9758615
+        ]
+      },
+      "why": "event: Battle of Mykolaiv in 25 records; 25 matching paragraphs",
+      "sources": [
+        "TEXT_21987",
+        "TEXT_21988",
+        "TEXT_21989",
+        "TEXT_21990",
+        "TEXT_21992",
+        "TEXT_21993",
+        "TEXT_21996",
+        "TEXT_21997",
+        "TEXT_21998",
+        "TEXT_21999"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "Toretsk",
+      "label": "Toretsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8501378,
+          48.3970469
+        ]
+      },
+      "why": "event: Battle of Toretsk in 35 records; 35 matching paragraphs",
+      "sources": [
+        "TEXT_22202",
+        "TEXT_22203",
+        "TEXT_22204",
+        "TEXT_22205",
+        "TEXT_22207",
+        "TEXT_22208",
+        "TEXT_22209",
+        "TEXT_22210",
+        "TEXT_22211",
+        "TEXT_22213"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "Vuhledar",
+      "label": "Vuhledar",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2460771,
+          47.7809924
+        ]
+      },
+      "why": "event: Battle of Vuhledar in 28 records; 28 matching paragraphs",
+      "sources": [
+        "TEXT_22274",
+        "TEXT_22275",
+        "TEXT_22276",
+        "TEXT_22278",
+        "TEXT_22281",
+        "TEXT_22282",
+        "TEXT_22283",
+        "TEXT_22284",
+        "TEXT_22285",
+        "TEXT_22286"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "Kherson",
+      "label": "Kherson",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6143922,
+          46.6401295
+        ]
+      },
+      "why": "event: Battle of Kherson in 21 records; 21 matching paragraphs",
+      "sources": [
+        "TEXT_21647",
+        "TEXT_21649",
+        "TEXT_21651",
+        "TEXT_21657",
+        "TEXT_21658",
+        "TEXT_21659",
+        "TEXT_21660",
+        "TEXT_21661",
+        "TEXT_21662",
+        "TEXT_21663"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "Bucha",
+      "label": "Bucha",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2106925,
+          50.5503127
+        ]
+      },
+      "why": "event: Battle of Bucha in 25 records; 25 matching paragraphs",
+      "sources": [
+        "TEXT_21064",
+        "TEXT_21065",
+        "TEXT_21066",
+        "TEXT_21067",
+        "TEXT_21068",
+        "TEXT_21069",
+        "TEXT_21070",
+        "TEXT_21071",
+        "TEXT_21072",
+        "TEXT_21073"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "Marinka",
+      "label": "Marinka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5022312,
+          47.9401242
+        ]
+      },
+      "why": "event: Battle of Marinka (2022–2023) in 30 records, event: Battle of Marinka (2015) in 5 records; 30 matching paragraphs",
+      "sources": [
+        "TEXT_21898",
+        "TEXT_21899",
+        "TEXT_21900",
+        "TEXT_21901",
+        "TEXT_21902",
+        "TEXT_21903",
+        "TEXT_21904",
+        "TEXT_21906",
+        "TEXT_21907",
+        "TEXT_21908"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "Soledar",
+      "label": "Soledar",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0671791,
+          48.6956698
+        ]
+      },
+      "why": "event: Battle of Soledar in 27 records; 27 matching paragraphs",
+      "sources": [
+        "TEXT_22140",
+        "TEXT_22141",
+        "TEXT_22142",
+        "TEXT_22143",
+        "TEXT_22144",
+        "TEXT_22145",
+        "TEXT_22146",
+        "TEXT_22147",
+        "TEXT_22148",
+        "TEXT_22149"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "Kurakhove",
+      "label": "Kurakhove",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2826414,
+          47.9835214
+        ]
+      },
+      "why": "event: Battle of Kurakhove in 24 records; 24 matching paragraphs",
+      "sources": [
+        "TEXT_21777",
+        "TEXT_21778",
+        "TEXT_21779",
+        "TEXT_21780",
+        "TEXT_21781",
+        "TEXT_21782",
+        "TEXT_21784",
+        "TEXT_21785",
+        "TEXT_21786",
+        "TEXT_21787"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "Lysychansk",
+      "label": "Lysychansk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.4285981,
+          48.917267
+        ]
+      },
+      "why": "event: Battle of Lysychansk in 24 records, event: Battles of Sievierodonetsk (2014) in 3 records; 24 matching paragraphs",
+      "sources": [
+        "TEXT_21846",
+        "TEXT_21847",
+        "TEXT_21848",
+        "TEXT_21849",
+        "TEXT_21850",
+        "TEXT_21851",
+        "TEXT_21852",
+        "TEXT_21853",
+        "TEXT_21854",
+        "TEXT_21855"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "Irpin",
+      "label": "Irpin",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2448725,
+          50.5206777
+        ]
+      },
+      "why": "event: Battle of Irpin in 15 records; 15 matching paragraphs",
+      "sources": [
+        "TEXT_21449",
+        "TEXT_21450",
+        "TEXT_21451",
+        "TEXT_21452",
+        "TEXT_21454",
+        "TEXT_21455",
+        "TEXT_21457",
+        "TEXT_21459",
+        "TEXT_21460",
+        "TEXT_21461"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "Mariupol",
+      "label": "Mariupol",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5499621,
+          47.0957648
+        ]
+      },
+      "why": "event: Battle of Mariupol (May–June 2014) in 14 records, event: Battle of Mariupol (September 2014) in 8 records; 14 matching paragraphs",
+      "sources": [
+        "TEXT_21932",
+        "TEXT_21933",
+        "TEXT_21935",
+        "TEXT_21937",
+        "TEXT_21939",
+        "TEXT_21941",
+        "TEXT_21942",
+        "TEXT_21943",
+        "TEXT_21944",
+        "TEXT_21946"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "Shakhtarsk",
+      "label": "Shakhtarsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.4459474,
+          48.0550423
+        ]
+      },
+      "why": "event: Battle in Shakhtarsk Raion in 8 records; 8 matching paragraphs",
+      "sources": [
+        "TEXT_20694",
+        "TEXT_20702",
+        "TEXT_20703",
+        "TEXT_20704",
+        "TEXT_20705",
+        "TEXT_20707",
+        "TEXT_20708",
+        "TEXT_20711"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "Hostomel",
+      "label": "Hostomel",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.25909,
+          50.58826
+        ]
+      },
+      "why": "event: Battle of Hostomel in 19 records; 19 matching paragraphs",
+      "sources": [
+        "TEXT_21387",
+        "TEXT_21388",
+        "TEXT_21389",
+        "TEXT_21390",
+        "TEXT_21391",
+        "TEXT_21392",
+        "TEXT_21393",
+        "TEXT_21394",
+        "TEXT_21395",
+        "TEXT_21397"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "Krynky",
+      "label": "Krynky",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.118969,
+          46.746479
+        ]
+      },
+      "why": "event: Battle of Krynky in 8 records; 8 matching paragraphs",
+      "sources": [
+        "TEXT_21758",
+        "TEXT_21759",
+        "TEXT_21764",
+        "TEXT_21765",
+        "TEXT_21766",
+        "TEXT_21767",
+        "TEXT_21768",
+        "TEXT_21776"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "Moshchun",
+      "label": "Moshchun",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3081105,
+          50.6046106
+        ]
+      },
+      "why": "event: Battle of Moshchun in 16 records; 16 matching paragraphs",
+      "sources": [
+        "TEXT_21967",
+        "TEXT_21969",
+        "TEXT_21970",
+        "TEXT_21971",
+        "TEXT_21972",
+        "TEXT_21973",
+        "TEXT_21974",
+        "TEXT_21975",
+        "TEXT_21976",
+        "TEXT_21977"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "Bilohorivka",
+      "label": "Bilohorivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.2472032,
+          48.924437
+        ]
+      },
+      "why": "event: Battle of the Siverskyi Donets in 8 records; 8 matching paragraphs",
+      "sources": [
+        "TEXT_22327",
+        "TEXT_22332",
+        "TEXT_22333",
+        "TEXT_22334",
+        "TEXT_22335",
+        "TEXT_22336",
+        "TEXT_22340",
+        "TEXT_22344"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "Debaltseve",
+      "label": "Debaltseve",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3999096,
+          48.3396839
+        ]
+      },
+      "why": "event: Battle of Debaltseve in 17 records; 17 matching paragraphs",
+      "sources": [
+        "TEXT_21253",
+        "TEXT_21254",
+        "TEXT_21255",
+        "TEXT_21256",
+        "TEXT_21258",
+        "TEXT_21259",
+        "TEXT_21260",
+        "TEXT_21261",
+        "TEXT_21262",
+        "TEXT_21263"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "Krasnohorivka",
+      "label": "Krasnohorivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.50449,
+          48.01068
+        ]
+      },
+      "why": "event: Battle of Krasnohorivka in 15 records; 15 matching paragraphs",
+      "sources": [
+        "TEXT_21721",
+        "TEXT_21722",
+        "TEXT_21723",
+        "TEXT_21724",
+        "TEXT_21725",
+        "TEXT_21726",
+        "TEXT_21727",
+        "TEXT_21728",
+        "TEXT_21729",
+        "TEXT_21730"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "Lyman",
+      "label": "Lyman",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8168012,
+          48.9801314
+        ]
+      },
+      "why": "event: Battle of Krasnyi Lyman in 8 records; 8 matching paragraphs",
+      "sources": [
+        "TEXT_21739",
+        "TEXT_21740",
+        "TEXT_21741",
+        "TEXT_21744",
+        "TEXT_21745",
+        "TEXT_21746",
+        "TEXT_21748",
+        "TEXT_21755"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "Kramatorsk",
+      "label": "Kramatorsk",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5843812,
+          48.7389415
+        ]
+      },
+      "why": "event: Battle of Kramatorsk in 11 records; 11 matching paragraphs",
+      "sources": [
+        "TEXT_21704",
+        "TEXT_21707",
+        "TEXT_21710",
+        "TEXT_21711",
+        "TEXT_21712",
+        "TEXT_21713",
+        "TEXT_21714",
+        "TEXT_21715",
+        "TEXT_21716",
+        "TEXT_21718"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "Kostiantynivka",
+      "label": "Kostiantynivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6923755,
+          48.5348985
+        ]
+      },
+      "why": "event: Battle of Kostiantynivka in 14 records; 14 matching paragraphs",
+      "sources": [
+        "TEXT_21684",
+        "TEXT_21685",
+        "TEXT_21686",
+        "TEXT_21687",
+        "TEXT_21688",
+        "TEXT_21689",
+        "TEXT_21690",
+        "TEXT_21691",
+        "TEXT_21692",
+        "TEXT_21693"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "Sumy",
+      "label": "Sumy",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8027723,
+          50.9119775
+        ]
+      },
+      "why": "event: Battle of Sumy in 11 records; 11 matching paragraphs",
+      "sources": [
+        "TEXT_22170",
+        "TEXT_22172",
+        "TEXT_22173",
+        "TEXT_22174",
+        "TEXT_22176",
+        "TEXT_22178",
+        "TEXT_22179",
+        "TEXT_22180",
+        "TEXT_22181",
+        "TEXT_22182"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "Karlivka",
+      "label": "Karlivka",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1374845,
+          49.4537175
+        ]
+      },
+      "why": "event: Battles for Karlivka in 14 records; 14 matching paragraphs",
+      "sources": [
+        "TEXT_22347",
+        "TEXT_22348",
+        "TEXT_22349",
+        "TEXT_22350",
+        "TEXT_22351",
+        "TEXT_22352",
+        "TEXT_22353",
+        "TEXT_22355",
+        "TEXT_22356",
+        "TEXT_22357"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "Brovary",
+      "label": "Brovary",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7900482,
+          50.5111168
+        ]
+      },
+      "why": "event: Battle of Brovary in 10 records; 10 matching paragraphs",
+      "sources": [
+        "TEXT_21051",
+        "TEXT_21052",
+        "TEXT_21053",
+        "TEXT_21054",
+        "TEXT_21055",
+        "TEXT_21056",
+        "TEXT_21057",
+        "TEXT_21059",
+        "TEXT_21060",
+        "TEXT_21062"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "Mala Tokmachka",
+      "label": "Mala Tokmachka",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.896801,
+          47.532688
+        ]
+      },
+      "why": "event: Battle of Mala Tokmachka in 6 records; 6 matching paragraphs",
+      "sources": [
+        "TEXT_21879",
+        "TEXT_21880",
+        "TEXT_21884",
+        "TEXT_21885",
+        "TEXT_21888",
+        "TEXT_21889"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "Horlivka",
+      "label": "Horlivka",
+      "kind": "city",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0027664,
+          48.3058686
+        ]
+      },
+      "why": "event: Battle of Horlivka in 10 records; 10 matching paragraphs",
+      "sources": [
+        "TEXT_21374",
+        "TEXT_21375",
+        "TEXT_21376",
+        "TEXT_21377",
+        "TEXT_21379",
+        "TEXT_21380",
+        "TEXT_21381",
+        "TEXT_21382",
+        "TEXT_21383",
+        "TEXT_21385"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "Volnovakha",
+      "label": "Volnovakha",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4934079,
+          47.6014517
+        ]
+      },
+      "why": "event: Battle of Volnovakha in 11 records; 11 matching paragraphs",
+      "sources": [
+        "TEXT_22250",
+        "TEXT_22252",
+        "TEXT_22253",
+        "TEXT_22254",
+        "TEXT_22255",
+        "TEXT_22256",
+        "TEXT_22257",
+        "TEXT_22258",
+        "TEXT_22259",
+        "TEXT_22260"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "Voznesensk",
+      "label": "Voznesensk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3338636,
+          47.5679582
+        ]
+      },
+      "why": "event: Battle of Voznesensk in 9 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_22263",
+        "TEXT_22264",
+        "TEXT_22265",
+        "TEXT_22266",
+        "TEXT_22267",
+        "TEXT_22268",
+        "TEXT_22269",
+        "TEXT_22271",
+        "TEXT_22273"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "Pisky",
+      "label": "Pisky",
+      "kind": "village",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67452,
+          48.06604
+        ]
+      },
+      "why": "event: Battle of Pisky in 9 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_22047",
+        "TEXT_22048",
+        "TEXT_22049",
+        "TEXT_22050",
+        "TEXT_22051",
+        "TEXT_22052",
+        "TEXT_22053",
+        "TEXT_22054",
+        "TEXT_22056"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "Rubizhne",
+      "label": "Rubizhne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3725819,
+          49.0329045
+        ]
+      },
+      "why": "event: Battle of Rubizhne in 9 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_22071",
+        "TEXT_22072",
+        "TEXT_22073",
+        "TEXT_22074",
+        "TEXT_22075",
+        "TEXT_22076",
+        "TEXT_22077",
+        "TEXT_22078",
+        "TEXT_22079"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "Svitlodarsk",
+      "label": "Svitlodarsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.22349,
+          48.43803
+        ]
+      },
+      "why": "event: Battle of Svitlodarsk in 6 records; 6 matching paragraphs",
+      "sources": [
+        "TEXT_22190",
+        "TEXT_22191",
+        "TEXT_22194",
+        "TEXT_22195",
+        "TEXT_22196",
+        "TEXT_22197"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "Makariv",
+      "label": "Makariv",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8068986,
+          50.4639897
+        ]
+      },
+      "why": "event: Battle of Makariv in 9 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_21870",
+        "TEXT_21871",
+        "TEXT_21872",
+        "TEXT_21873",
+        "TEXT_21874",
+        "TEXT_21875",
+        "TEXT_21876",
+        "TEXT_21877",
+        "TEXT_21878"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "Ocheretyne",
+      "label": "Ocheretyne",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6129934,
+          48.2428705
+        ]
+      },
+      "why": "event: Battle of Ocheretyne in 9 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_22037",
+        "TEXT_22038",
+        "TEXT_22039",
+        "TEXT_22040",
+        "TEXT_22041",
+        "TEXT_22042",
+        "TEXT_22043",
+        "TEXT_22044",
+        "TEXT_22045"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "Popasna",
+      "label": "Popasna",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.3777033,
+          48.6322687
+        ]
+      },
+      "why": "event: Battle of Popasna in 9 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_22059",
+        "TEXT_22060",
+        "TEXT_22061",
+        "TEXT_22062",
+        "TEXT_22063",
+        "TEXT_22064",
+        "TEXT_22065",
+        "TEXT_22066",
+        "TEXT_22067"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "Enerhodar",
+      "label": "Enerhodar",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.6602709,
+          47.4900575
+        ]
+      },
+      "why": "event: Battle of Enerhodar in 6 records; 6 matching paragraphs",
+      "sources": [
+        "TEXT_21365",
+        "TEXT_21366",
+        "TEXT_21367",
+        "TEXT_21368",
+        "TEXT_21371",
+        "TEXT_21372"
+      ]
+    },
+    {
+      "number": 47,
+      "id": "Slavutych",
+      "label": "Slavutych",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7562301,
+          51.5201397
+        ]
+      },
+      "why": "event: Battle of Slavutych in 6 records; 6 matching paragraphs",
+      "sources": [
+        "TEXT_22134",
+        "TEXT_22135",
+        "TEXT_22136",
+        "TEXT_22137",
+        "TEXT_22138",
+        "TEXT_22139"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "Novoazovsk",
+      "label": "Novoazovsk",
+      "kind": "town",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0830911,
+          47.1138718
+        ]
+      },
+      "why": "event: Battle of Novoazovsk in 5 records; 5 matching paragraphs",
+      "sources": [
+        "TEXT_22031",
+        "TEXT_22032",
+        "TEXT_22033",
+        "TEXT_22034",
+        "TEXT_22035"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 47,
+      "places": [
+        8
+      ],
+      "children": [
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 23,
+          "places": [
+            1,
+            2,
+            3,
+            4,
+            10,
+            13,
+            14,
+            17,
+            18,
+            19,
+            22,
+            23,
+            28,
+            29,
+            30,
+            31,
+            32,
+            37,
+            38,
+            40,
+            42,
+            44,
+            48
+          ],
+          "children": []
+        },
+        {
+          "id": "Kyiv Oblast",
+          "place_type": "state",
+          "count": 7,
+          "places": [
+            16,
+            21,
+            24,
+            26,
+            35,
+            43,
+            47
+          ],
+          "children": []
+        },
+        {
+          "id": "Luhansk Oblast",
+          "place_type": "state",
+          "count": 5,
+          "places": [
+            7,
+            20,
+            27,
+            41,
+            45
+          ],
+          "children": []
+        },
+        {
+          "id": "Kharkiv Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            5,
+            11
+          ],
+          "children": []
+        },
+        {
+          "id": "Mykolaiv Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            12,
+            39
+          ],
+          "children": []
+        },
+        {
+          "id": "Kherson Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            15,
+            25
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            36,
+            46
+          ],
+          "children": []
+        },
+        {
+          "id": "Autonomous Republic of Crimea",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            6
+          ],
+          "children": []
+        },
+        {
+          "id": "Sumy Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            33
+          ],
+          "children": []
+        },
+        {
+          "id": "Poltava Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            34
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Syria",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Deir ez-Zor Governorate",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            9
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "entities": [],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_20819",
+      "article": "Battle of Avdiivka (2023–2024)",
+      "spans": [],
+      "date": "10 October 2023"
+    }
+  ],
+  "sources": [
+    "TEXT_20819"
+  ],
+  "map": {
+    "bbox": [
+      36.05391,
+      47.81823,
+      38.17921,
+      50.18996
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "What happened in Chasiv Yar?",
+    "Which places are linked to Battle of Bakhmut?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "③ 55 event articles found, longest first; 55 placed on the map, at 48 places",
+    "④ 48 places found (all go on the map); 10 described to the LLM",
+    "④ list answer: no corpus sentences by design; each place has a data line, and 'tell me about number N' gives the details"
+  ],
+  "meta": {
+    "question_type": "event_list",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.23,
+    "search": "normal"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "answer": "That question is outside what the corpus covers (the Russia-Ukraine war), so there is nothing deeper to search.",
+  "answer_plain": "That question is outside what the corpus covers (the Russia-Ukraine war), so there is nothing deeper to search.",
+  "status": "out_of_scope",
+  "grounded": false,
+  "shape": "fact",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [],
+  "did_you_mean": [],
+  "notes": [
+    "① dig deeper: nothing to dig into"
+  ],
+  "meta": {
+    "question_type": "follow_up",
+    "llm_calls": 0,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "search": "normal"
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "answer": "I dug deeper for this answer, reading more of the corpus about Avdiivka.\n\nUkraine's commander-in-chief, Col. Gen. Oleksandr Syrskyi, ordered the withdrawal from Avdiivka [1]. One passage says outright that on 17 February 2024, as his first major operational decision as commander-in-chief, he ordered the complete withdrawal of Ukrainian forces to \"more favourable lines... to avoid encirclement and preserve the lives and health of service personnel\" [S25]. Early that day he confirmed the forces were completely withdrawing [S10].\n\nPresident Volodymyr Zelenskyy confirmed the decision, saying it was meant to \"save our soldiers' lives\" from encirclement [S10]. Zelenskyy had replaced Valerii Zaluzhnyi with Syrskyi as commander-in-chief on 8 February 2024, so the withdrawal came only nine days after Syrskyi took over [S30]. Media called managing the battle and the withdrawal his \"first test\" [S16]. General Oleksandr Tarnavskyi, commander of the Tavriia group, called the withdrawal \"the only correct solution\" [S10].\n\nThe decision came after a partial withdrawal was already underway. On 15 February the military confirmed it [S5], and orders had been given for the 110th Brigade to retreat 1 km northwards from the Zenit-Cheburashka complex on the night of 14–15 February [S6]. The passages do not say who issued those earlier orders. By 17 February the last Ukrainian supply routes into the city were under serious threat [S1]. The 3rd Brigade had left the coke plant on 16 February [S9]. The passages do not describe in detail how the order passed between Zelenskyy and Syrskyi, and they do not name any other individual who gave it.",
+  "answer_plain": "I dug deeper for this answer, reading more of the corpus about Avdiivka.\n\nUkraine's commander-in-chief, Col. Gen. Oleksandr Syrskyi, ordered the withdrawal from Avdiivka. One passage says outright that on 17 February 2024, as his first major operational decision as commander-in-chief, he ordered the complete withdrawal of Ukrainian forces to \"more favourable lines... to avoid encirclement and preserve the lives and health of service personnel\". Early that day he confirmed the forces were completely withdrawing.\n\nPresident Volodymyr Zelenskyy confirmed the decision, saying it was meant to \"save our soldiers' lives\" from encirclement. Zelenskyy had replaced Valerii Zaluzhnyi with Syrskyi as commander-in-chief on 8 February 2024, so the withdrawal came only nine days after Syrskyi took over. Media called managing the battle and the withdrawal his \"first test\". General Oleksandr Tarnavskyi, commander of the Tavriia group, called the withdrawal \"the only correct solution\".\n\nThe decision came after a partial withdrawal was already underway. On 15 February the military confirmed it, and orders had been given for the 110th Brigade to retreat 1 km northwards from the Zenit-Cheburashka complex on the night of 14–15 February. The passages do not say who issued those earlier orders. By 17 February the last Ukrainian supply routes into the city were under serious threat. The 3rd Brigade had left the coke plant on 16 February. The passages do not describe in detail how the order passed between Zelenskyy and Syrskyi, and they do not name any other individual who gave it.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "deeper",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Avdiivka",
+      "label": "Avdiivka",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7466719,
+          48.1338824
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.68529,
+              48.17387
+            ],
+            [
+              37.6983,
+              48.15874
+            ],
+            [
+              37.69777,
+              48.15765
+            ],
+            [
+              37.7097,
+              48.15858
+            ],
+            [
+              37.71141,
+              48.15627
+            ],
+            [
+              37.73616,
+              48.14148
+            ],
+            [
+              37.73691,
+              48.13537
+            ],
+            [
+              37.7296,
+              48.13409
+            ],
+            [
+              37.72731,
+              48.13275
+            ],
+            [
+              37.73747,
+              48.12605
+            ],
+            [
+              37.73805,
+              48.12148
+            ],
+            [
+              37.74028,
+              48.12175
+            ],
+            [
+              37.74022,
+              48.12494
+            ],
+            [
+              37.74162,
+              48.12509
+            ],
+            [
+              37.74148,
+              48.12584
+            ],
+            [
+              37.74981,
+              48.12664
+            ],
+            [
+              37.75029,
+              48.12081
+            ],
+            [
+              37.75593,
+              48.11318
+            ],
+            [
+              37.77505,
+              48.10722
+            ],
+            [
+              37.78182,
+              48.10723
+            ],
+            [
+              37.79789,
+              48.1125
+            ],
+            [
+              37.79932,
+              48.11184
+            ],
+            [
+              37.80168,
+              48.11378
+            ],
+            [
+              37.80269,
+              48.11624
+            ],
+            [
+              37.80467,
+              48.11753
+            ],
+            [
+              37.80608,
+              48.11745
+            ],
+            [
+              37.80765,
+              48.119
+            ],
+            [
+              37.80789,
+              48.12084
+            ],
+            [
+              37.80678,
+              48.12453
+            ],
+            [
+              37.80044,
+              48.14225
+            ],
+            [
+              37.78339,
+              48.14126
+            ],
+            [
+              37.78323,
+              48.14017
+            ],
+            [
+              37.77918,
+              48.14106
+            ],
+            [
+              37.77863,
+              48.14052
+            ],
+            [
+              37.77687,
+              48.14106
+            ],
+            [
+              37.77345,
+              48.14591
+            ],
+            [
+              37.77428,
+              48.14713
+            ],
+            [
+              37.77159,
+              48.14877
+            ],
+            [
+              37.76873,
+              48.14757
+            ],
+            [
+              37.76842,
+              48.14421
+            ],
+            [
+              37.76724,
+              48.14268
+            ],
+            [
+              37.75937,
+              48.14159
+            ],
+            [
+              37.75353,
+              48.14922
+            ],
+            [
+              37.754,
+              48.15077
+            ],
+            [
+              37.76027,
+              48.15136
+            ],
+            [
+              37.76237,
+              48.1523
+            ],
+            [
+              37.76692,
+              48.15062
+            ],
+            [
+              37.77363,
+              48.15616
+            ],
+            [
+              37.7732,
+              48.15778
+            ],
+            [
+              37.76653,
+              48.15781
+            ],
+            [
+              37.76476,
+              48.159
+            ],
+            [
+              37.75458,
+              48.15923
+            ],
+            [
+              37.74969,
+              48.15857
+            ],
+            [
+              37.74757,
+              48.15963
+            ],
+            [
+              37.75086,
+              48.16276
+            ],
+            [
+              37.73899,
+              48.1619
+            ],
+            [
+              37.73911,
+              48.17738
+            ],
+            [
+              37.70838,
+              48.17458
+            ],
+            [
+              37.70388,
+              48.18053
+            ],
+            [
+              37.68529,
+              48.17387
+            ]
+          ]
+        ]
+      },
+      "why": "490 matching paragraphs",
+      "sources": [
+        "TEXT_18792"
+      ]
+    }
+  ],
+  "regions": [],
+  "entities": [
+    {
+      "id": "Barabash",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "S25",
+      "pointer": "TEXT_53207",
+      "article": "Oleksandr Syrskyi",
+      "section": "Russo-Ukrainian War",
+      "spans": [
+        [
+          338,
+          346
+        ]
+      ],
+      "date": "8 February 2024, 17 February 2024 …"
+    },
+    {
+      "id": "S10",
+      "pointer": "TEXT_20885",
+      "article": "Battle of Avdiivka (2023–2024)",
+      "section": "Battle",
+      "spans": [
+        [
+          124,
+          132
+        ],
+        [
+          763,
+          771
+        ]
+      ],
+      "date": "17 February 2024"
+    },
+    {
+      "id": "S30",
+      "pointer": "TEXT_86870",
+      "article": "Volodymyr Zelenskyy",
+      "section": "Presidency (2019–present)",
+      "spans": [
+        [
+          241,
+          249
+        ]
+      ],
+      "date": "8 February 2024"
+    },
+    {
+      "id": "S16",
+      "pointer": "TEXT_20942",
+      "article": "Battle of Avdiivka (2023–2024)",
+      "section": "Analysis",
+      "spans": []
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_20876",
+      "article": "Battle of Avdiivka (2023–2024)",
+      "section": "Battle",
+      "spans": [
+        [
+          75,
+          83
+        ],
+        [
+          339,
+          347
+        ],
+        [
+          972,
+          980
+        ],
+        [
+          1106,
+          1114
+        ]
+      ],
+      "date": "15 February 2024"
+    },
+    {
+      "id": "S6",
+      "pointer": "TEXT_20877",
+      "article": "Battle of Avdiivka (2023–2024)",
+      "section": "Battle",
+      "spans": [
+        [
+          129,
+          137
+        ],
+        [
+          691,
+          699
+        ]
+      ],
+      "date": "2022, 16 February 2022"
+    },
+    {
+      "id": "S1",
+      "pointer": "TEXT_20821",
+      "article": "Battle of Avdiivka (2023–2024)",
+      "spans": [],
+      "date": "17 February 2024"
+    },
+    {
+      "id": "S9",
+      "pointer": "TEXT_20884",
+      "article": "Battle of Avdiivka (2023–2024)",
+      "section": "Battle",
+      "spans": [
+        [
+          659,
+          667
+        ],
+        [
+          1045,
+          1053
+        ]
+      ],
+      "date": "16 February 2024"
+    }
+  ],
+  "sources": [
+    "TEXT_53207",
+    "TEXT_20885",
+    "TEXT_86870",
+    "TEXT_20942",
+    "TEXT_20876",
+    "TEXT_20877",
+    "TEXT_20821",
+    "TEXT_20884"
+  ],
+  "map": {
+    "bbox": [
+      37.67303,
+      48.09722,
+      37.82015,
+      48.19053
+    ],
+    "highlight": [
+      1
+    ],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "What happened in Avdiivka?",
+    "Who attacked Avdiivka?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 1 places found (all go on the map); 1 described to the LLM",
+    "④ dig deeper: 30 whole paragraphs (3996 words of 4000) from 10 articles, the best of 302 that match",
+    "⑤ dug deeper automatically; the first answer was: The material does not say who ordered the withdrawal from Avdiivka [1]. The only link to a person is Vitalii Barabash, the mayor of Avdiivka, who in the Pisky passage claimed Ukraine controlled half of Pisky on 29 August; that passage does not mention a withdrawal order [S1]. The city summary gives "
+  ],
+  "meta": {
+    "question_type": "relation",
+    "model": "anthropic/claude-sonnet-5.5",
+    "llm_calls": 3,
+    "cost_usd": 0.032116,
+    "seconds": 5.2,
+    "search": "deeper"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "answer": "Yevgeny Prigozhin led the Wagner Group. He was a Russian mercenary leader and oligarch who led the group, a private military company, until he launched a one-day rebellion in June 2023 and died in a plane crash two months later [L1]. Passages from 2022 and 2023 describe him as the group's head, for example when he spoke about the Bakhmut battle [S10][S12]. After the rebellion, Vladimir Putin announced on 14 July 2023 that Andrei Troshev should replace Prigozhin as leader [S3].",
+  "answer_plain": "Yevgeny Prigozhin led the Wagner Group. He was a Russian mercenary leader and oligarch who led the group, a private military company, until he launched a one-day rebellion in June 2023 and died in a plane crash two months later. Passages from 2022 and 2023 describe him as the group's head, for example when he spoke about the Bakhmut battle. After the rebellion, Vladimir Putin announced on 14 July 2023 that Andrei Troshev should replace Prigozhin as leader.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "fact",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [
+    {
+      "id": "Prigozhin",
+      "type": "PER",
+      "role": "acts",
+      "records": 13
+    },
+    {
+      "id": "Putin",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Sergei Shoigu",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Vladlen Tatarsky",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Ivan Maslov",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Sergey Kim",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_88429",
+      "article": "Yevgeny Prigozhin",
+      "spans": [],
+      "date": "1 June 1961, 23 August 2023 …"
+    },
+    {
+      "id": "S10",
+      "pointer": "TEXT_78878",
+      "article": "Timeline of the Russo-Ukrainian war (12 November 2022 – 7 June 2023)",
+      "section": "May 2023",
+      "spans": [
+        [
+          16,
+          28
+        ],
+        [
+          30,
+          47
+        ]
+      ],
+      "date": "10 May 2023"
+    },
+    {
+      "id": "S12",
+      "pointer": "TEXT_78954",
+      "article": "Timeline of the Russo-Ukrainian war (12 November 2022 – 7 June 2023)",
+      "section": "May 2023",
+      "spans": [
+        [
+          31,
+          43
+        ],
+        [
+          0,
+          17
+        ]
+      ],
+      "date": "1 June 2023"
+    },
+    {
+      "id": "S3",
+      "pointer": "TEXT_16922",
+      "article": "Andrei Troshev",
+      "spans": [
+        [
+          139,
+          148
+        ],
+        [
+          116,
+          128
+        ]
+      ],
+      "date": "14 July 2023"
+    }
+  ],
+  "sources": [
+    "TEXT_88429",
+    "TEXT_78878",
+    "TEXT_78954",
+    "TEXT_16922"
+  ],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "Which places are linked to Yevgeny Prigozhin?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 4 more passages didn't fit the 600-word budget (available for a 'show more' page)",
+    "⑤ dropped follow-ups that name nothing in the material: Who attacked Bakhmut?"
+  ],
+  "meta": {
+    "question_type": "relation",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.000604,
+    "seconds": 1.84,
+    "search": "normal"
+  }
+}

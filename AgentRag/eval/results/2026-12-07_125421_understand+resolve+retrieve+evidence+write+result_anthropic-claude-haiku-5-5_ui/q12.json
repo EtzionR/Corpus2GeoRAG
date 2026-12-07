@@ -1,0 +1,573 @@
+{
+  "answer": "Ten places lie within 500 m of the map point, and the passages about them are mostly about the Euromaidan protests and the 2014 unrest in central Kyiv. The map point sits in the Independence Square and Khreshchatyk area of central Kyiv, and the places cluster along Khreshchatyk Street, Hrushevskoho Street and the Maidan squares.\n\nIndependence Square [1] is the strongest match and the centre of the events. It was the main protest camp of the Euromaidan, occupied by thousands of protesters behind makeshift barricades [S37]. Riot police massed at its edge on 20 February 2014 and clashes broke out [S51], and on the evening of 18 to 19 February security forces launched an operation to clear it and stormed the main camp [S49]. The square held more than 30,000 people at one point [S55].\n\nKyiv [2] is the city itself, and the passages about it near this point are mostly unrelated to the protests. They cover later events, such as the Russian drone and missile attacks on the capital in 2022 and 2026 [S18, S48], and the 101 Tower skyscraper, which was damaged in October 2022 [S44].\n\nKhreshchatyk Street [3] was the scene of protester displacement in December 2013 [S3] and of 8 bodies reported on the street on 20 February [S25]. The city council building is on the street [S13], and it is the location of outdoor summer nightlife [S19].\n\nUkraine Hotel [4] is where 12 fatal gunshot victims were treated on 20 February 2014 [S4]. The graph's point for this place may be wrong, as it is geocoded as a tourism place with low importance. Georgia–Ukraine [5] is linked to a 2015 dispute over Mikheil Saakashvili's Ukrainian citizenship [S5]; this place's point may be wrong too.\n\nOctober Palace [6] was where protesters pushed the Berkut back on 20 February 2014 [S6], and riot police threw bricks at protesters from a bridge near it [S20]. It is also a theatre in Kyiv [S14].\n\nKhreschatyk [7] is a railway place. Three metro stations in the centre, including Khreschatyk, were closed on 9 December 2013 after a bomb threat [S7].\n\nEuropean Square [8] was the site of a Party of Regions rally on 14 December 2013 [S21] and of protests on Hrushevskoho Street in 2014 [S15].\n\nMykhaila Hrushevskoho [9] is a street where most key national government buildings are [S9].\n\nUkrainian House [10] was the building where Internal Troops were reported to be occupying, near the Maidan and the Hrushevskoho barricades [S10]. Law enforcement personnel were captured sleeping there during the Revolution of Dignity [S27], and the building's point may also be wrong.",
+  "answer_plain": "Ten places lie within 500 m of the map point, and the passages about them are mostly about the Euromaidan protests and the 2014 unrest in central Kyiv. The map point sits in the Independence Square and Khreshchatyk area of central Kyiv, and the places cluster along Khreshchatyk Street, Hrushevskoho Street and the Maidan squares.\n\nIndependence Square is the strongest match and the centre of the events. It was the main protest camp of the Euromaidan, occupied by thousands of protesters behind makeshift barricades. Riot police massed at its edge on 20 February 2014 and clashes broke out, and on the evening of 18 to 19 February security forces launched an operation to clear it and stormed the main camp. The square held more than 30,000 people at one point.\n\nKyiv is the city itself, and the passages about it near this point are mostly unrelated to the protests. They cover later events, such as the Russian drone and missile attacks on the capital in 2022 and 2026, and the 101 Tower skyscraper, which was damaged in October 2022.\n\nKhreshchatyk Street was the scene of protester displacement in December 2013 and of 8 bodies reported on the street on 20 February. The city council building is on the street, and it is the location of outdoor summer nightlife.\n\nUkraine Hotel is where 12 fatal gunshot victims were treated on 20 February 2014. The graph's point for this place may be wrong, as it is geocoded as a tourism place with low importance. Georgia–Ukraine is linked to a 2015 dispute over Mikheil Saakashvili's Ukrainian citizenship; this place's point may be wrong too.\n\nOctober Palace was where protesters pushed the Berkut back on 20 February 2014, and riot police threw bricks at protesters from a bridge near it. It is also a theatre in Kyiv.\n\nKhreschatyk is a railway place. Three metro stations in the centre, including Khreschatyk, were closed on 9 December 2013 after a bomb threat.\n\nEuropean Square was the site of a Party of Regions rally on 14 December 2013 and of protests on Hrushevskoho Street in 2014.\n\nMykhaila Hrushevskoho is a street where most key national government buildings are.\n\nUkrainian House was the building where Internal Troops were reported to be occupying, near the Maidan and the Hrushevskoho barricades. Law enforcement personnel were captured sleeping there during the Revolution of Dignity, and the building's point may also be wrong.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "explain",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Independence Square",
+      "label": "Independence Square",
+      "kind": "square",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5240622,
+          50.4502431
+        ]
+      },
+      "why": "50 m away; 96 matching paragraphs",
+      "sources": [
+        "TEXT_431",
+        "TEXT_3948",
+        "TEXT_17771",
+        "TEXT_29845",
+        "TEXT_29857",
+        "TEXT_29890",
+        "TEXT_29899",
+        "TEXT_30060",
+        "TEXT_31402",
+        "TEXT_31403"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Kyiv",
+      "label": "Kyiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5241361,
+          50.4500336
+        ]
+      },
+      "why": "53 m away; 2478 matching paragraphs",
+      "sources": [
+        "TEXT_75",
+        "TEXT_95",
+        "TEXT_96",
+        "TEXT_106",
+        "TEXT_109",
+        "TEXT_115",
+        "TEXT_151",
+        "TEXT_323",
+        "TEXT_384",
+        "TEXT_401"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Khreshchatyk Street",
+      "label": "Khreshchatyk Street",
+      "kind": "road",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5252117,
+          50.4507937
+        ]
+      },
+      "why": "150 m away; 6 matching paragraphs",
+      "sources": [
+        "TEXT_431",
+        "TEXT_40282",
+        "TEXT_40318",
+        "TEXT_45564",
+        "TEXT_74102",
+        "TEXT_85370"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Ukraine Hotel",
+      "label": "Ukraine Hotel",
+      "kind": "tourism",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5271623,
+          50.4485578
+        ]
+      },
+      "why": "317 m away; 1 matching paragraphs",
+      "uncertain": "geocoded as a tourism with importance 0.36",
+      "sources": [
+        "TEXT_45564"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Georgia–Ukraine",
+      "label": "Georgia–Ukraine",
+      "kind": "amenity",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5264739,
+          50.4522411
+        ]
+      },
+      "why": "323 m away; 1 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_34156"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "October Palace",
+      "label": "October Palace",
+      "kind": "amenity",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5279579,
+          50.449862
+        ]
+      },
+      "why": "324 m away; 3 matching paragraphs",
+      "sources": [
+        "TEXT_40311",
+        "TEXT_57634",
+        "TEXT_57656"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Khreschatyk",
+      "label": "Khreschatyk",
+      "kind": "railway",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5229456,
+          50.4471871
+        ]
+      },
+      "why": "325 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_74011"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "European Square",
+      "label": "European Square",
+      "kind": "square",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5275356,
+          50.4522239
+        ]
+      },
+      "why": "376 m away; 5 matching paragraphs",
+      "sources": [
+        "TEXT_3959",
+        "TEXT_3976",
+        "TEXT_29862",
+        "TEXT_40302",
+        "TEXT_73991"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Mykhaila Hrushevskoho",
+      "label": "Mykhaila Hrushevskoho",
+      "kind": "road",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5286384,
+          50.4512856
+        ]
+      },
+      "why": "394 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_40281"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Ukrainian House",
+      "label": "Ukrainian House",
+      "kind": "amenity",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.526772,
+          50.4532095
+        ]
+      },
+      "why": "420 m away; 6 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_3950",
+        "TEXT_28473",
+        "TEXT_31526",
+        "TEXT_57656",
+        "TEXT_79731",
+        "TEXT_86841"
+      ]
+    }
+  ],
+  "regions": [],
+  "entities": [],
+  "citations": [
+    {
+      "id": "S37",
+      "pointer": "TEXT_31403",
+      "article": "Euromaidan",
+      "spans": [
+        [
+          21,
+          40
+        ],
+        [
+          42,
+          48
+        ]
+      ]
+    },
+    {
+      "id": "S51",
+      "pointer": "TEXT_57620",
+      "article": "Revolution of Dignity",
+      "section": "Overview",
+      "spans": [
+        [
+          208,
+          227
+        ],
+        [
+          353,
+          359
+        ]
+      ]
+    },
+    {
+      "id": "S49",
+      "pointer": "TEXT_57617",
+      "article": "Revolution of Dignity",
+      "section": "Overview",
+      "spans": [
+        [
+          122,
+          141
+        ]
+      ]
+    },
+    {
+      "id": "S55",
+      "pointer": "TEXT_57656",
+      "article": "Revolution of Dignity",
+      "section": "Detailed timeline",
+      "spans": [
+        [
+          74,
+          93
+        ]
+      ]
+    },
+    {
+      "id": "S18",
+      "pointer": "TEXT_1681",
+      "article": "14 May 2026 Russian strikes on Ukraine",
+      "spans": [
+        [
+          327,
+          331
+        ],
+        [
+          415,
+          419
+        ],
+        [
+          459,
+          463
+        ]
+      ]
+    },
+    {
+      "id": "S48",
+      "pointer": "TEXT_109",
+      "article": "101 Tower (Kyiv)",
+      "section": "Accidents",
+      "spans": [
+        [
+          388,
+          392
+        ]
+      ],
+      "date": "17 October 2022"
+    },
+    {
+      "id": "S44",
+      "pointer": "TEXT_96",
+      "article": "101 Tower (Kyiv)",
+      "spans": [
+        [
+          85,
+          89
+        ]
+      ],
+      "date": "October 2022, 2026"
+    },
+    {
+      "id": "S3",
+      "pointer": "TEXT_431",
+      "article": "11 December 2013 Euromaidan assault",
+      "spans": [
+        [
+          378,
+          397
+        ]
+      ]
+    },
+    {
+      "id": "S25",
+      "pointer": "TEXT_45564",
+      "article": "Maidan casualties",
+      "section": "Identified deaths",
+      "spans": [
+        [
+          240,
+          259
+        ]
+      ]
+    },
+    {
+      "id": "S13",
+      "pointer": "TEXT_40282",
+      "article": "Kyiv",
+      "section": "Legal status, local government and politics",
+      "spans": [
+        [
+          82,
+          101
+        ]
+      ]
+    },
+    {
+      "id": "S19",
+      "pointer": "TEXT_40318",
+      "article": "Kyiv",
+      "section": "Culture",
+      "spans": [
+        [
+          45,
+          64
+        ]
+      ]
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_45564",
+      "article": "Maidan casualties",
+      "section": "Identified deaths",
+      "spans": [
+        [
+          133,
+          146
+        ],
+        [
+          391,
+          404
+        ]
+      ]
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_34156",
+      "article": "Georgia and the Russo-Ukrainian war",
+      "section": "Georgia–Ukraine crisis",
+      "spans": [
+        [
+          0,
+          15
+        ]
+      ],
+      "date": "2015"
+    },
+    {
+      "id": "S6",
+      "pointer": "TEXT_57656",
+      "article": "Revolution of Dignity",
+      "section": "Detailed timeline",
+      "spans": [
+        [
+          150,
+          164
+        ]
+      ]
+    },
+    {
+      "id": "S20",
+      "pointer": "TEXT_57634",
+      "article": "Revolution of Dignity",
+      "section": "Detailed timeline",
+      "spans": [
+        [
+          321,
+          335
+        ]
+      ]
+    },
+    {
+      "id": "S14",
+      "pointer": "TEXT_40311",
+      "article": "Kyiv",
+      "section": "Culture",
+      "spans": [
+        [
+          158,
+          172
+        ]
+      ]
+    },
+    {
+      "id": "S7",
+      "pointer": "TEXT_74011",
+      "article": "Timeline of the Euromaidan",
+      "section": "8–10 December 2013",
+      "spans": [
+        [
+          345,
+          356
+        ]
+      ]
+    },
+    {
+      "id": "S21",
+      "pointer": "TEXT_29862",
+      "article": "Domestic responses to the Euromaidan",
+      "section": "Government response",
+      "spans": [
+        [
+          81,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "S15",
+      "pointer": "TEXT_3976",
+      "article": "2014 Hrushevsky Street protests",
+      "section": "Domestic responses",
+      "spans": [
+        [
+          769,
+          784
+        ]
+      ]
+    },
+    {
+      "id": "S9",
+      "pointer": "TEXT_40281",
+      "article": "Kyiv",
+      "section": "Legal status, local government and politics",
+      "spans": [
+        [
+          84,
+          105
+        ]
+      ]
+    },
+    {
+      "id": "S10",
+      "pointer": "TEXT_3950",
+      "article": "2014 Hrushevsky Street protests",
+      "section": "Timeline of the events",
+      "spans": [
+        [
+          79,
+          94
+        ]
+      ]
+    },
+    {
+      "id": "S27",
+      "pointer": "TEXT_57656",
+      "article": "Revolution of Dignity",
+      "section": "Detailed timeline",
+      "spans": [
+        [
+          623,
+          638
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "TEXT_31403",
+    "TEXT_57620",
+    "TEXT_57617",
+    "TEXT_57656",
+    "TEXT_1681",
+    "TEXT_109",
+    "TEXT_96",
+    "TEXT_431",
+    "TEXT_45564",
+    "TEXT_40282",
+    "TEXT_40318",
+    "TEXT_34156",
+    "TEXT_57634",
+    "TEXT_40311",
+    "TEXT_74011",
+    "TEXT_29862",
+    "TEXT_3976",
+    "TEXT_40281",
+    "TEXT_3950"
+  ],
+  "map": {
+    "bbox": [
+      30.51295,
+      50.43719,
+      30.53864,
+      50.46321
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "What happened in Ukraine Hotel?",
+    "Which places are linked to Euromaidan?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 10 places found (all go on the map); 10 described to the LLM",
+    "④ 59 more passages didn't fit the 2000-word budget (available for a 'show more' page)"
+  ],
+  "meta": {
+    "question_type": "area",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.12,
+    "search": "normal"
+  }
+}

@@ -1,0 +1,1100 @@
+{
+  "answer": "I dug deeper for this answer, reading more of the corpus about Ukraine and Ukrainian Navy.\n\nSnake Island [1] was defended by a garrison of 13 border guards who all belonged to the Izmail Detachment (the Izmail Border Detachment of the State Border Guard Service) [S58]. The Moskva and the patrol ship Vasily Bykov attacked the island on 24 February 2022, the first day of the invasion. The Moskva demanded surrender and the defenders firmly refused [S58]. That refusal is the famous radio reply \"Russian warship, go fuck yourself\" [S2]. The garrison was captured, and the island stayed under Russian occupation for 126 days [S1].\n\nUkraine at first reported that all 13 soldiers had been killed, and Zelenskyy said he would posthumously award them Hero of Ukraine [S58]. Russia said they had surrendered and were prisoners. On 28 February 2022 the Ukrainian Navy announced that the border guards were alive and detained by the Russian Navy [S8]. Some of them, including Roman Hrybov, were returned in a prisoner exchange on 24 March 2022 [S58]. The Izmail detachment returned to Snake Island on 12 August 2023 [S58].\n\nThe Ukrainian Navy also featured in the campaign. Russia claimed that on 25 February 2022 a squadron of 16 Ukrainian Navy boats attacked Russian vessels off the island [S7]. The State Border Guard Service was the body that reported losing communication with the island and its capture [S6]. Later Ukrainian strikes on the island used drones, missiles and artillery [S4], but the passages name no specific unit for those.",
+  "answer_plain": "I dug deeper for this answer, reading more of the corpus about Ukraine and Ukrainian Navy.\n\nSnake Island was defended by a garrison of 13 border guards who all belonged to the Izmail Detachment (the Izmail Border Detachment of the State Border Guard Service). The Moskva and the patrol ship Vasily Bykov attacked the island on 24 February 2022, the first day of the invasion. The Moskva demanded surrender and the defenders firmly refused. That refusal is the famous radio reply \"Russian warship, go fuck yourself\". The garrison was captured, and the island stayed under Russian occupation for 126 days.\n\nUkraine at first reported that all 13 soldiers had been killed, and Zelenskyy said he would posthumously award them Hero of Ukraine. Russia said they had surrendered and were prisoners. On 28 February 2022 the Ukrainian Navy announced that the border guards were alive and detained by the Russian Navy. Some of them, including Roman Hrybov, were returned in a prisoner exchange on 24 March 2022. The Izmail detachment returned to Snake Island on 12 August 2023.\n\nThe Ukrainian Navy also featured in the campaign. Russia claimed that on 25 February 2022 a squadron of 16 Ukrainian Navy boats attacked Russian vessels off the island. The State Border Guard Service was the body that reported losing communication with the island and its capture. Later Ukrainian strikes on the island used drones, missiles and artillery, but the passages name no specific unit for those.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "deeper",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Snake Island",
+      "label": "Snake Island",
+      "kind": "islet",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2033074,
+          45.2548067
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.20006,
+              45.25652
+            ],
+            [
+              30.20192,
+              45.2526
+            ],
+            [
+              30.20525,
+              45.25226
+            ],
+            [
+              30.20629,
+              45.25263
+            ],
+            [
+              30.20577,
+              45.25551
+            ],
+            [
+              30.20753,
+              45.25616
+            ],
+            [
+              30.20658,
+              45.25739
+            ],
+            [
+              30.20526,
+              45.25653
+            ],
+            [
+              30.20006,
+              45.25652
+            ]
+          ]
+        ]
+      },
+      "why": "131 matching paragraphs",
+      "sources": []
+    },
+    {
+      "number": 2,
+      "id": "Ukraine",
+      "label": "Ukraine",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2718321,
+          49.4871968
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.13706,
+              48.4188
+            ],
+            [
+              22.59034,
+              48.10761
+            ],
+            [
+              22.82417,
+              48.11754
+            ],
+            [
+              22.89567,
+              47.95417
+            ],
+            [
+              23.16684,
+              48.11999
+            ],
+            [
+              23.49361,
+              47.96782
+            ],
+            [
+              24.57045,
+              47.96883
+            ],
+            [
+              24.88315,
+              47.72437
+            ],
+            [
+              25.31113,
+              47.91429
+            ],
+            [
+              26.18437,
+              47.99466
+            ],
+            [
+              26.68263,
+              48.35557
+            ],
+            [
+              26.81736,
+              48.29524
+            ],
+            [
+              26.77527,
+              48.41842
+            ],
+            [
+              27.28621,
+              48.37156
+            ],
+            [
+              27.59663,
+              48.49145
+            ],
+            [
+              28.0904,
+              48.23414
+            ],
+            [
+              28.35475,
+              48.24557
+            ],
+            [
+              28.30587,
+              48.14031
+            ],
+            [
+              28.42837,
+              48.17239
+            ],
+            [
+              28.49084,
+              48.06584
+            ],
+            [
+              28.57735,
+              48.18245
+            ],
+            [
+              28.83349,
+              48.12881
+            ],
+            [
+              28.92585,
+              47.96014
+            ],
+            [
+              29.17532,
+              47.99378
+            ],
+            [
+              29.28127,
+              47.88843
+            ],
+            [
+              29.15756,
+              47.45923
+            ],
+            [
+              29.31749,
+              47.4492
+            ],
+            [
+              29.42705,
+              47.29215
+            ],
+            [
+              29.57406,
+              47.37047
+            ],
+            [
+              29.55741,
+              46.95809
+            ],
+            [
+              29.96852,
+              46.83217
+            ],
+            [
+              29.87597,
+              46.54671
+            ],
+            [
+              30.16371,
+              46.41353
+            ],
+            [
+              29.89114,
+              46.35239
+            ],
+            [
+              29.74129,
+              46.47298
+            ],
+            [
+              29.60335,
+              46.35367
+            ],
+            [
+              29.35128,
+              46.5042
+            ],
+            [
+              29.24071,
+              46.37618
+            ],
+            [
+              29.23583,
+              46.55829
+            ],
+            [
+              28.98135,
+              46.48905
+            ],
+            [
+              29.00555,
+              46.04935
+            ],
+            [
+              28.51984,
+              45.73696
+            ],
+            [
+              28.51519,
+              45.49988
+            ],
+            [
+              28.24797,
+              45.50747
+            ],
+            [
+              28.34196,
+              45.32502
+            ],
+            [
+              28.71389,
+              45.22363
+            ],
+            [
+              28.79618,
+              45.33473
+            ],
+            [
+              28.94188,
+              45.2805
+            ],
+            [
+              29.42973,
+              45.44258
+            ],
+            [
+              29.65093,
+              45.33962
+            ],
+            [
+              29.69064,
+              45.19172
+            ],
+            [
+              30.34678,
+              45.08035
+            ],
+            [
+              30.46842,
+              45.33283
+            ],
+            [
+              30.06634,
+              45.50587
+            ],
+            [
+              30.90689,
+              46.11437
+            ],
+            [
+              31.04744,
+              46.37686
+            ],
+            [
+              31.23727,
+              46.40318
+            ],
+            [
+              31.26544,
+              46.21763
+            ],
+            [
+              31.44174,
+              46.08298
+            ],
+            [
+              32.7727,
+              45.82664
+            ],
+            [
+              32.29741,
+              45.57493
+            ],
+            [
+              32.20337,
+              45.42481
+            ],
+            [
+              32.25239,
+              45.25037
+            ],
+            [
+              33.29519,
+              44.94052
+            ],
+            [
+              33.10018,
+              44.63148
+            ],
+            [
+              33.13717,
+              44.46798
+            ],
+            [
+              33.51241,
+              44.24391
+            ],
+            [
+              33.97132,
+              44.18542
+            ],
+            [
+              34.28882,
+              44.25399
+            ],
+            [
+              34.73576,
+              44.5848
+            ],
+            [
+              35.17741,
+              44.59733
+            ],
+            [
+              35.63225,
+              44.84912
+            ],
+            [
+              36.23608,
+              44.82009
+            ],
+            [
+              36.58671,
+              44.91932
+            ],
+            [
+              36.53049,
+              45.1992
+            ],
+            [
+              36.6635,
+              45.35994
+            ],
+            [
+              36.66845,
+              45.62662
+            ],
+            [
+              35.78522,
+              45.64332
+            ],
+            [
+              35.57475,
+              45.48953
+            ],
+            [
+              35.15097,
+              45.93152
+            ],
+            [
+              35.84442,
+              46.41
+            ],
+            [
+              36.17528,
+              46.30742
+            ],
+            [
+              36.49878,
+              46.52815
+            ],
+            [
+              36.82913,
+              46.46575
+            ],
+            [
+              37.09789,
+              46.68987
+            ],
+            [
+              38.14086,
+              46.861
+            ],
+            [
+              38.33812,
+              46.98075
+            ],
+            [
+              38.22825,
+              47.12259
+            ],
+            [
+              38.33372,
+              47.26949
+            ],
+            [
+              38.22097,
+              47.30542
+            ],
+            [
+              38.28501,
+              47.54425
+            ],
+            [
+              38.77261,
+              47.68508
+            ],
+            [
+              38.84305,
+              47.86544
+            ],
+            [
+              39.73849,
+              47.82791
+            ],
+            [
+              39.77648,
+              48.03986
+            ],
+            [
+              40.0207,
+              48.25365
+            ],
+            [
+              39.84081,
+              48.30966
+            ],
+            [
+              39.94671,
+              48.35413
+            ],
+            [
+              39.84977,
+              48.5687
+            ],
+            [
+              39.6607,
+              48.60943
+            ],
+            [
+              39.80001,
+              48.84264
+            ],
+            [
+              40.07984,
+              48.86995
+            ],
+            [
+              39.82701,
+              48.88642
+            ],
+            [
+              39.67226,
+              49.04051
+            ],
+            [
+              39.93781,
+              49.05637
+            ],
+            [
+              40.22781,
+              49.26051
+            ],
+            [
+              40.02962,
+              49.45409
+            ],
+            [
+              40.13546,
+              49.61709
+            ],
+            [
+              39.80641,
+              49.55813
+            ],
+            [
+              39.17992,
+              49.88872
+            ],
+            [
+              38.93024,
+              49.79691
+            ],
+            [
+              38.68709,
+              50.0071
+            ],
+            [
+              38.4888,
+              49.96374
+            ],
+            [
+              38.31315,
+              50.08845
+            ],
+            [
+              38.03294,
+              49.90039
+            ],
+            [
+              37.64031,
+              50.17604
+            ],
+            [
+              37.4904,
+              50.45739
+            ],
+            [
+              36.64795,
+              50.21766
+            ],
+            [
+              36.06826,
+              50.45111
+            ],
+            [
+              35.62649,
+              50.35198
+            ],
+            [
+              35.39046,
+              50.58001
+            ],
+            [
+              35.49619,
+              50.67887
+            ],
+            [
+              35.32576,
+              50.94683
+            ],
+            [
+              35.40888,
+              51.04339
+            ],
+            [
+              35.14762,
+              51.08264
+            ],
+            [
+              35.15027,
+              51.22342
+            ],
+            [
+              34.23048,
+              51.2651
+            ],
+            [
+              34.33866,
+              51.35608
+            ],
+            [
+              34.22094,
+              51.41702
+            ],
+            [
+              34.30759,
+              51.51942
+            ],
+            [
+              34.08036,
+              51.66628
+            ],
+            [
+              34.4386,
+              51.75838
+            ],
+            [
+              34.09674,
+              52.00485
+            ],
+            [
+              34.05283,
+              52.20139
+            ],
+            [
+              33.82424,
+              52.3641
+            ],
+            [
+              33.19253,
+              52.37975
+            ],
+            [
+              32.90197,
+              52.24529
+            ],
+            [
+              32.3766,
+              52.33757
+            ],
+            [
+              32.3679,
+              52.1465
+            ],
+            [
+              32.09616,
+              52.03361
+            ],
+            [
+              31.43198,
+              52.1434
+            ],
+            [
+              31.253,
+              52.04223
+            ],
+            [
+              30.94971,
+              52.08968
+            ],
+            [
+              30.5186,
+              51.67115
+            ],
+            [
+              30.6557,
+              51.37618
+            ],
+            [
+              30.53862,
+              51.26269
+            ],
+            [
+              30.18017,
+              51.51252
+            ],
+            [
+              29.79733,
+              51.44171
+            ],
+            [
+              29.71673,
+              51.52994
+            ],
+            [
+              29.3262,
+              51.37767
+            ],
+            [
+              29.11754,
+              51.66164
+            ],
+            [
+              28.81963,
+              51.55882
+            ],
+            [
+              28.75293,
+              51.41456
+            ],
+            [
+              28.6479,
+              51.57269
+            ],
+            [
+              28.35245,
+              51.53997
+            ],
+            [
+              28.25938,
+              51.68114
+            ],
+            [
+              28.04942,
+              51.56675
+            ],
+            [
+              27.86579,
+              51.62885
+            ],
+            [
+              27.7591,
+              51.47406
+            ],
+            [
+              27.66881,
+              51.51784
+            ],
+            [
+              27.7276,
+              51.60461
+            ],
+            [
+              27.24036,
+              51.60181
+            ],
+            [
+              27.20235,
+              51.77327
+            ],
+            [
+              25.77707,
+              51.94986
+            ],
+            [
+              24.38746,
+              51.88188
+            ],
+            [
+              23.99651,
+              51.58009
+            ],
+            [
+              23.67841,
+              51.65306
+            ],
+            [
+              23.64841,
+              51.28742
+            ],
+            [
+              24.14574,
+              50.86901
+            ],
+            [
+              23.95745,
+              50.79453
+            ],
+            [
+              24.07533,
+              50.7136
+            ],
+            [
+              24.07011,
+              50.50339
+            ],
+            [
+              23.28008,
+              50.10054
+            ],
+            [
+              22.64082,
+              49.52999
+            ],
+            [
+              22.74685,
+              49.3599
+            ],
+            [
+              22.70756,
+              49.17436
+            ],
+            [
+              22.89159,
+              49.00785
+            ],
+            [
+              22.55324,
+              49.07948
+            ],
+            [
+              22.13706,
+              48.4188
+            ]
+          ]
+        ]
+      },
+      "why": "14395 matching paragraphs",
+      "sources": [
+        "TEXT_81708"
+      ]
+    }
+  ],
+  "regions": [],
+  "entities": [
+    {
+      "id": "NATO",
+      "type": "ORG",
+      "role": "acts",
+      "records": 11
+    },
+    {
+      "id": "Starlink",
+      "type": "ORG",
+      "role": "acts",
+      "records": 11
+    },
+    {
+      "id": "International Legion",
+      "type": "ORG",
+      "role": "acts",
+      "records": 8
+    },
+    {
+      "id": "Kremlin",
+      "type": "ORG",
+      "role": "acts",
+      "records": 3
+    },
+    {
+      "id": "DPR",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "SBU",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Security Service of Ukraine",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "OSCE",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "HUR",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Ground Forces",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Ukroboronprom",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "98th Guards Airborne Division",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Ukrainian Foreign Ministry",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Wagner Group",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Armed Forces of Ukraine",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "EU",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Ukrainian Air Force",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "FSB",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Black Sea Fleet",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "UN",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "S58",
+      "pointer": "TEXT_37127",
+      "article": "Izmail Border Detachment",
+      "section": "History",
+      "spans": [
+        [
+          157,
+          169
+        ],
+        [
+          533,
+          545
+        ],
+        [
+          592,
+          599
+        ],
+        [
+          811,
+          823
+        ],
+        [
+          1039,
+          1053
+        ],
+        [
+          1169,
+          1181
+        ],
+        [
+          1238,
+          1245
+        ],
+        [
+          1413,
+          1425
+        ]
+      ],
+      "date": "24 February 2022, 28 February 2022 …"
+    },
+    {
+      "id": "S2",
+      "pointer": "TEXT_67739",
+      "article": "Snake Island campaign",
+      "spans": []
+    },
+    {
+      "id": "S1",
+      "pointer": "TEXT_67738",
+      "article": "Snake Island campaign",
+      "spans": [
+        [
+          77,
+          89
+        ],
+        [
+          224,
+          231
+        ],
+        [
+          259,
+          271
+        ]
+      ],
+      "date": "24 February 2022"
+    },
+    {
+      "id": "S8",
+      "pointer": "TEXT_67752",
+      "article": "Snake Island campaign",
+      "section": "Status of Ukrainian soldiers and civilian sailors",
+      "spans": [
+        [
+          285,
+          297
+        ],
+        [
+          338,
+          352
+        ]
+      ],
+      "date": "26 February 2022, 28 February 2022"
+    },
+    {
+      "id": "S7",
+      "pointer": "TEXT_67748",
+      "article": "Snake Island campaign",
+      "section": "Capture by Russia",
+      "spans": [
+        [
+          88,
+          102
+        ],
+        [
+          132,
+          144
+        ]
+      ],
+      "date": "25 February 2022"
+    },
+    {
+      "id": "S6",
+      "pointer": "TEXT_67747",
+      "article": "Snake Island campaign",
+      "section": "Capture by Russia",
+      "spans": [
+        [
+          477,
+          489
+        ]
+      ]
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_67741",
+      "article": "Snake Island campaign",
+      "spans": [
+        [
+          31,
+          38
+        ]
+      ],
+      "date": "30 June 2022"
+    }
+  ],
+  "sources": [
+    "TEXT_37127",
+    "TEXT_67739",
+    "TEXT_67738",
+    "TEXT_67752",
+    "TEXT_67748",
+    "TEXT_67747",
+    "TEXT_67741"
+  ],
+  "map": {
+    "bbox": [
+      20.32799,
+      43.36599,
+      42.03688,
+      53.19918
+    ],
+    "highlight": [
+      1,
+      2
+    ],
+    "showing": "discussed",
+    "not_shown": 4
+  },
+  "follow_ups": [
+    "What happened in Snake Island?",
+    "Who attacked Snake Island?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 6 places found (all go on the map); 1 described to the LLM",
+    "④ dig deeper: 59 whole paragraphs (4000 words of 4000) from 37 articles, the best of 896 that match",
+    "⑤ dug deeper automatically; the first answer was: The material does not say which Ukrainian unit defended Snake Island. The places found include Snake Island [1] itself, but no passage describes its defence or names a unit. The only related passages are general ones about Ukrainian forces, such as the Ukrainian Navy, which is the maritime force of "
+  ],
+  "meta": {
+    "question_type": "relation",
+    "model": "anthropic/claude-sonnet-5.5",
+    "llm_calls": 3,
+    "cost_usd": 0.034458,
+    "seconds": 4.75,
+    "search": "deeper"
+  }
+}

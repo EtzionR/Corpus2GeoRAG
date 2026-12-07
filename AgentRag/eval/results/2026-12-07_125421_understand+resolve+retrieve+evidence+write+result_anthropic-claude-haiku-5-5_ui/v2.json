@@ -1,0 +1,3272 @@
+{
+  "answer": "Kharkiv, also known as Kharkov, is the second-largest city in Ukraine, located in the northeast of the country. It is the largest city of the historic region of Sloboda Ukraine and the administrative center of Kharkiv Oblast and Kharkiv Raion [L1]. Its estimated population before the Russian invasion of early 2022 was 1,421,125 [L1].\n\nThe graph links 604 places to the query, and the strongest few are Kharkiv [1] itself, Ukraine [2], Russia [3], Kyiv [4] and Kharkiv Oblast [5]. They concentrate in Ukraine, where Kharkiv Oblast alone accounts for 91 places, and in Russia, especially Belgorod Oblast, which sits across the border from Kharkiv [6][7].\n\nKharkiv [1] appears in many of the linked passages. Zelenskyy said more than ten torture chambers and mass graves had been found in the Kharkiv areas liberated by Ukrainian troops [S1]. During the 2022 war, Russian forces adopted siege tactics around Chernihiv, Sumy and Kharkiv but failed to capture them [S9]. Ukrainian forces then pushed back in the 2022 Kharkiv counteroffensive, which the Russian Ministry of Defense announced as a pullout from nearly all of Kharkiv Oblast on 11 September 2022 [S31]. By 6 June 2022, the Russian bombardment had killed 606 civilians and injured 1,248, according to Amnesty International [S34].\n\nKharkiv Oblast [5] is where the 2024 northern Kharkiv offensive was expected. On 8 May 2024, Governor Oleh Syniehubov reported a large gathering of Russian forces north of the region [S4]. Cherkaski Tyshky [8] was among the villages Ukraine recaptured in May 2022, as the ISW reported [S8]. Earlier, in 2014, the city's mayor Hennadiy Kernes was shot while cycling on 28 April 2014 [S5], and the SBU charged the Kharkiv governor with separatism in February 2014 [S3]. Kharkiv's mayor Ihor Terekhov also disputed Russia's account of the 30 December 2023 Belgorod shelling, saying the missiles hit civilian sites in Kharkiv [S7].\n\nKharkiv [1] also hosted the Ukrainian Air Force's 164th Radio Technical Brigade, which is headquartered there [S12], and Andriy Biletsky was born there in 1979 [S15]. Note that the graph's place \"Kharkiv Sumy\" [9] is a regional service center, and its point may be wrong.",
+  "answer_plain": "Kharkiv, also known as Kharkov, is the second-largest city in Ukraine, located in the northeast of the country. It is the largest city of the historic region of Sloboda Ukraine and the administrative center of Kharkiv Oblast and Kharkiv Raion. Its estimated population before the Russian invasion of early 2022 was 1,421,125.\n\nThe graph links 604 places to the query, and the strongest few are Kharkiv itself, Ukraine, Russia, Kyiv and Kharkiv Oblast. They concentrate in Ukraine, where Kharkiv Oblast alone accounts for 91 places, and in Russia, especially Belgorod Oblast, which sits across the border from Kharkiv.\n\nKharkiv appears in many of the linked passages. Zelenskyy said more than ten torture chambers and mass graves had been found in the Kharkiv areas liberated by Ukrainian troops. During the 2022 war, Russian forces adopted siege tactics around Chernihiv, Sumy and Kharkiv but failed to capture them. Ukrainian forces then pushed back in the 2022 Kharkiv counteroffensive, which the Russian Ministry of Defense announced as a pullout from nearly all of Kharkiv Oblast on 11 September 2022. By 6 June 2022, the Russian bombardment had killed 606 civilians and injured 1,248, according to Amnesty International.\n\nKharkiv Oblast is where the 2024 northern Kharkiv offensive was expected. On 8 May 2024, Governor Oleh Syniehubov reported a large gathering of Russian forces north of the region. Cherkaski Tyshky was among the villages Ukraine recaptured in May 2022, as the ISW reported. Earlier, in 2014, the city's mayor Hennadiy Kernes was shot while cycling on 28 April 2014, and the SBU charged the Kharkiv governor with separatism in February 2014. Kharkiv's mayor Ihor Terekhov also disputed Russia's account of the 30 December 2023 Belgorod shelling, saying the missiles hit civilian sites in Kharkiv.\n\nKharkiv also hosted the Ukrainian Air Force's 164th Radio Technical Brigade, which is headquartered there, and Andriy Biletsky was born there in 1979. Note that the graph's place \"Kharkiv Sumy\" is a regional service center, and its point may be wrong.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "explain",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Kharkiv",
+      "label": "Kharkiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2310146,
+          49.9923181
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.10555,
+              49.983
+            ],
+            [
+              36.11411,
+              49.98175
+            ],
+            [
+              36.11399,
+              49.97903
+            ],
+            [
+              36.11502,
+              49.97654
+            ],
+            [
+              36.1183,
+              49.97704
+            ],
+            [
+              36.1188,
+              49.974
+            ],
+            [
+              36.11979,
+              49.97356
+            ],
+            [
+              36.12722,
+              49.97378
+            ],
+            [
+              36.12929,
+              49.96621
+            ],
+            [
+              36.12585,
+              49.96298
+            ],
+            [
+              36.1289,
+              49.9615
+            ],
+            [
+              36.12874,
+              49.95891
+            ],
+            [
+              36.13464,
+              49.95827
+            ],
+            [
+              36.12859,
+              49.95837
+            ],
+            [
+              36.12796,
+              49.95678
+            ],
+            [
+              36.12873,
+              49.95367
+            ],
+            [
+              36.12761,
+              49.95355
+            ],
+            [
+              36.12752,
+              49.95262
+            ],
+            [
+              36.13088,
+              49.95197
+            ],
+            [
+              36.13192,
+              49.95086
+            ],
+            [
+              36.13137,
+              49.95021
+            ],
+            [
+              36.13219,
+              49.94959
+            ],
+            [
+              36.13066,
+              49.94757
+            ],
+            [
+              36.13251,
+              49.94081
+            ],
+            [
+              36.13472,
+              49.94025
+            ],
+            [
+              36.12993,
+              49.92572
+            ],
+            [
+              36.13019,
+              49.92286
+            ],
+            [
+              36.13102,
+              49.92229
+            ],
+            [
+              36.13905,
+              49.92417
+            ],
+            [
+              36.13966,
+              49.92304
+            ],
+            [
+              36.14168,
+              49.92302
+            ],
+            [
+              36.1447,
+              49.92522
+            ],
+            [
+              36.14842,
+              49.92379
+            ],
+            [
+              36.14934,
+              49.9242
+            ],
+            [
+              36.1473,
+              49.92698
+            ],
+            [
+              36.14952,
+              49.92875
+            ],
+            [
+              36.15734,
+              49.92795
+            ],
+            [
+              36.15734,
+              49.92595
+            ],
+            [
+              36.159,
+              49.92666
+            ],
+            [
+              36.15854,
+              49.92719
+            ],
+            [
+              36.15982,
+              49.92786
+            ],
+            [
+              36.15939,
+              49.92882
+            ],
+            [
+              36.16012,
+              49.92943
+            ],
+            [
+              36.16201,
+              49.9295
+            ],
+            [
+              36.17054,
+              49.92768
+            ],
+            [
+              36.17009,
+              49.9255
+            ],
+            [
+              36.16576,
+              49.92218
+            ],
+            [
+              36.16446,
+              49.92021
+            ],
+            [
+              36.16318,
+              49.92026
+            ],
+            [
+              36.1632,
+              49.91757
+            ],
+            [
+              36.1651,
+              49.91698
+            ],
+            [
+              36.17115,
+              49.91791
+            ],
+            [
+              36.17579,
+              49.92103
+            ],
+            [
+              36.18454,
+              49.92093
+            ],
+            [
+              36.18439,
+              49.9201
+            ],
+            [
+              36.19133,
+              49.92118
+            ],
+            [
+              36.19882,
+              49.92016
+            ],
+            [
+              36.2041,
+              49.91562
+            ],
+            [
+              36.2041,
+              49.9145
+            ],
+            [
+              36.20515,
+              49.91411
+            ],
+            [
+              36.20508,
+              49.91225
+            ],
+            [
+              36.2127,
+              49.91179
+            ],
+            [
+              36.21792,
+              49.90716
+            ],
+            [
+              36.21569,
+              49.90482
+            ],
+            [
+              36.21457,
+              49.90251
+            ],
+            [
+              36.21483,
+              49.90084
+            ],
+            [
+              36.21245,
+              49.89967
+            ],
+            [
+              36.21216,
+              49.89106
+            ],
+            [
+              36.21353,
+              49.89086
+            ],
+            [
+              36.21575,
+              49.88887
+            ],
+            [
+              36.21822,
+              49.88876
+            ],
+            [
+              36.22452,
+              49.88572
+            ],
+            [
+              36.23135,
+              49.88977
+            ],
+            [
+              36.23551,
+              49.89037
+            ],
+            [
+              36.23764,
+              49.88682
+            ],
+            [
+              36.23855,
+              49.88263
+            ],
+            [
+              36.2424,
+              49.87921
+            ],
+            [
+              36.24536,
+              49.87962
+            ],
+            [
+              36.2457,
+              49.87864
+            ],
+            [
+              36.2491,
+              49.87848
+            ],
+            [
+              36.24902,
+              49.88048
+            ],
+            [
+              36.24996,
+              49.88062
+            ],
+            [
+              36.25049,
+              49.88217
+            ],
+            [
+              36.25737,
+              49.88303
+            ],
+            [
+              36.25826,
+              49.8821
+            ],
+            [
+              36.26048,
+              49.88321
+            ],
+            [
+              36.25877,
+              49.88386
+            ],
+            [
+              36.26101,
+              49.88582
+            ],
+            [
+              36.26783,
+              49.88676
+            ],
+            [
+              36.27131,
+              49.88558
+            ],
+            [
+              36.27645,
+              49.88185
+            ],
+            [
+              36.28276,
+              49.88231
+            ],
+            [
+              36.28422,
+              49.88163
+            ],
+            [
+              36.29153,
+              49.88358
+            ],
+            [
+              36.29954,
+              49.88208
+            ],
+            [
+              36.29981,
+              49.8829
+            ],
+            [
+              36.29704,
+              49.88339
+            ],
+            [
+              36.29053,
+              49.88665
+            ],
+            [
+              36.2779,
+              49.91148
+            ],
+            [
+              36.28506,
+              49.91268
+            ],
+            [
+              36.28805,
+              49.91224
+            ],
+            [
+              36.29,
+              49.91905
+            ],
+            [
+              36.29478,
+              49.92146
+            ],
+            [
+              36.31019,
+              49.9243
+            ],
+            [
+              36.30934,
+              49.92269
+            ],
+            [
+              36.31285,
+              49.92138
+            ],
+            [
+              36.31357,
+              49.92331
+            ],
+            [
+              36.31783,
+              49.92368
+            ],
+            [
+              36.31903,
+              49.92512
+            ],
+            [
+              36.32101,
+              49.92511
+            ],
+            [
+              36.3241,
+              49.92263
+            ],
+            [
+              36.33707,
+              49.91777
+            ],
+            [
+              36.34595,
+              49.92587
+            ],
+            [
+              36.35552,
+              49.93031
+            ],
+            [
+              36.35757,
+              49.93269
+            ],
+            [
+              36.36099,
+              49.93161
+            ],
+            [
+              36.36925,
+              49.92635
+            ],
+            [
+              36.37147,
+              49.92615
+            ],
+            [
+              36.37176,
+              49.92271
+            ],
+            [
+              36.37312,
+              49.92059
+            ],
+            [
+              36.37995,
+              49.91617
+            ],
+            [
+              36.37521,
+              49.91315
+            ],
+            [
+              36.38042,
+              49.90854
+            ],
+            [
+              36.38345,
+              49.90886
+            ],
+            [
+              36.38479,
+              49.90819
+            ],
+            [
+              36.38808,
+              49.90901
+            ],
+            [
+              36.39345,
+              49.90754
+            ],
+            [
+              36.39429,
+              49.90588
+            ],
+            [
+              36.38754,
+              49.90154
+            ],
+            [
+              36.39205,
+              49.89877
+            ],
+            [
+              36.39875,
+              49.9031
+            ],
+            [
+              36.40638,
+              49.8982
+            ],
+            [
+              36.41043,
+              49.8999
+            ],
+            [
+              36.41863,
+              49.90149
+            ],
+            [
+              36.42947,
+              49.89748
+            ],
+            [
+              36.43246,
+              49.90216
+            ],
+            [
+              36.4325,
+              49.90397
+            ],
+            [
+              36.44971,
+              49.90476
+            ],
+            [
+              36.45037,
+              49.90637
+            ],
+            [
+              36.45291,
+              49.90681
+            ],
+            [
+              36.45275,
+              49.90801
+            ],
+            [
+              36.45545,
+              49.90822
+            ],
+            [
+              36.45152,
+              49.91488
+            ],
+            [
+              36.45056,
+              49.91812
+            ],
+            [
+              36.45124,
+              49.91878
+            ],
+            [
+              36.44946,
+              49.92029
+            ],
+            [
+              36.44912,
+              49.92207
+            ],
+            [
+              36.45069,
+              49.92562
+            ],
+            [
+              36.45249,
+              49.92588
+            ],
+            [
+              36.45334,
+              49.92702
+            ],
+            [
+              36.43664,
+              49.93381
+            ],
+            [
+              36.43784,
+              49.93432
+            ],
+            [
+              36.43635,
+              49.93661
+            ],
+            [
+              36.43738,
+              49.94154
+            ],
+            [
+              36.43659,
+              49.94152
+            ],
+            [
+              36.43588,
+              49.94678
+            ],
+            [
+              36.41224,
+              50.00444
+            ],
+            [
+              36.40882,
+              50.00975
+            ],
+            [
+              36.41078,
+              50.01088
+            ],
+            [
+              36.40981,
+              50.01158
+            ],
+            [
+              36.41004,
+              50.01229
+            ],
+            [
+              36.40747,
+              50.01264
+            ],
+            [
+              36.40724,
+              50.01193
+            ],
+            [
+              36.40626,
+              50.01206
+            ],
+            [
+              36.38606,
+              50.02782
+            ],
+            [
+              36.36401,
+              50.05134
+            ],
+            [
+              36.36488,
+              50.05317
+            ],
+            [
+              36.36415,
+              50.05322
+            ],
+            [
+              36.36595,
+              50.05542
+            ],
+            [
+              36.36242,
+              50.05731
+            ],
+            [
+              36.36145,
+              50.05734
+            ],
+            [
+              36.36001,
+              50.05562
+            ],
+            [
+              36.35443,
+              50.06088
+            ],
+            [
+              36.33383,
+              50.07531
+            ],
+            [
+              36.33298,
+              50.07485
+            ],
+            [
+              36.34773,
+              50.06457
+            ],
+            [
+              36.33865,
+              50.06205
+            ],
+            [
+              36.33568,
+              50.06281
+            ],
+            [
+              36.3357,
+              50.06053
+            ],
+            [
+              36.33281,
+              50.05958
+            ],
+            [
+              36.32765,
+              50.05935
+            ],
+            [
+              36.32768,
+              50.05854
+            ],
+            [
+              36.31811,
+              50.05364
+            ],
+            [
+              36.31177,
+              50.05279
+            ],
+            [
+              36.31006,
+              50.05937
+            ],
+            [
+              36.30745,
+              50.05914
+            ],
+            [
+              36.30374,
+              50.06299
+            ],
+            [
+              36.30234,
+              50.06306
+            ],
+            [
+              36.30342,
+              50.06412
+            ],
+            [
+              36.30071,
+              50.06718
+            ],
+            [
+              36.29861,
+              50.06717
+            ],
+            [
+              36.29839,
+              50.06625
+            ],
+            [
+              36.29697,
+              50.06562
+            ],
+            [
+              36.29169,
+              50.06448
+            ],
+            [
+              36.28927,
+              50.06754
+            ],
+            [
+              36.27749,
+              50.07052
+            ],
+            [
+              36.27762,
+              50.07192
+            ],
+            [
+              36.27482,
+              50.07488
+            ],
+            [
+              36.27419,
+              50.08003
+            ],
+            [
+              36.26869,
+              50.07957
+            ],
+            [
+              36.26109,
+              50.08351
+            ],
+            [
+              36.26056,
+              50.0855
+            ],
+            [
+              36.26055,
+              50.08698
+            ],
+            [
+              36.26299,
+              50.08753
+            ],
+            [
+              36.26293,
+              50.08859
+            ],
+            [
+              36.26589,
+              50.09352
+            ],
+            [
+              36.26576,
+              50.095
+            ],
+            [
+              36.26505,
+              50.09532
+            ],
+            [
+              36.26764,
+              50.09923
+            ],
+            [
+              36.2735,
+              50.10046
+            ],
+            [
+              36.27166,
+              50.10161
+            ],
+            [
+              36.27027,
+              50.10475
+            ],
+            [
+              36.26557,
+              50.10252
+            ],
+            [
+              36.25452,
+              50.10136
+            ],
+            [
+              36.25239,
+              50.09999
+            ],
+            [
+              36.25261,
+              50.09919
+            ],
+            [
+              36.25083,
+              50.0994
+            ],
+            [
+              36.25074,
+              50.09845
+            ],
+            [
+              36.24972,
+              50.09845
+            ],
+            [
+              36.24507,
+              50.09519
+            ],
+            [
+              36.24452,
+              50.09323
+            ],
+            [
+              36.24058,
+              50.09298
+            ],
+            [
+              36.23964,
+              50.09183
+            ],
+            [
+              36.22142,
+              50.08807
+            ],
+            [
+              36.21833,
+              50.08624
+            ],
+            [
+              36.21583,
+              50.08424
+            ],
+            [
+              36.21671,
+              50.08379
+            ],
+            [
+              36.20633,
+              50.07608
+            ],
+            [
+              36.20651,
+              50.07505
+            ],
+            [
+              36.20472,
+              50.07608
+            ],
+            [
+              36.19566,
+              50.06863
+            ],
+            [
+              36.1995,
+              50.06686
+            ],
+            [
+              36.19661,
+              50.06368
+            ],
+            [
+              36.18928,
+              50.06023
+            ],
+            [
+              36.19004,
+              50.05974
+            ],
+            [
+              36.18463,
+              50.05578
+            ],
+            [
+              36.17811,
+              50.05543
+            ],
+            [
+              36.17908,
+              50.05469
+            ],
+            [
+              36.17888,
+              50.0535
+            ],
+            [
+              36.16899,
+              50.05017
+            ],
+            [
+              36.17268,
+              50.04254
+            ],
+            [
+              36.17166,
+              50.0423
+            ],
+            [
+              36.16971,
+              50.04392
+            ],
+            [
+              36.16889,
+              50.04738
+            ],
+            [
+              36.16811,
+              50.04728
+            ],
+            [
+              36.16772,
+              50.04939
+            ],
+            [
+              36.16835,
+              50.05001
+            ],
+            [
+              36.15422,
+              50.04611
+            ],
+            [
+              36.15618,
+              50.04195
+            ],
+            [
+              36.15881,
+              50.03904
+            ],
+            [
+              36.16404,
+              50.0355
+            ],
+            [
+              36.1617,
+              50.03307
+            ],
+            [
+              36.15797,
+              50.03273
+            ],
+            [
+              36.1579,
+              50.03204
+            ],
+            [
+              36.16161,
+              50.03002
+            ],
+            [
+              36.16023,
+              50.01747
+            ],
+            [
+              36.16575,
+              50.00927
+            ],
+            [
+              36.16113,
+              50.0098
+            ],
+            [
+              36.14753,
+              50.0085
+            ],
+            [
+              36.13957,
+              50.01118
+            ],
+            [
+              36.13931,
+              50.01193
+            ],
+            [
+              36.13175,
+              50.01349
+            ],
+            [
+              36.12919,
+              50.01306
+            ],
+            [
+              36.12718,
+              50.0165
+            ],
+            [
+              36.12149,
+              50.01739
+            ],
+            [
+              36.12021,
+              50.01056
+            ],
+            [
+              36.12074,
+              50.00948
+            ],
+            [
+              36.1193,
+              50.00778
+            ],
+            [
+              36.12409,
+              50.00631
+            ],
+            [
+              36.12591,
+              50.00412
+            ],
+            [
+              36.12406,
+              50.00163
+            ],
+            [
+              36.128,
+              49.99765
+            ],
+            [
+              36.1277,
+              49.99159
+            ],
+            [
+              36.11023,
+              49.99012
+            ],
+            [
+              36.10555,
+              49.983
+            ]
+          ]
+        ]
+      },
+      "why": "1166 matching paragraphs",
+      "sources": [
+        "TEXT_38370"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Ukraine",
+      "label": "Ukraine",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2718321,
+          49.4871968
+        ]
+      },
+      "why": "PART_OF in 69 records, ATTACKED in 9 records, CONTROLS in 2 records; mentioned together in 275 records; 355 matching paragraphs",
+      "sources": [
+        "TEXT_9151",
+        "TEXT_384",
+        "TEXT_1598",
+        "TEXT_3289",
+        "TEXT_4387",
+        "TEXT_4389",
+        "TEXT_4390",
+        "TEXT_4397",
+        "TEXT_4463",
+        "TEXT_4465"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Russia",
+      "label": "Russia",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "why": "ATTACKED in 22 records; mentioned together in 196 records; 218 matching paragraphs",
+      "sources": [
+        "TEXT_34611",
+        "TEXT_389",
+        "TEXT_1681",
+        "TEXT_2068",
+        "TEXT_3169",
+        "TEXT_3877",
+        "TEXT_4397",
+        "TEXT_4398",
+        "TEXT_4473",
+        "TEXT_4475"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Kyiv",
+      "label": "Kyiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5241361,
+          50.4500336
+        ]
+      },
+      "why": "ATTACKED in 1 record; mentioned together in 184 records; 185 matching paragraphs",
+      "sources": [
+        "TEXT_384",
+        "TEXT_1681",
+        "TEXT_4387",
+        "TEXT_4430",
+        "TEXT_4475",
+        "TEXT_4517",
+        "TEXT_5154",
+        "TEXT_5181",
+        "TEXT_5183",
+        "TEXT_5187"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Kharkiv Oblast",
+      "label": "Kharkiv Oblast",
+      "kind": "state",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.3788957,
+          49.8299582
+        ]
+      },
+      "why": "PART_OF in 30 records; mentioned together in 73 records; 103 matching paragraphs",
+      "sources": [
+        "TEXT_35421",
+        "TEXT_1060",
+        "TEXT_1635",
+        "TEXT_3103",
+        "TEXT_3289",
+        "TEXT_4463",
+        "TEXT_4471",
+        "TEXT_4926",
+        "TEXT_4929",
+        "TEXT_4931"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Belgorod",
+      "label": "Belgorod",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.5873394,
+          50.5955595
+        ]
+      },
+      "why": "ATTACKED in 2 records; mentioned together in 20 records; 22 matching paragraphs",
+      "sources": [
+        "TEXT_5202",
+        "TEXT_5927",
+        "TEXT_6647",
+        "TEXT_8884",
+        "TEXT_8885",
+        "TEXT_9926",
+        "TEXT_13540",
+        "TEXT_21547",
+        "TEXT_31129",
+        "TEXT_33334"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Belgorod Oblast",
+      "label": "Belgorod Oblast",
+      "kind": "state",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5837615,
+          50.7080119
+        ]
+      },
+      "why": "ATTACKED in 1 record; mentioned together in 7 records; 8 matching paragraphs",
+      "sources": [
+        "TEXT_4961",
+        "TEXT_6645",
+        "TEXT_6646",
+        "TEXT_11562",
+        "TEXT_19078",
+        "TEXT_33334",
+        "TEXT_46501",
+        "TEXT_8888"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "Cherkaski Tyshky",
+      "label": "Cherkaski Tyshky",
+      "kind": "village",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.4141596,
+          50.1211568
+        ]
+      },
+      "why": "mentioned together in 2 records; 2 matching paragraphs",
+      "sources": [
+        "TEXT_21558",
+        "TEXT_31064"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Kharkiv Sumy",
+      "label": "Kharkiv Sumy",
+      "kind": "amenity",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2576246,
+          49.9997827
+        ]
+      },
+      "why": "mentioned together in 1 records; 1 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_2554"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 412,
+      "places": [
+        4,
+        5,
+        12,
+        17,
+        28,
+        30,
+        41,
+        46,
+        55,
+        57,
+        58,
+        73,
+        81,
+        84,
+        90,
+        97,
+        103,
+        104,
+        128,
+        134,
+        137,
+        140,
+        157,
+        178,
+        204,
+        243,
+        260,
+        302,
+        311,
+        342,
+        352,
+        387,
+        391,
+        396,
+        397,
+        434,
+        435,
+        443,
+        445,
+        459,
+        480,
+        492,
+        544,
+        570,
+        591
+      ],
+      "children": [
+        {
+          "id": "Kharkiv Oblast",
+          "place_type": "state",
+          "count": 91,
+          "places": [
+            1,
+            14,
+            25,
+            29,
+            37,
+            40,
+            44,
+            49,
+            60,
+            61,
+            62,
+            76,
+            77,
+            78,
+            79,
+            92,
+            94,
+            95,
+            109,
+            111,
+            112,
+            113,
+            114,
+            116,
+            119,
+            155,
+            156,
+            158,
+            159,
+            160,
+            166,
+            167,
+            168,
+            169,
+            173,
+            176,
+            177,
+            180,
+            181,
+            207,
+            215,
+            224,
+            226,
+            229,
+            232,
+            235,
+            238,
+            239,
+            241,
+            300,
+            386,
+            403,
+            406,
+            411,
+            418,
+            448,
+            461,
+            463,
+            466,
+            472,
+            482,
+            484,
+            485,
+            491,
+            496,
+            498,
+            502,
+            503,
+            519,
+            523,
+            526,
+            533,
+            536,
+            551,
+            555,
+            557,
+            563,
+            565,
+            567,
+            568,
+            576,
+            580,
+            581,
+            582,
+            585,
+            587,
+            589,
+            590,
+            596,
+            600,
+            603
+          ],
+          "children": []
+        },
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 69,
+          "places": [
+            6,
+            13,
+            18,
+            26,
+            32,
+            51,
+            52,
+            66,
+            72,
+            82,
+            96,
+            122,
+            127,
+            130,
+            131,
+            132,
+            133,
+            135,
+            144,
+            146,
+            164,
+            171,
+            186,
+            187,
+            193,
+            209,
+            219,
+            233,
+            249,
+            251,
+            256,
+            264,
+            270,
+            272,
+            279,
+            280,
+            288,
+            289,
+            297,
+            301,
+            304,
+            308,
+            319,
+            321,
+            327,
+            335,
+            339,
+            340,
+            343,
+            351,
+            368,
+            370,
+            371,
+            374,
+            376,
+            390,
+            401,
+            415,
+            426,
+            428,
+            447,
+            460,
+            462,
+            478,
+            483,
+            490,
+            499,
+            508,
+            562
+          ],
+          "children": []
+        },
+        {
+          "id": "Luhansk Oblast",
+          "place_type": "state",
+          "count": 26,
+          "places": [
+            9,
+            38,
+            54,
+            70,
+            86,
+            105,
+            106,
+            142,
+            151,
+            200,
+            203,
+            222,
+            236,
+            281,
+            283,
+            324,
+            388,
+            393,
+            414,
+            422,
+            425,
+            429,
+            431,
+            487,
+            513,
+            541
+          ],
+          "children": []
+        },
+        {
+          "id": "Dnipropetrovsk Oblast",
+          "place_type": "state",
+          "count": 23,
+          "places": [
+            15,
+            39,
+            110,
+            115,
+            141,
+            154,
+            162,
+            206,
+            212,
+            234,
+            253,
+            377,
+            389,
+            395,
+            430,
+            464,
+            471,
+            495,
+            512,
+            542,
+            546,
+            566,
+            592
+          ],
+          "children": []
+        },
+        {
+          "id": "Sumy Oblast",
+          "place_type": "state",
+          "count": 19,
+          "places": [
+            11,
+            59,
+            149,
+            152,
+            201,
+            221,
+            345,
+            375,
+            380,
+            383,
+            404,
+            416,
+            437,
+            441,
+            444,
+            456,
+            467,
+            474,
+            595
+          ],
+          "children": []
+        },
+        {
+          "id": "Kyiv Oblast",
+          "place_type": "state",
+          "count": 19,
+          "places": [
+            67,
+            74,
+            101,
+            102,
+            143,
+            195,
+            211,
+            217,
+            291,
+            306,
+            314,
+            333,
+            338,
+            379,
+            381,
+            417,
+            522,
+            550,
+            561
+          ],
+          "children": []
+        },
+        {
+          "id": "Autonomous Republic of Crimea",
+          "place_type": "state",
+          "count": 14,
+          "places": [
+            16,
+            48,
+            65,
+            107,
+            136,
+            275,
+            325,
+            354,
+            359,
+            378,
+            413,
+            452,
+            518,
+            528
+          ],
+          "children": []
+        },
+        {
+          "id": "Kherson Oblast",
+          "place_type": "state",
+          "count": 12,
+          "places": [
+            8,
+            153,
+            205,
+            225,
+            274,
+            316,
+            331,
+            438,
+            439,
+            510,
+            524,
+            599
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 12,
+          "places": [
+            10,
+            71,
+            100,
+            147,
+            192,
+            231,
+            266,
+            287,
+            330,
+            356,
+            366,
+            475
+          ],
+          "children": []
+        },
+        {
+          "id": "Odesa Oblast",
+          "place_type": "state",
+          "count": 10,
+          "places": [
+            7,
+            190,
+            198,
+            355,
+            363,
+            407,
+            476,
+            540,
+            560,
+            601
+          ],
+          "children": []
+        },
+        {
+          "id": "Mykolaiv Oblast",
+          "place_type": "state",
+          "count": 10,
+          "places": [
+            19,
+            161,
+            165,
+            208,
+            242,
+            310,
+            394,
+            410,
+            442,
+            558
+          ],
+          "children": []
+        },
+        {
+          "id": "Poltava Oblast",
+          "place_type": "state",
+          "count": 9,
+          "places": [
+            21,
+            91,
+            237,
+            312,
+            382,
+            409,
+            421,
+            453,
+            501
+          ],
+          "children": []
+        },
+        {
+          "id": "Lviv Oblast",
+          "place_type": "state",
+          "count": 8,
+          "places": [
+            22,
+            93,
+            223,
+            336,
+            348,
+            385,
+            433,
+            479
+          ],
+          "children": []
+        },
+        {
+          "id": "Chernihiv Oblast",
+          "place_type": "state",
+          "count": 7,
+          "places": [
+            20,
+            328,
+            361,
+            458,
+            469,
+            559,
+            564
+          ],
+          "children": []
+        },
+        {
+          "id": "Zhytomyr Oblast",
+          "place_type": "state",
+          "count": 7,
+          "places": [
+            34,
+            227,
+            334,
+            405,
+            420,
+            486,
+            497
+          ],
+          "children": []
+        },
+        {
+          "id": "Vinnytsia Oblast",
+          "place_type": "state",
+          "count": 7,
+          "places": [
+            35,
+            196,
+            451,
+            465,
+            525,
+            534,
+            573
+          ],
+          "children": []
+        },
+        {
+          "id": "Cherkasy Oblast",
+          "place_type": "state",
+          "count": 6,
+          "places": [
+            43,
+            150,
+            213,
+            299,
+            470,
+            507
+          ],
+          "children": []
+        },
+        {
+          "id": "Khmelnytskyi Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            36,
+            337,
+            360,
+            402
+          ],
+          "children": []
+        },
+        {
+          "id": "Rivne Oblast",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            87,
+            449,
+            543
+          ],
+          "children": []
+        },
+        {
+          "id": "Ternopil Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            89,
+            400
+          ],
+          "children": []
+        },
+        {
+          "id": "Volyn Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            117,
+            202
+          ],
+          "children": []
+        },
+        {
+          "id": "Chernivtsi Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            139,
+            367
+          ],
+          "children": []
+        },
+        {
+          "id": "Zakarpattia Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            145,
+            179
+          ],
+          "children": []
+        },
+        {
+          "id": "Kirovohrad",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            148,
+            412
+          ],
+          "children": []
+        },
+        {
+          "id": "Ivano-Frankivsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            42
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 69,
+      "places": [
+        47,
+        53,
+        99,
+        189,
+        194,
+        247,
+        254,
+        282,
+        286,
+        305,
+        318,
+        326,
+        353
+      ],
+      "children": [
+        {
+          "id": "Belgorod Oblast",
+          "place_type": "state",
+          "count": 5,
+          "places": [
+            24,
+            88,
+            294,
+            341,
+            514
+          ],
+          "children": []
+        },
+        {
+          "id": "Rostov Oblast",
+          "place_type": "state",
+          "count": 5,
+          "places": [
+            138,
+            259,
+            292,
+            372,
+            520
+          ],
+          "children": []
+        },
+        {
+          "id": "Moskva",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            27,
+            332,
+            500,
+            571
+          ],
+          "children": []
+        },
+        {
+          "id": "Kursk Oblast",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            33,
+            276,
+            313
+          ],
+          "children": []
+        },
+        {
+          "id": "Tatarstan",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            174,
+            307,
+            504
+          ],
+          "children": []
+        },
+        {
+          "id": "Smolensk Oblast",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            298,
+            347,
+            553
+          ],
+          "children": []
+        },
+        {
+          "id": "Sverdlovsk Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            75,
+            516
+          ],
+          "children": []
+        },
+        {
+          "id": "Voronezh Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            129,
+            349
+          ],
+          "children": []
+        },
+        {
+          "id": "Chelyabinsk Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            346,
+            511
+          ],
+          "children": []
+        },
+        {
+          "id": "Moscow Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            399,
+            408
+          ],
+          "children": []
+        },
+        {
+          "id": "Volgograd Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            85
+          ],
+          "children": []
+        },
+        {
+          "id": "Orenburg Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            118
+          ],
+          "children": []
+        },
+        {
+          "id": "Bryansk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            191
+          ],
+          "children": []
+        },
+        {
+          "id": "Kirov Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            218
+          ],
+          "children": []
+        },
+        {
+          "id": "Chuvashia",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            228
+          ],
+          "children": []
+        },
+        {
+          "id": "Leningrad",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            250
+          ],
+          "children": []
+        },
+        {
+          "id": "Oryol Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            295
+          ],
+          "children": []
+        },
+        {
+          "id": "Stavropol Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            309
+          ],
+          "children": []
+        },
+        {
+          "id": "Omsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            320
+          ],
+          "children": []
+        },
+        {
+          "id": "Krasnodar Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            350
+          ],
+          "children": []
+        },
+        {
+          "id": "Penza Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            365
+          ],
+          "children": []
+        },
+        {
+          "id": "Vologda Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            373
+          ],
+          "children": []
+        },
+        {
+          "id": "Nizhny Novgorod Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            419
+          ],
+          "children": []
+        },
+        {
+          "id": "Pskov Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            440
+          ],
+          "children": []
+        },
+        {
+          "id": "Kaluga Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            457
+          ],
+          "children": []
+        },
+        {
+          "id": "Bashkortostan",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            468
+          ],
+          "children": []
+        },
+        {
+          "id": "Chukotka",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            473
+          ],
+          "children": []
+        },
+        {
+          "id": "Tyumen Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            489
+          ],
+          "children": []
+        },
+        {
+          "id": "Krasnoyarsk Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            517
+          ],
+          "children": []
+        },
+        {
+          "id": "Ulyanovsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            556
+          ],
+          "children": []
+        },
+        {
+          "id": "Kabardino-Balkaria",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            588
+          ],
+          "children": []
+        },
+        {
+          "id": "Arkhangelsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            593
+          ],
+          "children": []
+        },
+        {
+          "id": "Tuva",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            594
+          ],
+          "children": []
+        },
+        {
+          "id": "Tver Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            597
+          ],
+          "children": []
+        },
+        {
+          "id": "Primorsky Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            598
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "(no region in the graph)",
+      "count": 40,
+      "places": [
+        2,
+        3,
+        23,
+        31,
+        63,
+        64,
+        68,
+        69,
+        83,
+        98,
+        120,
+        121,
+        123,
+        124,
+        125,
+        182,
+        183,
+        184,
+        185,
+        188,
+        197,
+        244,
+        245,
+        246,
+        248,
+        252,
+        255,
+        257,
+        258,
+        262,
+        267,
+        268,
+        269,
+        277,
+        278,
+        284,
+        290,
+        315,
+        329,
+        358
+      ],
+      "children": []
+    },
+    {
+      "id": "US",
+      "place_type": "country",
+      "count": 15,
+      "places": [
+        163,
+        263,
+        369,
+        427
+      ],
+      "children": [
+        {
+          "id": "NY",
+          "place_type": "state",
+          "count": 6,
+          "places": [
+            80,
+            210,
+            271,
+            521,
+            547,
+            574
+          ],
+          "children": []
+        },
+        {
+          "id": "Ohio",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            172,
+            529
+          ],
+          "children": []
+        },
+        {
+          "id": "Wisconsin",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            515
+          ],
+          "children": []
+        },
+        {
+          "id": "Pennsylvania",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            535
+          ],
+          "children": []
+        },
+        {
+          "id": "Alaska",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            554
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Germany",
+      "place_type": "country",
+      "count": 9,
+      "places": [
+        50,
+        398,
+        446,
+        532,
+        569
+      ],
+      "children": [
+        {
+          "id": "North Rhine-Westphalia",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            505,
+            548
+          ],
+          "children": []
+        },
+        {
+          "id": "Bavaria",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            214
+          ],
+          "children": []
+        },
+        {
+          "id": "Mecklenburg-Vorpommern",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            549
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Belarus",
+      "place_type": "country",
+      "count": 8,
+      "places": [
+        56,
+        126,
+        344,
+        364,
+        432,
+        586
+      ],
+      "children": [
+        {
+          "id": "Brest Region",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            537,
+            602
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Japan",
+      "place_type": "country",
+      "count": 4,
+      "places": [
+        170,
+        436,
+        493,
+        506
+      ],
+      "children": []
+    },
+    {
+      "id": "India",
+      "place_type": "country",
+      "count": 4,
+      "places": [
+        531,
+        552
+      ],
+      "children": [
+        {
+          "id": "Karnataka",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            538
+          ],
+          "children": []
+        },
+        {
+          "id": "Maharashtra",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            604
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "China",
+      "place_type": "country",
+      "count": 3,
+      "places": [
+        108,
+        322,
+        539
+      ],
+      "children": []
+    },
+    {
+      "id": "Poland",
+      "place_type": "country",
+      "count": 3,
+      "places": [
+        384,
+        530
+      ],
+      "children": [
+        {
+          "id": "Masovian Voivodeship",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            293
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Armenia",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        45,
+        527
+      ],
+      "children": []
+    },
+    {
+      "id": "Moldova",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        216,
+        477
+      ],
+      "children": []
+    },
+    {
+      "id": "France",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        392,
+        545
+      ],
+      "children": []
+    },
+    {
+      "id": "Cyprus",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        423,
+        424
+      ],
+      "children": []
+    },
+    {
+      "id": "Austria",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        175
+      ],
+      "children": []
+    },
+    {
+      "id": "Hungary",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        199
+      ],
+      "children": []
+    },
+    {
+      "id": "Canada",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Saskatchewan",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            220
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Israel",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        230
+      ],
+      "children": []
+    },
+    {
+      "id": "Philippines",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        240
+      ],
+      "children": []
+    },
+    {
+      "id": "Chad",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        261
+      ],
+      "children": []
+    },
+    {
+      "id": "UK",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "England",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            265
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Turkey",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        273
+      ],
+      "children": []
+    },
+    {
+      "id": "Bolivia",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        285
+      ],
+      "children": []
+    },
+    {
+      "id": "Syria",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Aleppo Governorate",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            296
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Azerbaijan",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        303
+      ],
+      "children": []
+    },
+    {
+      "id": "Czech Republic",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        317
+      ],
+      "children": []
+    },
+    {
+      "id": "Lithuania",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        323
+      ],
+      "children": []
+    },
+    {
+      "id": "Netherlands",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        357
+      ],
+      "children": []
+    },
+    {
+      "id": "Singapore",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        362
+      ],
+      "children": []
+    },
+    {
+      "id": "Bulgaria",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        450
+      ],
+      "children": []
+    },
+    {
+      "id": "Belgium",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        454
+      ],
+      "children": []
+    },
+    {
+      "id": "Slovenia",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        455
+      ],
+      "children": []
+    },
+    {
+      "id": "Romania",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        481
+      ],
+      "children": []
+    },
+    {
+      "id": "Albania",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        488
+      ],
+      "children": []
+    },
+    {
+      "id": "Spain",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        494
+      ],
+      "children": []
+    },
+    {
+      "id": "Libya",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        509
+      ],
+      "children": []
+    },
+    {
+      "id": "Barbados",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        572
+      ],
+      "children": []
+    },
+    {
+      "id": "Vietnam",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        575
+      ],
+      "children": []
+    },
+    {
+      "id": "Chile",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        577
+      ],
+      "children": []
+    },
+    {
+      "id": "Italy",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Tuscany",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            578
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Greece",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        579
+      ],
+      "children": []
+    },
+    {
+      "id": "South Africa",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        583
+      ],
+      "children": []
+    },
+    {
+      "id": "Haiti",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        584
+      ],
+      "children": []
+    }
+  ],
+  "entities": [
+    {
+      "id": "Zelenskyy",
+      "type": "PER",
+      "role": "acts",
+      "records": 43
+    },
+    {
+      "id": "Putin",
+      "type": "PER",
+      "role": "acts",
+      "records": 24
+    },
+    {
+      "id": "SBU",
+      "type": "ORG",
+      "records": 26
+    },
+    {
+      "id": "Oleh Synyehubov",
+      "type": "PER",
+      "role": "acts",
+      "records": 20
+    },
+    {
+      "id": "Hennadiy Kernes",
+      "type": "PER",
+      "role": "acts",
+      "records": 15
+    },
+    {
+      "id": "Yanukovych",
+      "type": "PER",
+      "role": "acts",
+      "records": 20
+    },
+    {
+      "id": "Ihor Terekhov",
+      "type": "PER",
+      "role": "acts",
+      "records": 10
+    },
+    {
+      "id": "ISW",
+      "type": "ORG",
+      "role": "acts",
+      "records": 16
+    },
+    {
+      "id": "Russian Defense Ministry",
+      "type": "ORG",
+      "role": "acts",
+      "records": 10
+    },
+    {
+      "id": "Russian Armed Forces",
+      "type": "ORG",
+      "role": "acts",
+      "records": 12
+    },
+    {
+      "id": "Joe Biden",
+      "type": "PER",
+      "role": "acts",
+      "records": 6
+    },
+    {
+      "id": "Ukrainian Air Force",
+      "type": "ORG",
+      "role": "acts",
+      "records": 11
+    },
+    {
+      "id": "UN",
+      "type": "ORG",
+      "records": 11
+    },
+    {
+      "id": "BBC",
+      "type": "ORG",
+      "records": 11
+    },
+    {
+      "id": "Biletsky",
+      "type": "PER",
+      "role": "acts",
+      "records": 9
+    },
+    {
+      "id": "Kremlin",
+      "type": "ORG",
+      "records": 10
+    },
+    {
+      "id": "Ukrainian Armed Forces",
+      "type": "ORG",
+      "role": "acts",
+      "records": 10
+    },
+    {
+      "id": "Oleksandr Syrskyi",
+      "type": "PER",
+      "role": "acts",
+      "records": 10
+    },
+    {
+      "id": "Khartiia",
+      "type": "ORG",
+      "role": "acts",
+      "records": 6
+    },
+    {
+      "id": "Wagner Group",
+      "type": "ORG",
+      "records": 9
+    }
+  ],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_38370",
+      "article": "Kharkiv",
+      "spans": [],
+      "date": "2022"
+    },
+    {
+      "id": "S1",
+      "pointer": "TEXT_63168",
+      "article": "Russian torture chambers in Ukraine",
+      "section": "Analysis and reactions",
+      "spans": [
+        [
+          20,
+          39
+        ],
+        [
+          135,
+          142
+        ],
+        [
+          180,
+          189
+        ]
+      ]
+    },
+    {
+      "id": "S9",
+      "pointer": "TEXT_5187",
+      "article": "2022 Russian invasion of Ukraine",
+      "section": "Events",
+      "spans": [
+        [
+          347,
+          354
+        ],
+        [
+          568,
+          592
+        ]
+      ],
+      "date": "25 March 2022"
+    },
+    {
+      "id": "S31",
+      "pointer": "TEXT_4957",
+      "article": "2022 Kharkiv counteroffensive",
+      "section": "Counteroffensive",
+      "spans": [
+        [
+          38,
+          65
+        ],
+        [
+          346,
+          353
+        ]
+      ],
+      "date": "11 September 2022"
+    },
+    {
+      "id": "S34",
+      "pointer": "TEXT_4930",
+      "article": "2022 Kharkiv counteroffensive",
+      "section": "Background",
+      "spans": [
+        [
+          200,
+          207
+        ],
+        [
+          264,
+          285
+        ]
+      ],
+      "date": "6 June 2022"
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_6647",
+      "article": "2024 northern Kharkiv offensive",
+      "section": "Background",
+      "spans": [
+        [
+          539,
+          546
+        ],
+        [
+          611,
+          626
+        ]
+      ],
+      "date": "2024, 8 May 2024"
+    },
+    {
+      "id": "S8",
+      "pointer": "TEXT_21558",
+      "article": "Battle of Kharkiv (2022)",
+      "section": "Battle",
+      "spans": [
+        [
+          14,
+          17
+        ],
+        [
+          95,
+          102
+        ],
+        [
+          225,
+          228
+        ],
+        [
+          317,
+          324
+        ]
+      ],
+      "date": "6 May 2022, 7 May 2022"
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_4471",
+      "article": "2014 pro-Russian unrest in Ukraine",
+      "section": "Unrest by region",
+      "spans": [
+        [
+          13,
+          20
+        ],
+        [
+          22,
+          37
+        ]
+      ],
+      "date": "28 April 2014"
+    },
+    {
+      "id": "S3",
+      "pointer": "TEXT_3919",
+      "article": "2014 Euromaidan regional state administration occupations",
+      "section": "Timeline of the occupations",
+      "spans": [
+        [
+          309,
+          312
+        ],
+        [
+          325,
+          332
+        ]
+      ]
+    },
+    {
+      "id": "S7",
+      "pointer": "TEXT_9926",
+      "article": "30 December 2023 Belgorod shelling",
+      "section": "Response",
+      "spans": [
+        [
+          281,
+          288
+        ],
+        [
+          297,
+          310
+        ]
+      ]
+    },
+    {
+      "id": "S12",
+      "pointer": "TEXT_2554",
+      "article": "164th Radio Technical Brigade",
+      "spans": [
+        [
+          66,
+          85
+        ],
+        [
+          355,
+          362
+        ]
+      ]
+    },
+    {
+      "id": "S15",
+      "pointer": "TEXT_17136",
+      "article": "Andriy Biletsky",
+      "section": "Biography",
+      "spans": [
+        [
+          0,
+          15
+        ],
+        [
+          36,
+          43
+        ],
+        [
+          59,
+          67
+        ]
+      ],
+      "date": "1979"
+    }
+  ],
+  "sources": [
+    "TEXT_38370",
+    "TEXT_63168",
+    "TEXT_5187",
+    "TEXT_4957",
+    "TEXT_4930",
+    "TEXT_6647",
+    "TEXT_21558",
+    "TEXT_4471",
+    "TEXT_3919",
+    "TEXT_9926",
+    "TEXT_2554",
+    "TEXT_17136"
+  ],
+  "map": {
+    "bbox": [
+      36.07056,
+      49.85585,
+      36.49044,
+      50.12738
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "showing": "discussed",
+    "not_shown": 595
+  },
+  "follow_ups": [
+    "What happened in Kharkiv?",
+    "Who attacked Kharkiv Oblast?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 604 places found (all go on the map); 27 described to the LLM",
+    "④ 4421 more passages didn't fit the 2000-word budget (available for a 'show more' page)"
+  ],
+  "meta": {
+    "question_type": "about",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 3.34,
+    "search": "normal"
+  }
+}
