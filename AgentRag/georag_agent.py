@@ -87,7 +87,8 @@ def query(text_prompt: str, geo_location: Optional[dict] = None,
     llm = agent.get_llm(api_key)
     out = pipeline.run(req.text_prompt, get_graph(), llm, area=area,
                        history=[t.model_dump() for t in req.chat_history],
-                       map_radius_m=geo.radius_m if geo else None)
+                       map_radius_m=geo.radius_m if geo else None,
+                       deep_llm=agent.get_llm(api_key, deep=True))   # used only when the user asks to dig deeper
     return out["result"].model_dump(mode="json", exclude_none=True)
 
 

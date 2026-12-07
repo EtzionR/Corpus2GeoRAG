@@ -1230,6 +1230,82 @@ passage dated that day; February 2022 is told day by day; "Drone attacks in Khar
 *Known:* a date is the one written near the text, usually but not always the event's; an event list
 ("battles in 2023") doesn't filter by date yet.
 
+**P2-81. Claude Haiku 5.5, after OpenRouter dropped Gemini 2.5 Flash** (owner's go, 2026-12-07). The app
+stopped answering: `google/gemini-2.5-flash` (P2-68) is gone from OpenRouter's model list. Three
+replacements, each on the 37 questions with no fallback:
+
+| Model | $ a run | s an answer | Unusable plans |
+|---|---|---|---|
+| openai/gpt-4o-mini | 0.023 | 3.8 | 0 |
+| anthropic/claude-haiku-5.5 | 0.045 | 4.7 | 5 |
+| google/gemini-3.1-flash-lite | 0.052 | 3.0 | 0 |
+
+All three keep follow-ups and dates, and all three read q10 without its country filter (1,641 places;
+Gemini 2.5 Flash gave 148). The owner chose Haiku, with the free router kept as the backup. Three
+things found while switching:
+- **The fallback moved into code.** With OpenRouter's `models` list (Haiku, then `openrouter/free`),
+  every call went to a free model (4 to 275 s): each of our calls forces a tool (the structured
+  answer), and OpenRouter then skips the Claude models. `get_llm()` now chains clients with
+  LangChain's `with_fallbacks`: a call that fails (no credit, model gone, outage, timeout) is sent to
+  the free router; a rejected key still stops with `LLMNotConfiguredError`.
+- **A request timeout.** None was set, so a dropped connection waited forever (two eval runs hung).
+  Now 60 s, one retry.
+- **Haiku's formatting slips don't lose the plan.** The 5 unusable plans: a value with quotes inside
+  the string (`"\"locations\""`), a list written as text (`"[\"short_text\"]"`), and a concept
+  candidate of another kind (an event). The planner now reads the first two as meant, and drops such a
+  candidate instead of the whole plan.
+*Measured* (all 37, the code as committed): no unusable plans, every call answered by Haiku, $0.045 a
+run (0.12 cents a question), 5.1 s on average for the questions that use the planner's LLM (at most
+9.7 s). Follow-ups (v9, z2) and dates (d1: 73 places, d2) answer as before. *Known:* q10 as above;
+q5 varies between runs (41 places on Gemini 2.5 Flash, 33 and 0 on Haiku); q9 gives no places, as
+before.
+
+**P2-82. Dig deeper** (owner's idea and go, 2026-12-07). Some answers say the material doesn't
+answer the question although the corpus does: "Who commanded the defence of Mariupol?" read 600 words
+chosen by the graph's links and answered that no passage names the commander, while "Siege of
+Mariupol" and Denys Prokopenko's article name him. A second, slower try, **offered by the agent and
+never automatic** (`deep.py`):
+- **Asked by typing** "dig deeper" or "try harder" with the chat history (the previous question is
+  answered again), or "Dig deeper: <question>". The UI team is asked for a button (CONNECT_UI.md §8):
+  `result.dig_deeper.prompt`.
+- **What it reads.** Steps ① ② ③ as for any question; ④ reads whole paragraphs, up to 4,000 words:
+  those the first answer read, the subjects' own articles, and paragraphs elsewhere that mention a
+  subject together with the question's words. Paragraphs are ranked by those words and the corpus's
+  usual wording of them ("commanded" also finds "led", "general", "in charge"), and a "who" question
+  prefers paragraphs that name a person. They are given in article order. ⑤ uses `DEEP_MODEL` and its
+  own instructions (`DEEP_PROMPT`: read everything, put the pieces together, say which part is
+  answered and which isn't), with the same citation check as any answer.
+- **When it's offered.** The question is about the war and isn't a "where" or list question (the map
+  is that answer); the writer marks its answer `partly` or `no` (a new field), **and** the answer says
+  the passages don't say; and the corpus has at least 3 more paragraphs about the question's subjects.
+  One signal isn't enough: Haiku marks half its answers `partly`, and with either signal the offer came
+  under 9 of the 37 answers. With both, and no offer for "where" questions, 3 (v13, v14, d5). The result gets `dig_deeper`, and the answer ends
+  with a line saying how to ask.
+- **Never for a question outside the corpus.** "Dig deeper" after one gets a reply from code, with no
+  LLM call. A deeper answer doesn't offer to dig deeper again (`meta.search` is `deeper`).
+- Claude Sonnet 5.5 refuses a forced tool call, so the deeper answer asks for a JSON schema instead.
+*Measured* (set `deeper`: 8 hard questions h1–h8, v13, v14, h9 typed with its question, and 3 off-topic
+controls): every first answer to h1–h6, h8, v13 and v14 said the material doesn't fully answer; h7
+(Prigozhin) was answered at once and not offered. Dug deeper with Claude Sonnet 5.5, all 11 answer,
+with no citation removed: Prokopenko for Mariupol, Wagner for Bakhmut, Syrskyi's order of 17 February
+2024 for Avdiivka, Zaluzhnyi for the 2023 counteroffensive, Syrskyi for Kyiv, Delimkhanov for the
+Chechen forces, Gerasimov, five Russian generals with the passages' dates, and Black Sea Fleet
+commanders up to Sergey Pinchuk. The controls were refused with no LLM call. *The deep model*, on the
+same 11 (same first answers, only the deeper answer's model changed):
+
+| `DEEP_MODEL` | Answers found | s (deep call) | $ a deeper answer | Words | Passages cited |
+|---|---|---|---|---|---|
+| anthropic/claude-sonnet-5.5 | 11 | 5.6 (max 6.7) | 0.032 | 241 | 8.5 |
+| google/gemini-3.8-flash | 11 | 9.5 (max 12.4) | 0.011 | 157 | 6.5 |
+| google/gemini-3.6-flash | 11 | about 9 | 0.015 | | |
+| anthropic/claude-haiku-5.5 | 11 | 4.3 (max 6.2) | 0.002 | 183 | 6.3 |
+
+The gain is mostly from reading more of the corpus: every model finds the commanders. Claude Sonnet 5.5
+gives the fullest answers (h4: Zaluzhnyi's plan, Tarnavskyi's southern effort, Zelenskyy's split of the
+brigades) and is the fastest of the stronger models; Haiku is more hedged ("no single overall
+commander, but …"). `DEEP_MODEL` is Claude Sonnet 5.5, with Haiku and the free router behind it: a
+deeper answer takes 6–9 s in all and costs about 3 cents, only when the user asks for it.
+
 ### ④ Evidence pack
 
 **P2-15. Choosing the least text that answers.**

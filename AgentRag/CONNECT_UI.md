@@ -27,8 +27,8 @@ What's different in the values:
   itself. `GRAPH_PATH` in `AgentRag/.env` switches to the graph without dates; `ui/geo_agent.py` only
   clears a stale path to the old uncompressed `.json`, so both work.
 
-What's new, to use when you're ready: a "Show citations" toggle (section 6) and the other new
-fields (section 7).
+What's new, to use when you're ready: a "Show citations" toggle (section 6), the other new
+fields (section 7), and a "Dig deeper" button (section 8).
 
 ## 1. Your own OpenRouter key
 
@@ -157,10 +157,48 @@ Suggestions, all optional:
   numbers in `places` match the pins.
 - **Follow-ups:** buttons that send the text as a new question.
 
-## 8. Good to know
+## 8. New: "Dig deeper" (a request for a button)
 
-- The agent uses Gemini 2.5 Flash: a question takes 1–6 s and about 0.15 cents, so your OpenRouter
-  key needs a little credit. Without credit it falls back to a free model: much slower.
+Some answers say the corpus doesn't answer the question ("The passages don't name the commander"),
+although the answer is in the corpus, spread over a long article. For those, the agent now offers a
+**deeper search**: it reads much more of the articles about the question's subjects and writes the
+answer with a stronger model. It never runs by itself: the user asks for it.
+
+It already works by typing, with no change on your side: the answer ends with a line like
+
+> I can dig deeper: type “dig deeper” and I'll read more of the corpus about Siege of Mariupol with
+> a stronger model (about 10 seconds).
+
+and typing "dig deeper" (or "try harder") answers the previous question again. Your `agent_turns`
+already send what it needs.
+
+**The request:** when `result["dig_deeper"]` is present, show a **Dig deeper** button under the
+answer, next to the follow-up buttons, that sends `result["dig_deeper"]["prompt"]` (it's
+`"Dig deeper"`) as the next question, with the chat history as usual:
+
+```python
+dig = result.get("dig_deeper")          # absent when there's nothing more to read
+if dig and st.button("🔎 Dig deeper", help=dig["note"]):
+    ask(dig["prompt"])                  # the same path as a follow-up button
+```
+
+`dig["question"]` is the question it will dig into, and `dig["about"]` the subjects it will read
+about, if you want to show them. Good to know:
+
+- It takes longer, 6–9 s in our tests (a normal answer takes 2–11 s), and costs about 3 cents. Your
+  45 s timeout is enough.
+- The deeper answer has `meta["search"] == "deeper"` and `shape == "deeper"`, and it never offers to
+  dig deeper again. A "Deeper search" badge on it would help users see what happened.
+- With the button, you may hide the offer line at the end of `answer`: it's the last paragraph,
+  starting "I can dig deeper:".
+- Questions outside the corpus are never dug into: "dig deeper" after one gets a short reply, with no
+  LLM call.
+
+## 9. Good to know
+
+- The agent uses Claude Haiku 5.5 (Gemini 2.5 Flash until OpenRouter dropped it in December 2026): a
+  question takes 2–11 s and about 0.12 cents, so your OpenRouter key needs a little credit. Without
+  credit it falls back to a free model: much slower. A deeper search uses Claude Sonnet 5.5.
 - A rate limit or network failure doesn't raise: you get `status: "llm_failed"` (or a short
   template answer for lists) with the places still filled in. Retrying usually works.
 - Errors that do raise are all `AgentError`: `InvalidRequestError` (bad argument),

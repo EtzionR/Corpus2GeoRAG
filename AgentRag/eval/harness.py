@@ -267,7 +267,11 @@ def write_report(results: list[dict], meta: dict, stage: str = "understand",
     JSON path."""
     RESULTS_DIR.mkdir(exist_ok=True)
     # no dots in the name: "gemini-2.5-flash" would otherwise be read as a file extension
-    slug = meta["model_requested"].replace("/", "-").replace(":", "-").replace(".", "-")
+    def clean(model: str) -> str:
+        return model.replace("/", "-").replace(":", "-").replace(".", "-")
+    slug = clean(meta["model_requested"])
+    if meta.get("deep_model_compared"):   # runs that differ only in the dig-deeper model get different names
+        slug += f"_deep-{clean(meta['deep_model'])}"
     base = RESULTS_DIR / f"{datetime.now():%Y-%m-%d_%H%M%S}_{stage}_{slug}"
     summary = summarize(results)
     base.with_suffix(".json").write_text(
