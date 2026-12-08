@@ -1,7 +1,10 @@
 # `DATA.json.gz` – the Russia–Ukraine war corpus (military focus)
 
-**Version:** 2026-10-30 · **2,285 English Wikipedia pages** · 26.8M characters (4.2M words) ·
+**Version:** 2026-10-30, refreshed 2026-12-07 · **2,286 English Wikipedia pages** · 26.8M characters (4.2M words) ·
 `DATA.json.gz` 9.2 MB (28 MB uncompressed; GitHub doesn't take the uncompressed file)
+**2026-12-07 refresh:** +1 page (*2026 Crimean Bridge attacks*), 2 updated (*2026 Ukrainian counteroffensives*,
+*Peace negotiations in the Russo-Ukrainian war (2022–present)*); the other 2,283 pages are unchanged. The tables below
+describe the 2026-10-30 build (2,285 pages).
 **Replaces:** the 2026-10-26 upload (2,081 pages) and the earlier `DATA.json` (2026-10-18, 1,602 pages)
 
 ## Format
