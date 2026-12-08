@@ -249,8 +249,9 @@ P2-82).
   question (the writer marks it `partly` or `no` **and** says what the passages don't say), and the
   corpus has more about its subjects, the agent digs deeper in the same call. The answer starts "I
   dug deeper for this answer, reading more of the corpus about …". It's rare: 3 of the 37 everyday
-  test questions. Never for lists, "where" questions or questions outside the corpus. Such a call
-  takes about 10–11 s in all (a normal one 2–5 s).
+  test questions. Never for lists, "where" questions, overviews ("What happened in Kharkiv?", "Tell
+  me about Bakhmut": an overview never covers everything) or questions outside the corpus. Such a
+  call takes about 10–11 s in all (a normal one 2–9 s).
 - **Typing** "dig deeper" or "try harder" (with the chat history), or "Dig deeper: <a question>",
   digs into the previous question, for one the automatic check passed over. After a deeper answer,
   or a question outside the corpus, it gets a short reply with no LLM call.

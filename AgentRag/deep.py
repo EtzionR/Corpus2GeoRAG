@@ -9,7 +9,8 @@ agent.DEEP_MODEL and writer.DEEP_PROMPT. Citations are checked as in any answer,
 the corpus doesn't.
 
 When it runs (owner's decision, 2026-12-07): automatically, when an answer about the war says its material doesn't
-answer the question and the corpus has more text about the question's subjects (should_dig()). The answer then
+answer the question and the corpus has more text about the question's subjects (should_dig()); not for an overview
+("What happened in Kharkiv?", "Tell me about Bakhmut": owner, 2026-12-08). The answer then
 starts with a notice that the agent dug deeper. A UI that can show two answers in a row asks for deep_dive="later":
 the first answer comes back at once with Result.dig_deeper, and the UI sends dig_deeper.prompt for the deeper one.
 Typing "dig deeper" also works, for a question the automatic check passed over. A question outside the corpus is
@@ -352,17 +353,38 @@ def says_not_answered(text: str) -> bool:
     return bool(_NOT_ANSWERED.search(text or ""))
 
 
+# "What happened in Kharkiv?", "Tell me about Bakhmut", "What's going on in Kherson?": an overview never covers
+# everything, so its first answer nearly always notes a gap, and digging there took 18-20 s and a Sonnet call for an
+# answer that was already full (owner, 2026-12-08). A question for one fact still digs ("Who commanded ...?",
+# "Which units ...?", "What sank the Moskva?", "Tell me who ..."). Typing "dig deeper" works on any question.
+_OVERVIEW = re.compile(
+    r"^\s*(?:(?:please|ok(?:ay)?|so|and|now)[\s,]+)?(?:(?:can|could|would|will)\s+you\s+(?:please\s+)?)?(?:"
+    r"what(?:'s|\s+is|\s+was|\s+has|\s+had)?\s+(?:been\s+)?(?:happen(?:ed|ing)|going\s+on|went\s+on)\b"
+    r"|tell\s+(?:me|us)\s+(?:more\s+|everything\s+|all\s+|a\s+(?:bit|little)\s+)?about\b"
+    r"|what\s+(?:do|can)\s+you\s+(?:know|tell\s+(?:me|us))\s+about\b"
+    r"|(?:describe|summari[sz]e)\b"
+    r"|(?:give\s+(?:me|us)\s+)?(?:an?\s+)?(?:overview|summary|history|background)\s+of\b"
+    r")", re.I)
+
+
+def is_overview(question: str) -> bool:
+    """A question for an overview of a place, person or event, not for one fact (no automatic digging)."""
+    return bool(_OVERVIEW.match(question or ""))
+
+
 def should_dig(plan: QueryPlan, res: Resolution, pack: EvidencePack, answer: Answer,
                gi: GraphIndex) -> Optional[list[str]]:
-    """The subjects to dig into, or None. A deeper search runs only when it may help: the question is about the war
-    and isn't a "where" question, the answer is incomplete (the writer says so, AND the answer says the passages
-    don't say) or empty, and the corpus has at least MIN_MORE_PARAGRAPHS more paragraphs about the question's
-    subjects. Claude Haiku 5.5 marks half its answers "partly", so that alone would dig under one answer in four;
-    both together, under one in twelve (P2-82)."""
+    """The subjects to dig into, or None. A deeper search runs only when it may help: the question is about the war,
+    asks for a fact (not an overview, not "where"), the answer is incomplete (the writer says so, AND the answer says
+    the passages don't say) or empty, and the corpus has at least MIN_MORE_PARAGRAPHS more paragraphs about the
+    question's subjects. Claude Haiku 5.5 marks half its answers "partly", so that alone would dig under one answer
+    in four; both together, under one in twelve (P2-82)."""
     if plan.type == "out_of_scope" or not plan.in_scope or answer.status not in ("answered", "no_data"):
         return None
     if pack.shape == "list" or pack.needs_area or plan.type in PLACE_SEEKING:
         return None   # a list or a "where" question: the map is the answer
+    if is_overview(plan.question):
+        return None   # an overview: the first answer stands (typing "dig deeper" still digs)
     if answer.status == "answered" and not (answer.answered != "yes" and says_not_answered(answer.text)):
         return None
     articles, groups = subjects(res)

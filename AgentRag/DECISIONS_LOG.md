@@ -1344,6 +1344,27 @@ for later UI work (ideas list).
   average (0.12 without). Claude Haiku 5.5 (0.2 cents a dig, more hedged answers) is a one-line change
   (`DEEP_MODEL` in `agent.py`) if the budget needs it.
 
+*Update: no digging for overviews (owner's go), and a slow region lookup fixed* (2026-12-08). The UI team
+found the app slower. Timed the way the UI calls the agent, the UI's own work was 0.1–0.2 s a question;
+the time was ours:
+- **"What happened in Kharkiv?" dug deeper every time** (18–20 s, a Sonnet call). An overview never
+  covers everything, so Haiku's first answer nearly always notes a gap, and the check above passes.
+  Digging was meant for a question that asks one fact. Now `deep.is_overview()` (the question's
+  wording: "What happened in/on …", "What's going on …", "Tell me (more) about …", "What do you know
+  about …", "Describe …", "Overview/summary/history of …") skips the automatic dig; "Who commanded
+  …?", "Which units …?", "What sank the Moskva?", "Tell me who …" still dig, and typing "dig deeper"
+  works on any question. Of the 82 test questions, 9 are overviews; only z2 dug before, and its first
+  answer already has the Oval Office meeting. Kharkiv: 18–20 s → 8.9 s.
+- **Grouping the places by region took 4–5 s** on a big place. `parents()` found each place's INSIDE
+  parent by scanning its links, so every place's chain scanned Ukraine's tens of thousands of links
+  again (604 lookups, 4.2 million links for Kharkiv). The parent is now remembered per graph
+  (`graph_tools.inside_parent()`): the same chains for all 15,556 places, 5.0 s → 0.16 s for 3,000 of
+  them. Bakhmut: 8–9.5 s → 6.8 s.
+- What's left in an overview is mostly Haiku writing a long answer (about 1,000 tokens, 5 s). Asking
+  for shorter answers would save 2–3 s; not done (ideas list).
+- Box questions ("drone attacks in this area") take 4.4–7.4 s and never dug; a big box returns every
+  place (209 for Donbas), which the browser then draws (not in these timings).
+
 ### ④ Evidence pack
 
 **P2-15. Choosing the least text that answers.**
@@ -1433,3 +1454,4 @@ Things we chose not to do yet, kept here so we can pick them up if the results c
 | q10: a `common` question whose text says "country" gets the country filter even when the plan doesn't (one line in `_common`); the planner adds it in 2 of 6 tries | ③ Retrieve | Owner to decide (P2-79) | 2026-11-20 |
 | A cheaper `DEEP_MODEL`: Claude Haiku 5.5 (0.2 cents a dig, more hedged) or Gemini 3.8 Flash (1.1 cents, slower), one line in `agent.py` | ⑤ Write (dig deeper) | Owner: Claude Sonnet 5.5 for the MVP presentation, then switch (P2-82) | 2026-12-07 |
 | Show the first answer while the agent digs deeper (`deep_dive="later"` exists in the pipeline: the UI shows the first answer, then sends `dig_deeper.prompt`), or a "Dig deeper" button | UI + ⑥ | Owner: not for the MVP; the UI team isn't asked to change anything (P2-82) | 2026-12-07 |
+| Shorter answers for overviews (Haiku writes about 1,000 tokens, 5 s, for "What happened in Kharkiv?"): a length limit in the writer's instructions would save 2–3 s | ⑤ Write | Suggested to the owner; not done (P2-82 update) | 2026-12-08 |
