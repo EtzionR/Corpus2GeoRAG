@@ -208,6 +208,30 @@ def test_no_digging_for_a_full_answer_a_where_question_or_an_off_topic_one(vr6_i
     assert deep.should_dig(off, res, pack, empty, vr6_index) is None
 
 
+def test_overview_questions_are_told_apart_from_questions_for_one_fact():
+    for q in ("What happened in Kharkiv?", "what's happening in Kherson", "What is going on in Bakhmut?",
+              "What happened on 24 February 2022?", "Tell me about Bakhmut", "Can you tell me more about Mariupol?",
+              "And what happened in Izium?", "What do you know about the Wagner Group?", "Describe the Siege of Mariupol",
+              "Give me an overview of the Kursk incursion", "History of Crimea"):
+        assert deep.is_overview(q), q
+    for q in ("Who commanded the defence of Mariupol?", "Which Russian forces fought at Bakhmut?",
+              "What sank the cruiser Moskva?", "Tell me who ordered the withdrawal from Avdiivka",
+              "Who attacked Mariupol in May 2022?", "When did Kherson fall?", "What weapons were used in Bucha?",
+              "Where is Avdiivka?", "", None):
+        assert not deep.is_overview(q), q
+
+
+def test_an_overview_question_is_not_dug_into(vr6_index):
+    """"What happened in Kharkiv?" dug deeper every time (18-20 s and a Sonnet call): an overview's first answer
+    nearly always notes a gap. The same incomplete answer to a question for one fact is still dug into."""
+    plan, res, pack = _setup(vr6_index, "What happened in Bakhmut?")
+    says = Answer(text="The passages do not say who defended Bakhmut.", status="answered", grounded=True,
+                  shape=pack.shape, answered="partly")
+    assert deep.should_dig(plan, res, pack, says, vr6_index) is None
+    fact = plan.model_copy(update={"question": "Who defended Bakhmut?"})
+    assert deep.should_dig(fact, res, pack, says, vr6_index)
+
+
 SHORT = WriteDraft(answer="The passages do not say who defended Bakhmut.", answered="no")
 FULL = WriteDraft(answer="Wagner Group fighters attacked Bakhmut [S1].", answered="yes")
 

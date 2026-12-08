@@ -222,15 +222,26 @@ def shape_of(gi: GraphIndex, group: Group) -> Optional[dict]:
     return shape if shape and shape["type"] in ("Polygon", "MultiPolygon") else None
 
 
+def inside_parent(gi: GraphIndex, name: str) -> Optional[str]:
+    """The place `name` is INSIDE (from the polygons), or None. Remembered per graph: finding it scans the place's
+    links, and Ukraine has tens of thousands, so grouping 600 places by region scanned 4 million links and took
+    4-5 s of every "What happened in Kharkiv?" (2026-12-08)."""
+    cache = gi.__dict__.setdefault("_inside_parent", {})
+    if name not in cache:
+        cache[name] = next((m for m in gi.G.neighbors(name)
+                            if any(r.get("subject") == name for r in gi.G[name][m]["relations"].get("INSIDE", []))),
+                           None)
+    return cache[name]
+
+
 def parents(gi: GraphIndex, name: str) -> list[str]:
     """The INSIDE chain: place -> its parent -> ... (from the polygons, not the text)."""
     chain = [name]
     while True:
-        up = [m for m in gi.G.neighbors(chain[-1])
-              if any(r.get("subject") == chain[-1] for r in gi.G[chain[-1]][m]["relations"].get("INSIDE", []))]
-        if not up or up[0] in chain:
+        up = inside_parent(gi, chain[-1])
+        if up is None or up in chain:
             return chain
-        chain.append(up[0])
+        chain.append(up)
 
 
 REGION_LEVELS = ("country", "state")   # the levels a region overview groups by (state = oblast)
