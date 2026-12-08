@@ -388,6 +388,7 @@ SHAPE_INSTRUCTIONS = {
     "fact": "a short, direct answer",
     "drilldown": "a focused paragraph about this entity at this place",
     "explain": "a paragraph or two built from the passages, place by place",
+    "deeper": "a direct answer first, then the facts from the passages that support it (one or two paragraphs)",
 }
 
 

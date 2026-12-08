@@ -1,0 +1,952 @@
+{
+  "answer": "I dug deeper for this answer, reading more of the corpus about Bakhmut and Russian Armed Forces.\n\nThe main Russian force at Bakhmut [1] was the Wagner Group, a mercenary or paramilitary organization, supported by regular Russian troops and reportedly Donetsk People's Republic militia elements [S2]. Wagner fighters were the primary assault troops, with hundreds of recruited prisoners among them [S44]. Ukrainian soldiers also said that under-equipped mobilized recruits (\"mobiks\") held defensive positions [S8].\n\nThe order of events was as follows. The main assault began in the summer of 2022, after Russian forces advanced from Popasna [S2]. On 4 August 2022 Wagner mercenaries broke through Ukrainian defenses and reached the eastern outskirts [S5]. In November 2022 the assaulting forces were reinforced by units redeployed from the Kherson front and by newly mobilized recruits [S3]. Repeated assaults by former convicts let Wagner gradually gain ground [S3]. By March 2023 Russian forces held the eastern half of the city [S3]. The convicts were used as \"bait\" in human wave attacks [S28]. Wagner assault squads mostly attacked on foot, while regular Russian forces used armored vehicles more [S44]. In mid-January 2023 Wagner also captured Soledar and then Klishchiivka, south of Bakhmut [S21]. In March 2023 the UK Ministry of Defence said Wagner units were \"taking the lead\", and noted that some Russian Ministry of Defense units had been redeployed elsewhere [S13]. In April it reported improved cooperation between Russian MoD forces and Wagner [S14].\n\nThe 106th Guards Airborne Division was tasked with protecting the northern flank of Bakhmut around Soledar [S37]. Its commander, Major General Vladimir Selivyorstov, was dismissed on 15 July 2023 [S42]. On 20 May 2023 Prigozhin claimed the capture of Bakhmut for Wagner, which was to hand its positions to regular Russian forces and withdraw [S16]. Wagner began leaving around 25 May, to be replaced by regular troops, amid heavy internal squabbles between Wagner leadership and Russian high command [S4]. Prigozhin sharply criticized the Russian Ministry of Defence's management of the battle [S15], and he later cited the Wagner-led battle in his resentment toward Shoigu and Gerasimov before the Wagner rebellion [S17].\n\nThe material gives no unit-by-unit order of battle for the regular Russian troops or the DPR militia beyond the 106th and these general mentions. The Ukrainian units named in the passages, such as the 54th Mechanized Brigade [L1] and D.O.Z.O.R. [S29], were on the other side.",
+  "answer_plain": "I dug deeper for this answer, reading more of the corpus about Bakhmut and Russian Armed Forces.\n\nThe main Russian force at Bakhmut was the Wagner Group, a mercenary or paramilitary organization, supported by regular Russian troops and reportedly Donetsk People's Republic militia elements. Wagner fighters were the primary assault troops, with hundreds of recruited prisoners among them. Ukrainian soldiers also said that under-equipped mobilized recruits (\"mobiks\") held defensive positions.\n\nThe order of events was as follows. The main assault began in the summer of 2022, after Russian forces advanced from Popasna. On 4 August 2022 Wagner mercenaries broke through Ukrainian defenses and reached the eastern outskirts. In November 2022 the assaulting forces were reinforced by units redeployed from the Kherson front and by newly mobilized recruits. Repeated assaults by former convicts let Wagner gradually gain ground. By March 2023 Russian forces held the eastern half of the city. The convicts were used as \"bait\" in human wave attacks. Wagner assault squads mostly attacked on foot, while regular Russian forces used armored vehicles more. In mid-January 2023 Wagner also captured Soledar and then Klishchiivka, south of Bakhmut. In March 2023 the UK Ministry of Defence said Wagner units were \"taking the lead\", and noted that some Russian Ministry of Defense units had been redeployed elsewhere. In April it reported improved cooperation between Russian MoD forces and Wagner.\n\nThe 106th Guards Airborne Division was tasked with protecting the northern flank of Bakhmut around Soledar. Its commander, Major General Vladimir Selivyorstov, was dismissed on 15 July 2023. On 20 May 2023 Prigozhin claimed the capture of Bakhmut for Wagner, which was to hand its positions to regular Russian forces and withdraw. Wagner began leaving around 25 May, to be replaced by regular troops, amid heavy internal squabbles between Wagner leadership and Russian high command. Prigozhin sharply criticized the Russian Ministry of Defence's management of the battle, and he later cited the Wagner-led battle in his resentment toward Shoigu and Gerasimov before the Wagner rebellion.\n\nThe material gives no unit-by-unit order of battle for the regular Russian troops or the DPR militia beyond the 106th and these general mentions. The Ukrainian units named in the passages, such as the 54th Mechanized Brigade and D.O.Z.O.R., were on the other side.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "deeper",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Bakhmut",
+      "label": "Bakhmut",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0020994,
+          48.5894123
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.95203,
+              48.59614
+            ],
+            [
+              37.95641,
+              48.59335
+            ],
+            [
+              37.95279,
+              48.59104
+            ],
+            [
+              37.96059,
+              48.58538
+            ],
+            [
+              37.96376,
+              48.58443
+            ],
+            [
+              37.96336,
+              48.58399
+            ],
+            [
+              37.9646,
+              48.58344
+            ],
+            [
+              37.96401,
+              48.58273
+            ],
+            [
+              37.96527,
+              48.58214
+            ],
+            [
+              37.96388,
+              48.58085
+            ],
+            [
+              37.95618,
+              48.57761
+            ],
+            [
+              37.95979,
+              48.57402
+            ],
+            [
+              37.9595,
+              48.57172
+            ],
+            [
+              37.96781,
+              48.57472
+            ],
+            [
+              37.96808,
+              48.57422
+            ],
+            [
+              37.97047,
+              48.57494
+            ],
+            [
+              37.97106,
+              48.57128
+            ],
+            [
+              37.97425,
+              48.57162
+            ],
+            [
+              37.97968,
+              48.5771
+            ],
+            [
+              37.98243,
+              48.57677
+            ],
+            [
+              37.97853,
+              48.5687
+            ],
+            [
+              37.99973,
+              48.56222
+            ],
+            [
+              38.0005,
+              48.55682
+            ],
+            [
+              38.01294,
+              48.55776
+            ],
+            [
+              38.01418,
+              48.55407
+            ],
+            [
+              38.01794,
+              48.55449
+            ],
+            [
+              38.02415,
+              48.5568
+            ],
+            [
+              38.02393,
+              48.55938
+            ],
+            [
+              38.02159,
+              48.56372
+            ],
+            [
+              38.01839,
+              48.56596
+            ],
+            [
+              38.01646,
+              48.56903
+            ],
+            [
+              38.01733,
+              48.57081
+            ],
+            [
+              38.01561,
+              48.57228
+            ],
+            [
+              38.02042,
+              48.57228
+            ],
+            [
+              38.01868,
+              48.57624
+            ],
+            [
+              38.0263,
+              48.57589
+            ],
+            [
+              38.0267,
+              48.57677
+            ],
+            [
+              38.03334,
+              48.5773
+            ],
+            [
+              38.0331,
+              48.57936
+            ],
+            [
+              38.03423,
+              48.57947
+            ],
+            [
+              38.03408,
+              48.58146
+            ],
+            [
+              38.03243,
+              48.58368
+            ],
+            [
+              38.0332,
+              48.58783
+            ],
+            [
+              38.03693,
+              48.58935
+            ],
+            [
+              38.04291,
+              48.587
+            ],
+            [
+              38.04743,
+              48.58698
+            ],
+            [
+              38.05061,
+              48.58888
+            ],
+            [
+              38.04805,
+              48.59727
+            ],
+            [
+              38.05496,
+              48.59724
+            ],
+            [
+              38.06201,
+              48.59978
+            ],
+            [
+              38.06383,
+              48.59899
+            ],
+            [
+              38.06952,
+              48.60172
+            ],
+            [
+              38.06843,
+              48.60282
+            ],
+            [
+              38.07103,
+              48.60369
+            ],
+            [
+              38.0656,
+              48.60844
+            ],
+            [
+              38.05803,
+              48.61254
+            ],
+            [
+              38.04961,
+              48.61261
+            ],
+            [
+              38.04577,
+              48.61113
+            ],
+            [
+              38.04416,
+              48.6097
+            ],
+            [
+              38.03958,
+              48.60915
+            ],
+            [
+              38.04219,
+              48.6047
+            ],
+            [
+              38.04256,
+              48.60231
+            ],
+            [
+              38.0349,
+              48.60022
+            ],
+            [
+              38.02591,
+              48.60231
+            ],
+            [
+              38.02385,
+              48.6042
+            ],
+            [
+              38.02395,
+              48.60702
+            ],
+            [
+              38.02212,
+              48.60696
+            ],
+            [
+              38.02093,
+              48.60884
+            ],
+            [
+              38.02008,
+              48.61227
+            ],
+            [
+              38.02042,
+              48.61484
+            ],
+            [
+              38.02076,
+              48.61605
+            ],
+            [
+              38.02408,
+              48.61556
+            ],
+            [
+              38.02443,
+              48.61418
+            ],
+            [
+              38.03004,
+              48.61537
+            ],
+            [
+              38.03014,
+              48.61844
+            ],
+            [
+              38.02088,
+              48.61905
+            ],
+            [
+              38.02235,
+              48.62188
+            ],
+            [
+              38.00893,
+              48.62351
+            ],
+            [
+              38.0074,
+              48.6216
+            ],
+            [
+              38.00327,
+              48.62386
+            ],
+            [
+              38.00215,
+              48.62667
+            ],
+            [
+              38.0013,
+              48.62709
+            ],
+            [
+              38.00179,
+              48.63871
+            ],
+            [
+              37.99963,
+              48.64033
+            ],
+            [
+              37.99803,
+              48.64414
+            ],
+            [
+              37.99942,
+              48.6464
+            ],
+            [
+              38.00324,
+              48.64651
+            ],
+            [
+              37.99734,
+              48.64746
+            ],
+            [
+              37.99378,
+              48.64562
+            ],
+            [
+              37.99357,
+              48.64718
+            ],
+            [
+              37.98967,
+              48.64723
+            ],
+            [
+              37.99064,
+              48.64298
+            ],
+            [
+              37.98864,
+              48.64187
+            ],
+            [
+              37.98815,
+              48.63989
+            ],
+            [
+              37.98683,
+              48.63858
+            ],
+            [
+              37.98835,
+              48.63806
+            ],
+            [
+              37.9864,
+              48.63365
+            ],
+            [
+              37.98719,
+              48.62865
+            ],
+            [
+              37.9847,
+              48.62594
+            ],
+            [
+              37.98643,
+              48.62538
+            ],
+            [
+              37.97849,
+              48.61827
+            ],
+            [
+              37.97657,
+              48.61476
+            ],
+            [
+              37.96605,
+              48.60627
+            ],
+            [
+              37.95287,
+              48.60013
+            ],
+            [
+              37.9537,
+              48.59929
+            ],
+            [
+              37.95522,
+              48.59986
+            ],
+            [
+              37.95614,
+              48.59852
+            ],
+            [
+              37.95203,
+              48.59614
+            ]
+          ]
+        ]
+      },
+      "why": "582 matching paragraphs",
+      "sources": [
+        "TEXT_20331"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "(no region in the graph)",
+      "count": 7,
+      "places": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10
+      ],
+      "children": []
+    },
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 3,
+      "places": [],
+      "children": [
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            1,
+            11
+          ],
+          "children": []
+        },
+        {
+          "id": "Autonomous Republic of Crimea",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            9
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Chad",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        7
+      ],
+      "children": []
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Voronezh Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            12
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "106th",
+      "type": "ORG",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "54th Mechanized Brigade",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "D.O.Z.O.R.",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "S2",
+      "pointer": "TEXT_20955",
+      "article": "Battle of Bakhmut",
+      "spans": [
+        [
+          16,
+          23
+        ],
+        [
+          385,
+          397
+        ]
+      ],
+      "date": "May 2022"
+    },
+    {
+      "id": "S44",
+      "pointer": "TEXT_63336",
+      "article": "Russian winter offensive in Ukraine (2022–2023)",
+      "section": "Course of events",
+      "spans": [
+        [
+          298,
+          308
+        ],
+        [
+          488,
+          494
+        ],
+        [
+          672,
+          678
+        ],
+        [
+          841,
+          847
+        ],
+        [
+          974,
+          980
+        ],
+        [
+          1187,
+          1194
+        ]
+      ],
+      "date": "March 2023"
+    },
+    {
+      "id": "S8",
+      "pointer": "TEXT_20972",
+      "article": "Battle of Bakhmut",
+      "section": "Battle",
+      "spans": [
+        [
+          76,
+          83
+        ],
+        [
+          232,
+          239
+        ],
+        [
+          299,
+          306
+        ],
+        [
+          654,
+          664
+        ]
+      ],
+      "date": "9 December 2022"
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_20965",
+      "article": "Battle of Bakhmut",
+      "section": "Battle",
+      "spans": [
+        [
+          93,
+          100
+        ],
+        [
+          398,
+          405
+        ],
+        [
+          484,
+          496
+        ],
+        [
+          614,
+          621
+        ],
+        [
+          687,
+          694
+        ],
+        [
+          821,
+          828
+        ]
+      ],
+      "date": "1 August 2022, 4 August 2022 …"
+    },
+    {
+      "id": "S3",
+      "pointer": "TEXT_20956",
+      "article": "Battle of Bakhmut",
+      "spans": [
+        [
+          604,
+          610
+        ],
+        [
+          725,
+          732
+        ]
+      ],
+      "date": "November 2022, February 2023 …"
+    },
+    {
+      "id": "S28",
+      "pointer": "TEXT_87283",
+      "article": "Wagner Group activities in Ukraine",
+      "section": "Russian invasion of Ukraine (2022–present)",
+      "spans": [
+        [
+          343,
+          355
+        ],
+        [
+          547,
+          553
+        ]
+      ]
+    },
+    {
+      "id": "S21",
+      "pointer": "TEXT_87165",
+      "article": "Wagner Group",
+      "section": "Activities",
+      "spans": [
+        [
+          25,
+          37
+        ],
+        [
+          118,
+          124
+        ],
+        [
+          290,
+          296
+        ],
+        [
+          329,
+          336
+        ]
+      ],
+      "date": "January 2023"
+    },
+    {
+      "id": "S13",
+      "pointer": "TEXT_20981",
+      "article": "Battle of Bakhmut",
+      "section": "Battle",
+      "spans": [
+        [
+          43,
+          50
+        ],
+        [
+          227,
+          234
+        ],
+        [
+          381,
+          393
+        ],
+        [
+          487,
+          493
+        ],
+        [
+          694,
+          701
+        ]
+      ],
+      "date": "7 March 2023, 9 March 2023 …"
+    },
+    {
+      "id": "S14",
+      "pointer": "TEXT_20983",
+      "article": "Battle of Bakhmut",
+      "section": "Battle",
+      "spans": [
+        [
+          123,
+          130
+        ],
+        [
+          164,
+          176
+        ]
+      ],
+      "date": "14 April 2023"
+    },
+    {
+      "id": "S37",
+      "pointer": "TEXT_86373",
+      "article": "Vladimir Selivyorstov",
+      "section": "Military career",
+      "spans": [
+        [
+          454,
+          461
+        ]
+      ],
+      "date": "15 July 2023, 2023"
+    },
+    {
+      "id": "S42",
+      "pointer": "TEXT_6216",
+      "article": "2023 Ukrainian counteroffensive",
+      "section": "Analysis",
+      "spans": [
+        [
+          366,
+          373
+        ]
+      ],
+      "date": "15 July 2023"
+    },
+    {
+      "id": "S16",
+      "pointer": "TEXT_20996",
+      "article": "Battle of Bakhmut",
+      "section": "Battle",
+      "spans": [
+        [
+          47,
+          54
+        ],
+        [
+          58,
+          64
+        ]
+      ],
+      "date": "20 May 2023"
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_20957",
+      "article": "Battle of Bakhmut",
+      "spans": [
+        [
+          16,
+          23
+        ],
+        [
+          301,
+          307
+        ],
+        [
+          422,
+          428
+        ],
+        [
+          552,
+          559
+        ]
+      ],
+      "date": "20 May 2023, 25 May 2023 …"
+    },
+    {
+      "id": "S15",
+      "pointer": "TEXT_20987",
+      "article": "Battle of Bakhmut",
+      "section": "Battle",
+      "spans": [
+        [
+          53,
+          60
+        ],
+        [
+          233,
+          245
+        ]
+      ],
+      "date": "May 2023"
+    },
+    {
+      "id": "S17",
+      "pointer": "TEXT_87294",
+      "article": "Wagner Group rebellion",
+      "spans": [
+        [
+          273,
+          279
+        ],
+        [
+          294,
+          301
+        ],
+        [
+          394,
+          406
+        ],
+        [
+          442,
+          462
+        ],
+        [
+          511,
+          517
+        ],
+        [
+          924,
+          936
+        ]
+      ]
+    },
+    {
+      "id": "L1",
+      "pointer": "TEXT_12437",
+      "article": "54th Mechanized Brigade",
+      "spans": [],
+      "date": "2014"
+    },
+    {
+      "id": "S29",
+      "pointer": "TEXT_384",
+      "article": "10th Mobile Border Detachment",
+      "section": "History",
+      "spans": [
+        [
+          348,
+          355
+        ]
+      ],
+      "date": "24 February 2022, 2022"
+    }
+  ],
+  "sources": [
+    "TEXT_20955",
+    "TEXT_63336",
+    "TEXT_20972",
+    "TEXT_20965",
+    "TEXT_20956",
+    "TEXT_87283",
+    "TEXT_87165",
+    "TEXT_20981",
+    "TEXT_20983",
+    "TEXT_86373",
+    "TEXT_6216",
+    "TEXT_20996",
+    "TEXT_20957",
+    "TEXT_20987",
+    "TEXT_87294",
+    "TEXT_12437",
+    "TEXT_384"
+  ],
+  "map": {
+    "bbox": [
+      37.94013,
+      48.54407,
+      38.08293,
+      48.65746
+    ],
+    "highlight": [
+      1
+    ],
+    "showing": "discussed",
+    "not_shown": 11
+  },
+  "follow_ups": [
+    "What happened in Bakhmut?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 12 places found (all go on the map); 0 described to the LLM",
+    "④ dig deeper: 44 whole paragraphs (3999 words of 4000) from 19 articles, the best of 1038 that match",
+    "⑤ dug deeper automatically; the first answer was: The material names two Russian-side forces linked to Bakhmut, but it does not clearly say which Russian forces fought there. The 106th was tasked with protecting the northern flank of Bakhmut around Soledar, in 2023 [S7][S8]. D.O.Z.O.R. participated in the defense of Bakhmut by the end of 2022 [S23]",
+    "⑤ dropped follow-ups that name nothing in the material: Which places are linked to Yevgeny Prigozhin?"
+  ],
+  "meta": {
+    "question_type": "relation",
+    "model": "anthropic/claude-sonnet-5.5",
+    "llm_calls": 3,
+    "cost_usd": 0.037162,
+    "seconds": 9.18,
+    "search": "deeper"
+  }
+}

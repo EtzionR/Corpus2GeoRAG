@@ -33,13 +33,14 @@ def prompt_version(system_text: str) -> str:
     return hashlib.sha256(system_text.encode("utf-8")).hexdigest()[:8]
 
 
-def structured_call(llm, schema: type[BaseModel], messages: list, step: str):
+def structured_call(llm, schema: type[BaseModel], messages: list, step: str, method: str = "function_calling"):
     """Ask for `schema`. Returns (parsed or None, LLMCall). API errors (rate limit, network) are
     raised to the caller; an answer that doesn't fit the structure comes back as None. A rejected
-    key stops the whole question with a readable LLMNotConfiguredError: no step can work without it."""
+    key stops the whole question with a readable LLMNotConfiguredError: no step can work without it.
+    method "json_schema" is for models that refuse a forced tool call (Claude Sonnet 5.5: dig deeper, P2-82)."""
     start = time.time()
     try:
-        result = llm.with_structured_output(schema, method="function_calling", include_raw=True).invoke(messages)
+        result = llm.with_structured_output(schema, method=method, include_raw=True).invoke(messages)
     except openai.AuthenticationError as e:
         raise LLMNotConfiguredError("OpenRouter rejected the API key. Check the key you passed, "
                                     "or OPENROUTER_API_KEY in AgentRag/.env.") from e

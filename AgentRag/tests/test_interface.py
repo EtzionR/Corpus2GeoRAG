@@ -44,7 +44,7 @@ class FakeAgentLLM:
 
 def install(monkeypatch, plan=None, answer=None):
     fake = FakeAgentLLM(plan or PlanDraft(type="other"), answer or WriteDraft(answer="Nothing."))
-    monkeypatch.setattr(agent, "get_llm", lambda api_key=None: fake)
+    monkeypatch.setattr(agent, "get_llm", lambda api_key=None, **kw: fake)
     return fake
 
 
@@ -197,7 +197,7 @@ def test_a_rejected_key_is_a_readable_error(monkeypatch):
         def invoke(self, messages):
             response = httpx.Response(401, request=httpx.Request("POST", "https://openrouter.ai/api/v1"))
             raise openai.AuthenticationError("No auth credentials found", response=response, body=None)
-    monkeypatch.setattr(agent, "get_llm", lambda api_key=None: RejectingLLM())
+    monkeypatch.setattr(agent, "get_llm", lambda api_key=None, **kw: RejectingLLM())
     with pytest.raises(LLMNotConfiguredError, match="rejected the API key"):
         query("Tell me about the Battle of Bakhmut")
 

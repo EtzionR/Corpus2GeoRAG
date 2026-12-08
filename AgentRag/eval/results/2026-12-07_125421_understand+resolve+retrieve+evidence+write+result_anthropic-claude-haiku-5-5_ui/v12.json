@@ -1,0 +1,3983 @@
+{
+  "answer": "The graph links 152 places to both Russia and Ukraine, and they are all shown on the map. The strongest few are the United States [1], Belarus [2], the United Kingdom [3], Germany [4] and Poland [5], with many paragraphs matching each. Most of the 152 places have no region in the graph (150 of them), so the region overview says little about where they concentrate. No passages were supplied, so this answer rests only on the place counts, not on what the links say.",
+  "answer_plain": "The graph links 152 places to both Russia and Ukraine, and they are all shown on the map. The strongest few are the United States, Belarus, the United Kingdom, Germany and Poland, with many paragraphs matching each. Most of the 152 places have no region in the graph (150 of them), so the region overview says little about where they concentrate. No passages were supplied, so this answer rests only on the place counts, not on what the links say.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "list",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "US",
+      "label": "US",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.445882,
+          39.7837304
+        ]
+      },
+      "why": "3752 matching paragraphs",
+      "sources": [
+        "TEXT_3788",
+        "TEXT_5271",
+        "TEXT_16781",
+        "TEXT_31962",
+        "TEXT_32167",
+        "TEXT_32840",
+        "TEXT_32935",
+        "TEXT_32987",
+        "TEXT_33006",
+        "TEXT_35926"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Belarus",
+      "label": "Belarus",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6971358,
+          53.4250605
+        ]
+      },
+      "why": "793 matching paragraphs",
+      "sources": [
+        "TEXT_3743",
+        "TEXT_22823",
+        "TEXT_32992",
+        "TEXT_35866",
+        "TEXT_57217",
+        "TEXT_59419",
+        "TEXT_61134",
+        "TEXT_61171",
+        "TEXT_63833",
+        "TEXT_64637"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "UK",
+      "label": "UK",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.2765753,
+          54.7023545
+        ]
+      },
+      "why": "656 matching paragraphs",
+      "sources": [
+        "TEXT_29106",
+        "TEXT_46046",
+        "TEXT_57331",
+        "TEXT_62780",
+        "TEXT_63733",
+        "TEXT_64261",
+        "TEXT_82112",
+        "TEXT_84579",
+        "TEXT_84589",
+        "TEXT_87072"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Germany",
+      "label": "Germany",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4478313,
+          51.1638175
+        ]
+      },
+      "why": "475 matching paragraphs",
+      "sources": [
+        "TEXT_23856",
+        "TEXT_36760",
+        "TEXT_57161",
+        "TEXT_64261",
+        "TEXT_84579",
+        "TEXT_87889",
+        "TEXT_301",
+        "TEXT_3169",
+        "TEXT_3721",
+        "TEXT_3801"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Poland",
+      "label": "Poland",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.134422,
+          52.215933
+        ]
+      },
+      "why": "505 matching paragraphs",
+      "sources": [
+        "TEXT_7064",
+        "TEXT_22790",
+        "TEXT_87889",
+        "TEXT_20567",
+        "TEXT_42892",
+        "TEXT_504",
+        "TEXT_4240",
+        "TEXT_4647",
+        "TEXT_4768",
+        "TEXT_4779"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "France",
+      "label": "France",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8883335,
+          46.603354
+        ]
+      },
+      "why": "312 matching paragraphs",
+      "sources": [
+        "TEXT_57234",
+        "TEXT_57330",
+        "TEXT_63733",
+        "TEXT_64261",
+        "TEXT_84579",
+        "TEXT_3747",
+        "TEXT_3801",
+        "TEXT_4647",
+        "TEXT_5328",
+        "TEXT_6679"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "China",
+      "label": "China",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9237067,
+          34.5412252
+        ]
+      },
+      "why": "488 matching paragraphs",
+      "sources": [
+        "TEXT_25733",
+        "TEXT_32956",
+        "TEXT_32992",
+        "TEXT_55404",
+        "TEXT_63733",
+        "TEXT_3670",
+        "TEXT_3733",
+        "TEXT_4239",
+        "TEXT_6477",
+        "TEXT_6479"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "Georgia",
+      "label": "Georgia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.8212482,
+          41.8441368
+        ]
+      },
+      "why": "371 matching paragraphs",
+      "sources": [
+        "TEXT_31962",
+        "TEXT_36759",
+        "TEXT_48892",
+        "TEXT_57003",
+        "TEXT_59419",
+        "TEXT_61134",
+        "TEXT_64240",
+        "TEXT_64250",
+        "TEXT_64261",
+        "TEXT_64308"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Turkey",
+      "label": "Turkey",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2316631,
+          39.294076
+        ]
+      },
+      "why": "284 matching paragraphs",
+      "sources": [
+        "TEXT_33102",
+        "TEXT_32992",
+        "TEXT_40941",
+        "TEXT_61548",
+        "TEXT_66215",
+        "TEXT_66061",
+        "TEXT_88105",
+        "TEXT_4775",
+        "TEXT_5690",
+        "TEXT_17508"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Moldova",
+      "label": "Moldova",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.5670941,
+          47.2879608
+        ]
+      },
+      "why": "251 matching paragraphs",
+      "sources": [
+        "TEXT_5675",
+        "TEXT_32945",
+        "TEXT_49427",
+        "TEXT_59419",
+        "TEXT_61134",
+        "TEXT_61150",
+        "TEXT_82041",
+        "TEXT_54414",
+        "TEXT_61135",
+        "TEXT_18887"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "Iran",
+      "label": "Iran",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.5643516,
+          32.6475314
+        ]
+      },
+      "why": "327 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_39287",
+        "TEXT_88525",
+        "TEXT_58830",
+        "TEXT_7957",
+        "TEXT_6517",
+        "TEXT_6807",
+        "TEXT_7439",
+        "TEXT_7588",
+        "TEXT_7671"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "North Korea",
+      "label": "North Korea",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.0870417,
+          40.3736611
+        ]
+      },
+      "why": "254 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_51637",
+        "TEXT_51633",
+        "TEXT_6467",
+        "TEXT_57217",
+        "TEXT_64637",
+        "TEXT_6477",
+        "TEXT_39336",
+        "TEXT_43024",
+        "TEXT_51653"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "Syria",
+      "label": "Syria",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.0494106,
+          34.6401861
+        ]
+      },
+      "why": "388 matching paragraphs",
+      "sources": [
+        "TEXT_31962",
+        "TEXT_32992",
+        "TEXT_48661",
+        "TEXT_57217",
+        "TEXT_61548",
+        "TEXT_61549",
+        "TEXT_64637",
+        "TEXT_63066",
+        "TEXT_72075",
+        "TEXT_4233"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "Romania",
+      "label": "Romania",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6859225,
+          45.9852129
+        ]
+      },
+      "why": "212 matching paragraphs",
+      "sources": [
+        "TEXT_4887",
+        "TEXT_7966",
+        "TEXT_36867",
+        "TEXT_2601",
+        "TEXT_4779",
+        "TEXT_5426",
+        "TEXT_5759",
+        "TEXT_6816",
+        "TEXT_7079",
+        "TEXT_7964"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "Lithuania",
+      "label": "Lithuania",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7499997,
+          55.3500003
+        ]
+      },
+      "why": "161 matching paragraphs",
+      "sources": [
+        "TEXT_20567",
+        "TEXT_42873",
+        "TEXT_42885",
+        "TEXT_57592",
+        "TEXT_706",
+        "TEXT_4240",
+        "TEXT_5985",
+        "TEXT_8011",
+        "TEXT_8041",
+        "TEXT_8044"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "Hungary",
+      "label": "Hungary",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5060937,
+          47.1817585
+        ]
+      },
+      "why": "190 matching paragraphs",
+      "sources": [
+        "TEXT_58119",
+        "TEXT_63621",
+        "TEXT_2601",
+        "TEXT_3801",
+        "TEXT_4775",
+        "TEXT_5664",
+        "TEXT_7075",
+        "TEXT_7164",
+        "TEXT_7466",
+        "TEXT_7492"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "Finland",
+      "label": "Finland",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9209164,
+          63.2467777
+        ]
+      },
+      "why": "132 matching paragraphs",
+      "sources": [
+        "TEXT_5324",
+        "TEXT_5659",
+        "TEXT_7071",
+        "TEXT_8010",
+        "TEXT_8020",
+        "TEXT_8023",
+        "TEXT_8039",
+        "TEXT_8048",
+        "TEXT_9297",
+        "TEXT_9305"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "Estonia",
+      "label": "Estonia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3319078,
+          58.7523778
+        ]
+      },
+      "why": "129 matching paragraphs",
+      "sources": [
+        "TEXT_20567",
+        "TEXT_27849",
+        "TEXT_73538",
+        "TEXT_22790",
+        "TEXT_5356",
+        "TEXT_5759",
+        "TEXT_7356",
+        "TEXT_8011",
+        "TEXT_8017",
+        "TEXT_8020"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "Israel",
+      "label": "Israel",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8594762,
+          30.8124247
+        ]
+      },
+      "why": "150 matching paragraphs",
+      "sources": [
+        "TEXT_26667",
+        "TEXT_66708",
+        "TEXT_3801",
+        "TEXT_4473",
+        "TEXT_5359",
+        "TEXT_6424",
+        "TEXT_7671",
+        "TEXT_15892",
+        "TEXT_16945",
+        "TEXT_20449"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "India",
+      "label": "India",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6677428,
+          22.3511148
+        ]
+      },
+      "why": "219 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_36168",
+        "TEXT_37509",
+        "TEXT_36165",
+        "TEXT_58830",
+        "TEXT_47977",
+        "TEXT_9786",
+        "TEXT_3752",
+        "TEXT_4504",
+        "TEXT_5219"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "Sweden",
+      "label": "Sweden",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5208584,
+          59.6749712
+        ]
+      },
+      "why": "139 matching paragraphs",
+      "sources": [
+        "TEXT_5591",
+        "TEXT_62878",
+        "TEXT_8048",
+        "TEXT_17461",
+        "TEXT_18761",
+        "TEXT_18963",
+        "TEXT_20481",
+        "TEXT_20576",
+        "TEXT_23429",
+        "TEXT_24805"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "Iraq",
+      "label": "Iraq",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.1749775,
+          33.0955793
+        ]
+      },
+      "why": "113 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_37509",
+        "TEXT_9297",
+        "TEXT_9305",
+        "TEXT_16568",
+        "TEXT_26661",
+        "TEXT_30498",
+        "TEXT_31145",
+        "TEXT_32681",
+        "TEXT_33047"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "Latvia",
+      "label": "Latvia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7537645,
+          56.8406494
+        ]
+      },
+      "why": "109 matching paragraphs",
+      "sources": [
+        "TEXT_20567",
+        "TEXT_22944",
+        "TEXT_36774",
+        "TEXT_7172",
+        "TEXT_7830",
+        "TEXT_8011",
+        "TEXT_8017",
+        "TEXT_8020",
+        "TEXT_8024",
+        "TEXT_8041"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "Japan",
+      "label": "Japan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.2394179,
+          36.5748441
+        ]
+      },
+      "why": "107 matching paragraphs",
+      "sources": [
+        "TEXT_33067",
+        "TEXT_36770",
+        "TEXT_57463",
+        "TEXT_61134",
+        "TEXT_84589",
+        "TEXT_3754",
+        "TEXT_4227",
+        "TEXT_5670",
+        "TEXT_6479",
+        "TEXT_16645"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "Canada",
+      "label": "Canada",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.991707,
+          61.0666922
+        ]
+      },
+      "why": "169 matching paragraphs",
+      "sources": [
+        "TEXT_52949",
+        "TEXT_57463",
+        "TEXT_63863",
+        "TEXT_84579",
+        "TEXT_4240",
+        "TEXT_4244",
+        "TEXT_4499",
+        "TEXT_20503",
+        "TEXT_24564",
+        "TEXT_26396"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "Kazakhstan",
+      "label": "Kazakhstan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.7780818,
+          48.1012954
+        ]
+      },
+      "why": "144 matching paragraphs",
+      "sources": [
+        "TEXT_1230",
+        "TEXT_32992",
+        "TEXT_59275",
+        "TEXT_59419",
+        "TEXT_81199",
+        "TEXT_82041",
+        "TEXT_4175",
+        "TEXT_31488",
+        "TEXT_31491",
+        "TEXT_32991"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "Australia",
+      "label": "Australia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.755,
+          -24.7761086
+        ]
+      },
+      "why": "117 matching paragraphs",
+      "sources": [
+        "TEXT_46046",
+        "TEXT_87753",
+        "TEXT_3742",
+        "TEXT_4498",
+        "TEXT_4647",
+        "TEXT_7345",
+        "TEXT_15816",
+        "TEXT_27557",
+        "TEXT_32991",
+        "TEXT_33037"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "Netherlands",
+      "label": "Netherlands",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6343227,
+          52.2434979
+        ]
+      },
+      "why": "140 matching paragraphs",
+      "sources": [
+        "TEXT_22910",
+        "TEXT_46046",
+        "TEXT_53826",
+        "TEXT_87753",
+        "TEXT_314",
+        "TEXT_17507",
+        "TEXT_19034",
+        "TEXT_23960",
+        "TEXT_31579",
+        "TEXT_35851"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "United Arab Emirates",
+      "label": "United Arab Emirates",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.9994829,
+          24.0002488
+        ]
+      },
+      "why": "75 matching paragraphs",
+      "sources": [
+        "TEXT_5691",
+        "TEXT_6506",
+        "TEXT_6533",
+        "TEXT_7956",
+        "TEXT_18173",
+        "TEXT_37507",
+        "TEXT_40698",
+        "TEXT_56273",
+        "TEXT_57021",
+        "TEXT_63466"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "South Korea",
+      "label": "South Korea",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.6961188,
+          36.638392
+        ]
+      },
+      "why": "82 matching paragraphs",
+      "sources": [
+        "TEXT_6471",
+        "TEXT_3764",
+        "TEXT_6465",
+        "TEXT_6478",
+        "TEXT_6479",
+        "TEXT_27175",
+        "TEXT_28668",
+        "TEXT_30498",
+        "TEXT_32383",
+        "TEXT_32804"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "Czech Republic",
+      "label": "Czech Republic",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3381061,
+          49.7439047
+        ]
+      },
+      "why": "90 matching paragraphs",
+      "sources": [
+        "TEXT_36752",
+        "TEXT_3711",
+        "TEXT_3801",
+        "TEXT_7354",
+        "TEXT_15361",
+        "TEXT_15816",
+        "TEXT_19679",
+        "TEXT_22824",
+        "TEXT_26396",
+        "TEXT_28079"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "Afghanistan",
+      "label": "Afghanistan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.2385139,
+          33.7680065
+        ]
+      },
+      "why": "87 matching paragraphs",
+      "sources": [
+        "TEXT_3738",
+        "TEXT_4538",
+        "TEXT_36735",
+        "TEXT_16973",
+        "TEXT_26661",
+        "TEXT_27092",
+        "TEXT_30499",
+        "TEXT_31145",
+        "TEXT_33047",
+        "TEXT_36412"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "Switzerland",
+      "label": "Switzerland",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2319736,
+          46.7985624
+        ]
+      },
+      "why": "79 matching paragraphs",
+      "sources": [
+        "TEXT_5688",
+        "TEXT_7382",
+        "TEXT_7939",
+        "TEXT_23960",
+        "TEXT_25685",
+        "TEXT_25735",
+        "TEXT_28435",
+        "TEXT_33211",
+        "TEXT_33692",
+        "TEXT_34376"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "Norway",
+      "label": "Norway",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7876653,
+          61.1529386
+        ]
+      },
+      "why": "101 matching paragraphs",
+      "sources": [
+        "TEXT_8048",
+        "TEXT_16937",
+        "TEXT_22836",
+        "TEXT_26093",
+        "TEXT_26396",
+        "TEXT_28098",
+        "TEXT_31997",
+        "TEXT_33187",
+        "TEXT_33729",
+        "TEXT_34376"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "Bulgaria",
+      "label": "Bulgaria",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4856617,
+          42.6073975
+        ]
+      },
+      "why": "76 matching paragraphs",
+      "sources": [
+        "TEXT_3801",
+        "TEXT_4878",
+        "TEXT_7069",
+        "TEXT_7172",
+        "TEXT_10920",
+        "TEXT_11729",
+        "TEXT_11762",
+        "TEXT_23300",
+        "TEXT_23334",
+        "TEXT_28074"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "Saudi Arabia",
+      "label": "Saudi Arabia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.3528328,
+          25.6242618
+        ]
+      },
+      "why": "62 matching paragraphs",
+      "sources": [
+        "TEXT_32167",
+        "TEXT_37509",
+        "TEXT_6517",
+        "TEXT_16033",
+        "TEXT_22836",
+        "TEXT_23676",
+        "TEXT_37257",
+        "TEXT_37507",
+        "TEXT_51073",
+        "TEXT_53279"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "Slovakia",
+      "label": "Slovakia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4528646,
+          48.7411522
+        ]
+      },
+      "why": "109 matching paragraphs",
+      "sources": [
+        "TEXT_6843",
+        "TEXT_7466",
+        "TEXT_7470",
+        "TEXT_7492",
+        "TEXT_7494",
+        "TEXT_7500",
+        "TEXT_7518",
+        "TEXT_18676",
+        "TEXT_18963",
+        "TEXT_26996"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "Denmark",
+      "label": "Denmark",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3333283,
+          55.670249
+        ]
+      },
+      "why": "101 matching paragraphs",
+      "sources": [
+        "TEXT_5657",
+        "TEXT_7095",
+        "TEXT_8048",
+        "TEXT_17606",
+        "TEXT_26996",
+        "TEXT_28080",
+        "TEXT_30860",
+        "TEXT_31579",
+        "TEXT_32849",
+        "TEXT_36753"
+      ]
+    },
+    {
+      "number": 39,
+      "id": "Italy",
+      "label": "Italy",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.674297,
+          42.6384261
+        ]
+      },
+      "why": "82 matching paragraphs",
+      "sources": [
+        "TEXT_4243",
+        "TEXT_84579",
+        "TEXT_87889",
+        "TEXT_4262",
+        "TEXT_4647",
+        "TEXT_14257",
+        "TEXT_18963",
+        "TEXT_25942",
+        "TEXT_26379",
+        "TEXT_26396"
+      ]
+    },
+    {
+      "number": 40,
+      "id": "South Ossetia",
+      "label": "South Ossetia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0979465,
+          42.3476344
+        ]
+      },
+      "why": "115 matching paragraphs",
+      "sources": [
+        "TEXT_4243",
+        "TEXT_28927",
+        "TEXT_32945",
+        "TEXT_34151",
+        "TEXT_36821",
+        "TEXT_61134",
+        "TEXT_61549",
+        "TEXT_64240",
+        "TEXT_64250",
+        "TEXT_64261"
+      ]
+    },
+    {
+      "number": 41,
+      "id": "Azerbaijan",
+      "label": "Azerbaijan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.7872508,
+          40.3936294
+        ]
+      },
+      "why": "64 matching paragraphs",
+      "sources": [
+        "TEXT_58902",
+        "TEXT_82041",
+        "TEXT_5354",
+        "TEXT_7022",
+        "TEXT_9297",
+        "TEXT_17191",
+        "TEXT_18820",
+        "TEXT_18823",
+        "TEXT_18845",
+        "TEXT_18846"
+      ]
+    },
+    {
+      "number": 42,
+      "id": "Pakistan",
+      "label": "Pakistan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.247499,
+          30.3308401
+        ]
+      },
+      "why": "46 matching paragraphs",
+      "sources": [
+        "TEXT_3738",
+        "TEXT_20449",
+        "TEXT_27286",
+        "TEXT_30498",
+        "TEXT_30499",
+        "TEXT_32383",
+        "TEXT_33037",
+        "TEXT_36192",
+        "TEXT_36225",
+        "TEXT_47563"
+      ]
+    },
+    {
+      "number": 43,
+      "id": "Spain",
+      "label": "Spain",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8379791,
+          39.3260685
+        ]
+      },
+      "why": "67 matching paragraphs",
+      "sources": [
+        "TEXT_84589",
+        "TEXT_87889",
+        "TEXT_7080",
+        "TEXT_11729",
+        "TEXT_15816",
+        "TEXT_18963",
+        "TEXT_23960",
+        "TEXT_26379",
+        "TEXT_26396",
+        "TEXT_27286"
+      ]
+    },
+    {
+      "number": 44,
+      "id": "Austria",
+      "label": "Austria",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.12456,
+          47.59397
+        ]
+      },
+      "why": "48 matching paragraphs",
+      "sources": [
+        "TEXT_16781",
+        "TEXT_22944",
+        "TEXT_2601",
+        "TEXT_4140",
+        "TEXT_4216",
+        "TEXT_7346",
+        "TEXT_24834",
+        "TEXT_31579",
+        "TEXT_33704",
+        "TEXT_36835"
+      ]
+    },
+    {
+      "number": 45,
+      "id": "Abkhazia",
+      "label": "Abkhazia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.2299786,
+          43.1500226
+        ]
+      },
+      "why": "96 matching paragraphs",
+      "sources": [
+        "TEXT_4243",
+        "TEXT_32945",
+        "TEXT_34151",
+        "TEXT_61134",
+        "TEXT_64240",
+        "TEXT_64250",
+        "TEXT_64261",
+        "TEXT_64308",
+        "TEXT_34150",
+        "TEXT_64239"
+      ]
+    },
+    {
+      "number": 46,
+      "id": "Egypt",
+      "label": "Egypt",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2675469,
+          26.2540493
+        ]
+      },
+      "why": "58 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_4636",
+        "TEXT_6517",
+        "TEXT_6843",
+        "TEXT_24341",
+        "TEXT_28668",
+        "TEXT_30895",
+        "TEXT_30902",
+        "TEXT_33047",
+        "TEXT_37507"
+      ]
+    },
+    {
+      "number": 47,
+      "id": "Brazil",
+      "label": "Brazil",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.2,
+          -10.3333333
+        ]
+      },
+      "why": "57 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_33249",
+        "TEXT_37509",
+        "TEXT_57272",
+        "TEXT_6443",
+        "TEXT_18165",
+        "TEXT_18866",
+        "TEXT_18963",
+        "TEXT_25685",
+        "TEXT_26042"
+      ]
+    },
+    {
+      "number": 48,
+      "id": "Libya",
+      "label": "Libya",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1236723,
+          26.8234472
+        ]
+      },
+      "why": "50 matching paragraphs",
+      "sources": [
+        "TEXT_72075",
+        "TEXT_15939",
+        "TEXT_32569",
+        "TEXT_15940",
+        "TEXT_87111",
+        "TEXT_18164",
+        "TEXT_28962",
+        "TEXT_30499",
+        "TEXT_47518",
+        "TEXT_51194"
+      ]
+    },
+    {
+      "number": 49,
+      "id": "Greece",
+      "label": "Greece",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9877132,
+          38.9953683
+        ]
+      },
+      "why": "47 matching paragraphs",
+      "sources": [
+        "TEXT_5054",
+        "TEXT_7830",
+        "TEXT_11729",
+        "TEXT_15062",
+        "TEXT_26996",
+        "TEXT_30498",
+        "TEXT_36835",
+        "TEXT_62821",
+        "TEXT_62825",
+        "TEXT_62845"
+      ]
+    },
+    {
+      "number": 50,
+      "id": "Armenia",
+      "label": "Armenia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6736646,
+          40.7696272
+        ]
+      },
+      "why": "58 matching paragraphs",
+      "sources": [
+        "TEXT_78817",
+        "TEXT_82041",
+        "TEXT_3741",
+        "TEXT_4878",
+        "TEXT_9297",
+        "TEXT_15369",
+        "TEXT_17191",
+        "TEXT_17508",
+        "TEXT_27092",
+        "TEXT_27477"
+      ]
+    },
+    {
+      "number": 51,
+      "id": "Kosovo",
+      "label": "Kosovo",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9021231,
+          42.5869578
+        ]
+      },
+      "why": "45 matching paragraphs",
+      "sources": [
+        "TEXT_36760",
+        "TEXT_3690",
+        "TEXT_3691",
+        "TEXT_4140",
+        "TEXT_32834",
+        "TEXT_33059",
+        "TEXT_36822",
+        "TEXT_40697",
+        "TEXT_57462",
+        "TEXT_63461"
+      ]
+    },
+    {
+      "number": 52,
+      "id": "South Africa",
+      "label": "South Africa",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.991639,
+          -28.8166236
+        ]
+      },
+      "why": "41 matching paragraphs",
+      "sources": [
+        "TEXT_33030",
+        "TEXT_37509",
+        "TEXT_32576",
+        "TEXT_36520",
+        "TEXT_37507",
+        "TEXT_37521",
+        "TEXT_47193",
+        "TEXT_47195",
+        "TEXT_52336",
+        "TEXT_52371"
+      ]
+    },
+    {
+      "number": 53,
+      "id": "Croatia",
+      "label": "Croatia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6575209,
+          45.3658443
+        ]
+      },
+      "why": "52 matching paragraphs",
+      "sources": [
+        "TEXT_7494",
+        "TEXT_18963",
+        "TEXT_23334",
+        "TEXT_26396",
+        "TEXT_26989",
+        "TEXT_26991",
+        "TEXT_26996",
+        "TEXT_31579",
+        "TEXT_57222",
+        "TEXT_59421"
+      ]
+    },
+    {
+      "number": 54,
+      "id": "Indonesia",
+      "label": "Indonesia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8902853,
+          -2.4833826
+        ]
+      },
+      "why": "33 matching paragraphs",
+      "sources": [
+        "TEXT_16967",
+        "TEXT_18164",
+        "TEXT_28863",
+        "TEXT_36662",
+        "TEXT_37507",
+        "TEXT_39313",
+        "TEXT_50610",
+        "TEXT_53535",
+        "TEXT_55387",
+        "TEXT_55389"
+      ]
+    },
+    {
+      "number": 55,
+      "id": "Malaysia",
+      "label": "Malaysia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.2656823,
+          4.5693754
+        ]
+      },
+      "why": "35 matching paragraphs",
+      "sources": [
+        "TEXT_15239",
+        "TEXT_16526",
+        "TEXT_18164",
+        "TEXT_28863",
+        "TEXT_36167",
+        "TEXT_36662",
+        "TEXT_36668",
+        "TEXT_36687",
+        "TEXT_36778",
+        "TEXT_46009"
+      ]
+    },
+    {
+      "number": 56,
+      "id": "New Zealand",
+      "label": "New Zealand",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.8344077,
+          -41.5000831
+        ]
+      },
+      "why": "46 matching paragraphs",
+      "sources": [
+        "TEXT_5678",
+        "TEXT_7373",
+        "TEXT_15816",
+        "TEXT_16645",
+        "TEXT_28097",
+        "TEXT_34376",
+        "TEXT_34397",
+        "TEXT_36497",
+        "TEXT_36687",
+        "TEXT_36782"
+      ]
+    },
+    {
+      "number": 57,
+      "id": "Vietnam",
+      "label": "Vietnam",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9650855,
+          15.9266657
+        ]
+      },
+      "why": "40 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_68297",
+        "TEXT_6843",
+        "TEXT_16967",
+        "TEXT_18158",
+        "TEXT_18164",
+        "TEXT_29003",
+        "TEXT_32850",
+        "TEXT_32991",
+        "TEXT_33037"
+      ]
+    },
+    {
+      "number": 58,
+      "id": "Qatar",
+      "label": "Qatar",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2295295,
+          25.3336984
+        ]
+      },
+      "why": "29 matching paragraphs",
+      "sources": [
+        "TEXT_40941",
+        "TEXT_55404",
+        "TEXT_33743",
+        "TEXT_40198",
+        "TEXT_57243",
+        "TEXT_57262",
+        "TEXT_61455",
+        "TEXT_61571",
+        "TEXT_63023",
+        "TEXT_63031"
+      ]
+    },
+    {
+      "number": 59,
+      "id": "Taiwan",
+      "label": "Taiwan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9820179,
+          23.9739374
+        ]
+      },
+      "why": "32 matching paragraphs",
+      "sources": [
+        "TEXT_5689",
+        "TEXT_27286",
+        "TEXT_28698",
+        "TEXT_33066",
+        "TEXT_34376",
+        "TEXT_36539",
+        "TEXT_63466",
+        "TEXT_69464",
+        "TEXT_84554",
+        "TEXT_86143"
+      ]
+    },
+    {
+      "number": 60,
+      "id": "Belgium",
+      "label": "Belgium",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.6667145,
+          50.6402809
+        ]
+      },
+      "why": "60 matching paragraphs",
+      "sources": [
+        "TEXT_66025",
+        "TEXT_314",
+        "TEXT_3801",
+        "TEXT_11729",
+        "TEXT_26652",
+        "TEXT_26655",
+        "TEXT_36879",
+        "TEXT_52336",
+        "TEXT_62776",
+        "TEXT_63455"
+      ]
+    },
+    {
+      "number": 61,
+      "id": "Venezuela",
+      "label": "Venezuela",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.1109318,
+          8.0018709
+        ]
+      },
+      "why": "42 matching paragraphs",
+      "sources": [
+        "TEXT_36815",
+        "TEXT_4233",
+        "TEXT_15264",
+        "TEXT_18164",
+        "TEXT_24151",
+        "TEXT_35879",
+        "TEXT_57179",
+        "TEXT_57181",
+        "TEXT_57561",
+        "TEXT_60291"
+      ]
+    },
+    {
+      "number": 62,
+      "id": "Ireland",
+      "label": "Ireland",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9794599,
+          52.865196
+        ]
+      },
+      "why": "30 matching paragraphs",
+      "sources": [
+        "TEXT_36767",
+        "TEXT_5232",
+        "TEXT_28089",
+        "TEXT_56135",
+        "TEXT_57228",
+        "TEXT_62892",
+        "TEXT_65275",
+        "TEXT_78844",
+        "TEXT_87595",
+        "TEXT_88332"
+      ]
+    },
+    {
+      "number": 63,
+      "id": "Central African Republic",
+      "label": "Central African Republic",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9981227,
+          7.0323598
+        ]
+      },
+      "why": "29 matching paragraphs",
+      "sources": [
+        "TEXT_16967",
+        "TEXT_32569",
+        "TEXT_57431",
+        "TEXT_61167",
+        "TEXT_63257",
+        "TEXT_73915",
+        "TEXT_87153",
+        "TEXT_87159",
+        "TEXT_87185",
+        "TEXT_87193"
+      ]
+    },
+    {
+      "number": 64,
+      "id": "Albania",
+      "label": "Albania",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8824191,
+          41.1793482
+        ]
+      },
+      "why": "28 matching paragraphs",
+      "sources": [
+        "TEXT_36736",
+        "TEXT_32861",
+        "TEXT_33040",
+        "TEXT_33047",
+        "TEXT_33112",
+        "TEXT_33113",
+        "TEXT_33114",
+        "TEXT_33115",
+        "TEXT_34376",
+        "TEXT_62819"
+      ]
+    },
+    {
+      "number": 65,
+      "id": "Kyrgyzstan",
+      "label": "Kyrgyzstan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.724091,
+          41.5089324
+        ]
+      },
+      "why": "33 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_59275",
+        "TEXT_82041",
+        "TEXT_16973",
+        "TEXT_17606",
+        "TEXT_24871",
+        "TEXT_27075",
+        "TEXT_27603",
+        "TEXT_32869",
+        "TEXT_32882"
+      ]
+    },
+    {
+      "number": 66,
+      "id": "Cuba",
+      "label": "Cuba",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8328748,
+          23.0131338
+        ]
+      },
+      "why": "32 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_78943",
+        "TEXT_15062",
+        "TEXT_24151",
+        "TEXT_32830",
+        "TEXT_32949",
+        "TEXT_33047",
+        "TEXT_36751",
+        "TEXT_57179",
+        "TEXT_57181"
+      ]
+    },
+    {
+      "number": 67,
+      "id": "Bosnia and Herzegovina",
+      "label": "Bosnia and Herzegovina",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5961467,
+          44.3053476
+        ]
+      },
+      "why": "27 matching paragraphs",
+      "sources": [
+        "TEXT_32861",
+        "TEXT_33098",
+        "TEXT_59300",
+        "TEXT_33060",
+        "TEXT_33040",
+        "TEXT_63455",
+        "TEXT_63461",
+        "TEXT_63895",
+        "TEXT_59421",
+        "TEXT_19163"
+      ]
+    },
+    {
+      "number": 68,
+      "id": "Sudan",
+      "label": "Sudan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.4917691,
+          14.5844444
+        ]
+      },
+      "why": "25 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_15264",
+        "TEXT_57561",
+        "TEXT_60286",
+        "TEXT_61167",
+        "TEXT_61926",
+        "TEXT_62373",
+        "TEXT_66070",
+        "TEXT_70721",
+        "TEXT_87153"
+      ]
+    },
+    {
+      "number": 69,
+      "id": "Iceland",
+      "label": "Iceland",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.1059013,
+          64.9841821
+        ]
+      },
+      "why": "17 matching paragraphs",
+      "sources": [
+        "TEXT_36763",
+        "TEXT_8048",
+        "TEXT_20898",
+        "TEXT_34376",
+        "TEXT_36873",
+        "TEXT_62758",
+        "TEXT_63772",
+        "TEXT_78927",
+        "TEXT_64832",
+        "TEXT_7363"
+      ]
+    },
+    {
+      "number": 70,
+      "id": "Portugal",
+      "label": "Portugal",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.1353519,
+          39.6621648
+        ]
+      },
+      "why": "36 matching paragraphs",
+      "sources": [
+        "TEXT_5217",
+        "TEXT_33017",
+        "TEXT_41027",
+        "TEXT_41084",
+        "TEXT_60522",
+        "TEXT_60538",
+        "TEXT_61613",
+        "TEXT_64150",
+        "TEXT_83800",
+        "TEXT_7376"
+      ]
+    },
+    {
+      "number": 71,
+      "id": "Uzbekistan",
+      "label": "Uzbekistan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.9528098,
+          41.32373
+        ]
+      },
+      "why": "24 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_59275",
+        "TEXT_82041",
+        "TEXT_7439",
+        "TEXT_36814",
+        "TEXT_51305",
+        "TEXT_17508",
+        "TEXT_32869",
+        "TEXT_72151",
+        "TEXT_72656"
+      ]
+    },
+    {
+      "number": 72,
+      "id": "Cyprus",
+      "label": "Cyprus",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.1451285,
+          34.9823018
+        ]
+      },
+      "why": "20 matching paragraphs",
+      "sources": [
+        "TEXT_33256",
+        "TEXT_53976",
+        "TEXT_61463",
+        "TEXT_65881",
+        "TEXT_72656",
+        "TEXT_84505",
+        "TEXT_88124",
+        "TEXT_72672",
+        "TEXT_72699",
+        "TEXT_72701"
+      ]
+    },
+    {
+      "number": 73,
+      "id": "Jordan",
+      "label": "Jordan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.941628,
+          31.1667049
+        ]
+      },
+      "why": "18 matching paragraphs",
+      "sources": [
+        "TEXT_37509",
+        "TEXT_5408",
+        "TEXT_28705",
+        "TEXT_33037",
+        "TEXT_61388",
+        "TEXT_61450",
+        "TEXT_61556",
+        "TEXT_5138",
+        "TEXT_36771",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 74,
+      "id": "Mali",
+      "label": "Mali",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2900239,
+          16.3700359
+        ]
+      },
+      "why": "27 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_15950",
+        "TEXT_47994",
+        "TEXT_23723",
+        "TEXT_87111",
+        "TEXT_16967",
+        "TEXT_28686",
+        "TEXT_46261",
+        "TEXT_46267",
+        "TEXT_57431"
+      ]
+    },
+    {
+      "number": 75,
+      "id": "Eritrea",
+      "label": "Eritrea",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9999668,
+          15.9500319
+        ]
+      },
+      "why": "25 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_35376",
+        "TEXT_57217",
+        "TEXT_64637",
+        "TEXT_81789",
+        "TEXT_23723",
+        "TEXT_47552",
+        "TEXT_57431",
+        "TEXT_66070",
+        "TEXT_70880"
+      ]
+    },
+    {
+      "number": 76,
+      "id": "Nicaragua",
+      "label": "Nicaragua",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7841006,
+          12.3506436
+        ]
+      },
+      "why": "22 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_24151",
+        "TEXT_57431",
+        "TEXT_57561",
+        "TEXT_61926",
+        "TEXT_62373",
+        "TEXT_64639",
+        "TEXT_66071",
+        "TEXT_79164",
+        "TEXT_36783"
+      ]
+    },
+    {
+      "number": 77,
+      "id": "Montenegro",
+      "label": "Montenegro",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2022423,
+          42.7755624
+        ]
+      },
+      "why": "20 matching paragraphs",
+      "sources": [
+        "TEXT_30888",
+        "TEXT_32865",
+        "TEXT_32991",
+        "TEXT_33692",
+        "TEXT_34376",
+        "TEXT_51176",
+        "TEXT_62884",
+        "TEXT_63521",
+        "TEXT_63529",
+        "TEXT_63772"
+      ]
+    },
+    {
+      "number": 78,
+      "id": "Mexico",
+      "label": "Mexico",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.0077097,
+          23.6585116
+        ]
+      },
+      "why": "20 matching paragraphs",
+      "sources": [
+        "TEXT_18165",
+        "TEXT_33037",
+        "TEXT_36587",
+        "TEXT_36877",
+        "TEXT_55381",
+        "TEXT_57561",
+        "TEXT_62857",
+        "TEXT_87088",
+        "TEXT_50315",
+        "TEXT_5674"
+      ]
+    },
+    {
+      "number": 79,
+      "id": "Tajikistan",
+      "label": "Tajikistan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.8156541,
+          38.6281733
+        ]
+      },
+      "why": "32 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_35902",
+        "TEXT_59419",
+        "TEXT_82041",
+        "TEXT_7439",
+        "TEXT_19621",
+        "TEXT_27041",
+        "TEXT_27055",
+        "TEXT_27075",
+        "TEXT_27092"
+      ]
+    },
+    {
+      "number": 80,
+      "id": "Lebanon",
+      "label": "Lebanon",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.843409,
+          33.8750629
+        ]
+      },
+      "why": "19 matching paragraphs",
+      "sources": [
+        "TEXT_7671",
+        "TEXT_9297",
+        "TEXT_9305",
+        "TEXT_15264",
+        "TEXT_16973",
+        "TEXT_33037",
+        "TEXT_35384",
+        "TEXT_35931",
+        "TEXT_61463",
+        "TEXT_65881"
+      ]
+    },
+    {
+      "number": 81,
+      "id": "Argentina",
+      "label": "Argentina",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9672817,
+          -34.9964963
+        ]
+      },
+      "why": "15 matching paragraphs",
+      "sources": [
+        "TEXT_33249",
+        "TEXT_57272",
+        "TEXT_15304",
+        "TEXT_24355",
+        "TEXT_18165",
+        "TEXT_20257",
+        "TEXT_38104",
+        "TEXT_47566",
+        "TEXT_37505",
+        "TEXT_81316"
+      ]
+    },
+    {
+      "number": 82,
+      "id": "Singapore",
+      "label": "Singapore",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8194992,
+          1.357107
+        ]
+      },
+      "why": "15 matching paragraphs",
+      "sources": [
+        "TEXT_5684",
+        "TEXT_84589",
+        "TEXT_34376",
+        "TEXT_60300",
+        "TEXT_65869",
+        "TEXT_15263",
+        "TEXT_19031",
+        "TEXT_36794",
+        "TEXT_37505",
+        "TEXT_43114"
+      ]
+    },
+    {
+      "number": 83,
+      "id": "Yemen",
+      "label": "Yemen",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.8915271,
+          16.3471243
+        ]
+      },
+      "why": "13 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_30499",
+        "TEXT_33047",
+        "TEXT_47489",
+        "TEXT_47608",
+        "TEXT_42604",
+        "TEXT_47194",
+        "TEXT_47221",
+        "TEXT_82264",
+        "TEXT_72450"
+      ]
+    },
+    {
+      "number": 84,
+      "id": "Congo",
+      "label": "Congo",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6419155,
+          -0.7264327
+        ]
+      },
+      "why": "13 matching paragraphs",
+      "sources": [
+        "TEXT_68865",
+        "TEXT_33047",
+        "TEXT_66068",
+        "TEXT_68678",
+        "TEXT_55390",
+        "TEXT_62967",
+        "TEXT_12484",
+        "TEXT_82614"
+      ]
+    },
+    {
+      "number": 85,
+      "id": "Slovenia",
+      "label": "Slovenia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8153333,
+          46.1199444
+        ]
+      },
+      "why": "16 matching paragraphs",
+      "sources": [
+        "TEXT_7379",
+        "TEXT_14255",
+        "TEXT_24161",
+        "TEXT_26996",
+        "TEXT_33202",
+        "TEXT_15263",
+        "TEXT_36703",
+        "TEXT_36795",
+        "TEXT_37505",
+        "TEXT_56374"
+      ]
+    },
+    {
+      "number": 86,
+      "id": "Ethiopia",
+      "label": "Ethiopia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.6521203,
+          10.2116702
+        ]
+      },
+      "why": "12 matching paragraphs",
+      "sources": [
+        "TEXT_33037",
+        "TEXT_33047",
+        "TEXT_57431",
+        "TEXT_66068",
+        "TEXT_66076",
+        "TEXT_47552",
+        "TEXT_70880",
+        "TEXT_47194",
+        "TEXT_72450"
+      ]
+    },
+    {
+      "number": 87,
+      "id": "Laos",
+      "label": "Laos",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.378253,
+          20.0171109
+        ]
+      },
+      "why": "12 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_6843",
+        "TEXT_16967",
+        "TEXT_66076",
+        "TEXT_71716",
+        "TEXT_19992",
+        "TEXT_83710",
+        "TEXT_6845",
+        "TEXT_36672",
+        "TEXT_64774"
+      ]
+    },
+    {
+      "number": 88,
+      "id": "Uganda",
+      "label": "Uganda",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.2166578,
+          1.5333554
+        ]
+      },
+      "why": "10 matching paragraphs",
+      "sources": [
+        "TEXT_33037",
+        "TEXT_55390",
+        "TEXT_62967",
+        "TEXT_66068",
+        "TEXT_88338",
+        "TEXT_19707"
+      ]
+    },
+    {
+      "number": 89,
+      "id": "Philippines",
+      "label": "Philippines",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.7312101,
+          12.7503486
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_33037",
+        "TEXT_60300",
+        "TEXT_65464",
+        "TEXT_86141",
+        "TEXT_36693",
+        "TEXT_36788",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 90,
+      "id": "Algeria",
+      "label": "Algeria",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.9999825,
+          28.0000272
+        ]
+      },
+      "why": "35 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_18163",
+        "TEXT_18164",
+        "TEXT_18175",
+        "TEXT_19651",
+        "TEXT_39262",
+        "TEXT_47144",
+        "TEXT_47482",
+        "TEXT_47608",
+        "TEXT_47917"
+      ]
+    },
+    {
+      "number": 91,
+      "id": "Myanmar",
+      "label": "Myanmar",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.9999652,
+          17.1750495
+        ]
+      },
+      "why": "20 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_57115",
+        "TEXT_6843",
+        "TEXT_16967",
+        "TEXT_18164",
+        "TEXT_33060",
+        "TEXT_39262",
+        "TEXT_60300",
+        "TEXT_66068",
+        "TEXT_71716"
+      ]
+    },
+    {
+      "number": 92,
+      "id": "North Macedonia",
+      "label": "North Macedonia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7168387,
+          41.6171214
+        ]
+      },
+      "why": "14 matching paragraphs",
+      "sources": [
+        "TEXT_32861",
+        "TEXT_33040",
+        "TEXT_34376",
+        "TEXT_37906",
+        "TEXT_15263",
+        "TEXT_32544",
+        "TEXT_37505",
+        "TEXT_82571",
+        "TEXT_84418",
+        "TEXT_19696"
+      ]
+    },
+    {
+      "number": 93,
+      "id": "Kuwait",
+      "label": "Kuwait",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.4979476,
+          29.2733964
+        ]
+      },
+      "why": "10 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_19692",
+        "TEXT_26678",
+        "TEXT_63466",
+        "TEXT_81406",
+        "TEXT_17974",
+        "TEXT_17977",
+        "TEXT_44116"
+      ]
+    },
+    {
+      "number": 94,
+      "id": "Zimbabwe",
+      "label": "Zimbabwe",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7468414,
+          -18.4554963
+        ]
+      },
+      "why": "10 matching paragraphs",
+      "sources": [
+        "TEXT_23723",
+        "TEXT_47572",
+        "TEXT_57431",
+        "TEXT_57561",
+        "TEXT_61926",
+        "TEXT_62373",
+        "TEXT_15263",
+        "TEXT_36817"
+      ]
+    },
+    {
+      "number": 95,
+      "id": "Vatican",
+      "label": "Vatican",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4528527,
+          41.903411
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_28486",
+        "TEXT_55397",
+        "TEXT_57397",
+        "TEXT_74653",
+        "TEXT_35579",
+        "TEXT_36657"
+      ]
+    },
+    {
+      "number": 96,
+      "id": "Ghana",
+      "label": "Ghana",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0800271,
+          8.0300284
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_5663",
+        "TEXT_29429",
+        "TEXT_33037",
+        "TEXT_37511",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 97,
+      "id": "Federated States of Micronesia",
+      "label": "Federated States of Micronesia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.8327443,
+          8.6062347
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_32990",
+        "TEXT_34376",
+        "TEXT_87631",
+        "TEXT_73853"
+      ]
+    },
+    {
+      "number": 98,
+      "id": "Nigeria",
+      "label": "Nigeria",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9999721,
+          9.6000359
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_33037",
+        "TEXT_47571",
+        "TEXT_19163",
+        "TEXT_36500",
+        "TEXT_36688"
+      ]
+    },
+    {
+      "number": 99,
+      "id": "Turkmenistan",
+      "label": "Turkmenistan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.3924609,
+          39.3763807
+        ]
+      },
+      "why": "12 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_82041",
+        "TEXT_24747",
+        "TEXT_33064",
+        "TEXT_53541",
+        "TEXT_61077",
+        "TEXT_72921",
+        "TEXT_82079"
+      ]
+    },
+    {
+      "number": 100,
+      "id": "Bolivia",
+      "label": "Bolivia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9912286,
+          -17.0568696
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_33248",
+        "TEXT_38096",
+        "TEXT_57561",
+        "TEXT_61926",
+        "TEXT_62373"
+      ]
+    },
+    {
+      "number": 101,
+      "id": "Peru",
+      "label": "Peru",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0458515,
+          -6.8699697
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_18154",
+        "TEXT_18165",
+        "TEXT_47519",
+        "TEXT_9779",
+        "TEXT_15263",
+        "TEXT_33254",
+        "TEXT_37505",
+        "TEXT_72799",
+        "TEXT_36504"
+      ]
+    },
+    {
+      "number": 102,
+      "id": "Thailand",
+      "label": "Thailand",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.83273,
+          14.8971921
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_47203",
+        "TEXT_60300",
+        "TEXT_66076",
+        "TEXT_15263",
+        "TEXT_28312",
+        "TEXT_36714",
+        "TEXT_37505",
+        "TEXT_84418"
+      ]
+    },
+    {
+      "number": 103,
+      "id": "Angola",
+      "label": "Angola",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5691241,
+          -11.8775768
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_33047",
+        "TEXT_33060",
+        "TEXT_66070",
+        "TEXT_71096",
+        "TEXT_71113",
+        "TEXT_72065",
+        "TEXT_15263",
+        "TEXT_17974",
+        "TEXT_19690"
+      ]
+    },
+    {
+      "number": 104,
+      "id": "Somalia",
+      "label": "Somalia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.083416,
+          8.3676771
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_83463",
+        "TEXT_23723",
+        "TEXT_30499",
+        "TEXT_17979",
+        "TEXT_37505",
+        "TEXT_47221",
+        "TEXT_81782"
+      ]
+    },
+    {
+      "number": 105,
+      "id": "Sri Lanka",
+      "label": "Sri Lanka",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.7137847,
+          7.5554942
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_4233",
+        "TEXT_18164",
+        "TEXT_19700",
+        "TEXT_36799",
+        "TEXT_65999",
+        "TEXT_15263"
+      ]
+    },
+    {
+      "number": 106,
+      "id": "Liechtenstein",
+      "label": "Liechtenstein",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5531527,
+          47.1416307
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_34376",
+        "TEXT_63772",
+        "TEXT_85474",
+        "TEXT_36775",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 107,
+      "id": "Nepal",
+      "label": "Nepal",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9999901,
+          28.3780464
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_32552",
+        "TEXT_75428"
+      ]
+    },
+    {
+      "number": 108,
+      "id": "Ecuador",
+      "label": "Ecuador",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3666965,
+          -1.3397668
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_14255",
+        "TEXT_33251",
+        "TEXT_15062",
+        "TEXT_15263",
+        "TEXT_37505",
+        "TEXT_36431"
+      ]
+    },
+    {
+      "number": 109,
+      "id": "Zambia",
+      "label": "Zambia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5589884,
+          -14.5189121
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_37509",
+        "TEXT_55390",
+        "TEXT_62967"
+      ]
+    },
+    {
+      "number": 110,
+      "id": "Ivory Coast",
+      "label": "Ivory Coast",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.5679458,
+          7.9897371
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_28686",
+        "TEXT_28705",
+        "TEXT_70721",
+        "TEXT_19690",
+        "TEXT_37505",
+        "TEXT_82610"
+      ]
+    },
+    {
+      "number": 111,
+      "id": "Luxembourg",
+      "label": "Luxembourg",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1296751,
+          49.8158683
+        ]
+      },
+      "why": "16 matching paragraphs",
+      "sources": [
+        "TEXT_26655",
+        "TEXT_50610",
+        "TEXT_7369",
+        "TEXT_31608",
+        "TEXT_33855",
+        "TEXT_36403",
+        "TEXT_37505",
+        "TEXT_50604",
+        "TEXT_50620",
+        "TEXT_50639"
+      ]
+    },
+    {
+      "number": 112,
+      "id": "Mongolia",
+      "label": "Mongolia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8499736,
+          46.8250388
+        ]
+      },
+      "why": "11 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_5324",
+        "TEXT_15340",
+        "TEXT_34277",
+        "TEXT_57417",
+        "TEXT_61079",
+        "TEXT_85423",
+        "TEXT_86141",
+        "TEXT_35003"
+      ]
+    },
+    {
+      "number": 113,
+      "id": "Colombia",
+      "label": "Colombia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9088133,
+          4.099917
+        ]
+      },
+      "why": "10 matching paragraphs",
+      "sources": [
+        "TEXT_28705",
+        "TEXT_33250",
+        "TEXT_9779",
+        "TEXT_36636",
+        "TEXT_36637",
+        "TEXT_36750",
+        "TEXT_44967",
+        "TEXT_57275",
+        "TEXT_85093"
+      ]
+    },
+    {
+      "number": 114,
+      "id": "Malta",
+      "label": "Malta",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.3951627,
+          35.9311442
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_31579",
+        "TEXT_55398",
+        "TEXT_17703",
+        "TEXT_17708",
+        "TEXT_33178",
+        "TEXT_36126",
+        "TEXT_37505",
+        "TEXT_76694"
+      ]
+    },
+    {
+      "number": 115,
+      "id": "Monaco",
+      "label": "Monaco",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4276832,
+          43.7323492
+        ]
+      },
+      "why": "8 matching paragraphs",
+      "sources": [
+        "TEXT_34376",
+        "TEXT_86213",
+        "TEXT_29890",
+        "TEXT_33180",
+        "TEXT_37505",
+        "TEXT_65451"
+      ]
+    },
+    {
+      "number": 116,
+      "id": "Chile",
+      "label": "Chile",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3187697,
+          -31.7613365
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_37511",
+        "TEXT_57561",
+        "TEXT_36746",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 117,
+      "id": "Oman",
+      "label": "Oman",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.0036901,
+          21.0000287
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_81406",
+        "TEXT_86836",
+        "TEXT_24950",
+        "TEXT_24954",
+        "TEXT_50539",
+        "TEXT_86837"
+      ]
+    },
+    {
+      "number": 118,
+      "id": "Bahrain",
+      "label": "Bahrain",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.5344606,
+          26.1551249
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_63466",
+        "TEXT_61626",
+        "TEXT_37505",
+        "TEXT_82007"
+      ]
+    },
+    {
+      "number": 119,
+      "id": "Madagascar",
+      "label": "Madagascar",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.4416422,
+          -18.9249604
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_15956",
+        "TEXT_20498",
+        "TEXT_87153",
+        "TEXT_51076"
+      ]
+    },
+    {
+      "number": 120,
+      "id": "Chad",
+      "label": "Chad",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0156172,
+          15.6134137
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_70721",
+        "TEXT_87185",
+        "TEXT_36745",
+        "TEXT_82610"
+      ]
+    },
+    {
+      "number": 121,
+      "id": "Senegal",
+      "label": "Senegal",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.4529612,
+          14.4750607
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_20498",
+        "TEXT_55390",
+        "TEXT_62967"
+      ]
+    },
+    {
+      "number": 122,
+      "id": "Bangladesh",
+      "label": "Bangladesh",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.2934413,
+          24.4769288
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_45487",
+        "TEXT_47563",
+        "TEXT_47562",
+        "TEXT_45489"
+      ]
+    },
+    {
+      "number": 123,
+      "id": "Comoros",
+      "label": "Comoros",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.2832964,
+          -12.2045176
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_55390",
+        "TEXT_62967",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 124,
+      "id": "Liberia",
+      "label": "Liberia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.3658524,
+          5.7499721
+        ]
+      },
+      "why": "12 matching paragraphs",
+      "sources": [
+        "TEXT_7830",
+        "TEXT_1472",
+        "TEXT_1537",
+        "TEXT_5138",
+        "TEXT_12484",
+        "TEXT_14702",
+        "TEXT_17974",
+        "TEXT_37505",
+        "TEXT_48779",
+        "TEXT_82610"
+      ]
+    },
+    {
+      "number": 125,
+      "id": "Burkina Faso",
+      "label": "Burkina Faso",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.6880314,
+          12.0753083
+        ]
+      },
+      "why": "11 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_15950",
+        "TEXT_57359",
+        "TEXT_61167",
+        "TEXT_87212",
+        "TEXT_23723",
+        "TEXT_74910",
+        "TEXT_33033",
+        "TEXT_33262",
+        "TEXT_46285"
+      ]
+    },
+    {
+      "number": 126,
+      "id": "Sierra Leone",
+      "label": "Sierra Leone",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.8400269,
+          8.6400349
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_19722",
+        "TEXT_1537",
+        "TEXT_12484",
+        "TEXT_14702",
+        "TEXT_17974",
+        "TEXT_76762",
+        "TEXT_82610",
+        "TEXT_72503"
+      ]
+    },
+    {
+      "number": 127,
+      "id": "Niger",
+      "label": "Niger",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.3238432,
+          17.7356214
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_15936",
+        "TEXT_46267",
+        "TEXT_61167",
+        "TEXT_33033",
+        "TEXT_46285"
+      ]
+    },
+    {
+      "number": 128,
+      "id": "Burundi",
+      "label": "Burundi",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9324519,
+          -3.426449
+        ]
+      },
+      "why": "6 matching paragraphs",
+      "sources": [
+        "TEXT_32992",
+        "TEXT_33265",
+        "TEXT_33263"
+      ]
+    },
+    {
+      "number": 129,
+      "id": "Costa Rica",
+      "label": "Costa Rica",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0739102,
+          10.2735633
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_4240",
+        "TEXT_37505",
+        "TEXT_88342",
+        "TEXT_84504"
+      ]
+    },
+    {
+      "number": 130,
+      "id": "Mozambique",
+      "label": "Mozambique",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9144977,
+          -19.302233
+        ]
+      },
+      "why": "5 matching paragraphs",
+      "sources": [
+        "TEXT_33047",
+        "TEXT_61167",
+        "TEXT_81563",
+        "TEXT_87153"
+      ]
+    },
+    {
+      "number": 131,
+      "id": "Tunisia",
+      "label": "Tunisia",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.400138,
+          33.8439408
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_55223",
+        "TEXT_5138",
+        "TEXT_48779",
+        "TEXT_53024"
+      ]
+    },
+    {
+      "number": 132,
+      "id": "Botswana",
+      "label": "Botswana",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.5928742,
+          -23.1681782
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_59474",
+        "TEXT_15263",
+        "TEXT_19163"
+      ]
+    },
+    {
+      "number": 133,
+      "id": "Rwanda",
+      "label": "Rwanda",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0003963,
+          -2.0002051
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_37509",
+        "TEXT_36792",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 134,
+      "id": "Tanzania",
+      "label": "Tanzania",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.7878438,
+          -6.5247123
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_28154",
+        "TEXT_33037"
+      ]
+    },
+    {
+      "number": 135,
+      "id": "Maldives",
+      "label": "Maldives",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2244152,
+          3.7203503
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_64777",
+        "TEXT_71756",
+        "TEXT_79776"
+      ]
+    },
+    {
+      "number": 136,
+      "id": "Andorra",
+      "label": "Andorra",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.5732033,
+          42.5407167
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_34376",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 137,
+      "id": "San Marino",
+      "label": "San Marino",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.458306,
+          43.9458623
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_34376",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 138,
+      "id": "Guinea",
+      "label": "Guinea",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.7083587,
+          10.7226226
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_61788",
+        "TEXT_62776",
+        "TEXT_19986"
+      ]
+    },
+    {
+      "number": 139,
+      "id": "Faroe Islands",
+      "label": "Faroe Islands",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8819254,
+          62.0282362
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_33127",
+        "TEXT_9779"
+      ]
+    },
+    {
+      "number": 140,
+      "id": "Cameroon",
+      "label": "Cameroon",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1535811,
+          4.6125522
+        ]
+      },
+      "why": "3 matching paragraphs",
+      "sources": [
+        "TEXT_62780",
+        "TEXT_60991",
+        "TEXT_19163"
+      ]
+    },
+    {
+      "number": 141,
+      "id": "Benin",
+      "label": "Benin",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.2584408,
+          9.5293472
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_33047",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 142,
+      "id": "Panama",
+      "label": "Panama",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1308434,
+          8.559559
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_62762",
+        "TEXT_60791"
+      ]
+    },
+    {
+      "number": 143,
+      "id": "Marshall Islands",
+      "label": "Marshall Islands",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.7953224,
+          8.230817
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_37509"
+      ]
+    },
+    {
+      "number": 144,
+      "id": "Dominican Republic",
+      "label": "Dominican Republic",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.3028026,
+          19.0974031
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_86367",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 145,
+      "id": "Brunei",
+      "label": "Brunei",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5653908,
+          4.4137155
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_60300",
+        "TEXT_36630"
+      ]
+    },
+    {
+      "number": 146,
+      "id": "Antigua and Barbuda",
+      "label": "Antigua and Barbuda",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.9554608,
+          17.2234721
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_37509"
+      ]
+    },
+    {
+      "number": 147,
+      "id": "Solomon Islands",
+      "label": "Solomon Islands",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.1070694,
+          -8.7053941
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_32990"
+      ]
+    },
+    {
+      "number": 148,
+      "id": "Mauritania",
+      "label": "Mauritania",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.2399263,
+          20.2540382
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_66070",
+        "TEXT_37505"
+      ]
+    },
+    {
+      "number": 149,
+      "id": "Grenada",
+      "label": "Grenada",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.6904045,
+          12.1360374
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_33047",
+        "TEXT_69318"
+      ]
+    },
+    {
+      "number": 150,
+      "id": "Equatorial Guinea",
+      "label": "Equatorial Guinea",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5170357,
+          1.613172
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_15951",
+        "TEXT_82610"
+      ]
+    },
+    {
+      "number": 151,
+      "id": "Barbados",
+      "label": "Barbados",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.5250305,
+          13.1500331
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_37509"
+      ]
+    },
+    {
+      "number": 152,
+      "id": "Bhutan",
+      "label": "Bhutan",
+      "kind": "country",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.5119273,
+          27.549511
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_32990"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "(no region in the graph)",
+      "count": 150,
+      "places": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "children": []
+    },
+    {
+      "id": "Georgia",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        40,
+        45
+      ],
+      "children": []
+    }
+  ],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "bbox": [
+      -113.26018,
+      38.29187,
+      40.51144,
+      56.19422
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [],
+  "did_you_mean": [],
+  "notes": [
+    "④ 152 places found (all go on the map); 10 described to the LLM",
+    "④ list answer: no corpus sentences by design; each place has a data line, and 'tell me about number N' gives the details",
+    "⑤ dropped follow-ups that name nothing in the material: Which places are linked to Russia?"
+  ],
+  "meta": {
+    "question_type": "common",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 1.46,
+    "search": "normal"
+  }
+}

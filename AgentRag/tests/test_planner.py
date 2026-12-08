@@ -94,6 +94,33 @@ def test_concepts_carry_only_organization_or_place_candidates():
         ConceptCandidate(name="Valery Gerasimov", kind="PER")
 
 
+def test_stray_quotes_around_a_value_dont_lose_the_plan():
+    """Claude Haiku 5.5 wrote "needs": "\\"locations\\"", and the whole plan was rejected (P2-81)."""
+    draft = PlanDraft.model_validate({"type": '"area_topic"', "needs": '"locations"', "relations": ['"ATTACKED"'],
+                                      "entities": [{"text": "Kharkiv", "name": "Kharkiv", "kind": '"LOC"'}]})
+    assert draft.type == "area_topic" and draft.needs == "locations" and draft.relations == ["ATTACKED"]
+    assert draft.entities[0].kind == "LOC"
+
+
+def test_a_list_written_as_text_is_read_as_the_list_or_its_one_value():
+    """Claude Haiku 5.5 wrote "needs": "[\"short_text\"]" (P2-81)."""
+    draft = PlanDraft.model_validate({"type": "relation", "needs": '["short_text"]', "relations": '["LEADS"]',
+                                      "keywords": '["defence", "commander"]'})
+    assert draft.needs == "short_text"
+    assert draft.relations == ["LEADS"]
+    assert draft.keywords == ["defence", "commander"]
+
+
+def test_a_concept_candidate_of_another_kind_is_dropped_not_the_plan():
+    """Haiku listed '2023 Ukrainian counteroffensive' (EVENT) as a candidate (P2-81)."""
+    draft = PlanDraft.model_validate({"type": "relation", "relations": ["LEADS"], "concepts": [
+        {"text": "Ukraine's army", "candidates": [{"name": "Armed Forces of Ukraine", "kind": "ORG"},
+                                                  {"name": "Valery Zaluzhnyi", "kind": "PER"}]},
+        {"text": "the counteroffensive", "candidates": [{"name": "2023 Ukrainian counteroffensive", "kind": "EVENT"}]}]})
+    assert [c.name for c in draft.concepts[0].candidates] == ["Armed Forces of Ukraine"]
+    assert draft.concepts[1].candidates == []
+
+
 def test_a_named_place_wins_over_the_map_selection():
     draft = PlanDraft(type="relation", refers_to_map=False, keywords=["drone"], relations=["ATTACKED"],
                       entities=[EntityMention(text="Kharkiv", name="Kharkiv", kind="LOC")])

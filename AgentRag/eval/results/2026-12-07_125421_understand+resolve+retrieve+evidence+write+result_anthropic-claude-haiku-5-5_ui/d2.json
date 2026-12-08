@@ -1,0 +1,2033 @@
+{
+  "answer": "February 2022 was the month Russia escalated its conflict with Ukraine into a full-scale invasion. Diplomatic tension built first: on 7 February Macron met Putin in Moscow, and Putin promised not to carry out new military initiatives near Ukraine [S3]. On 16 February NATO's Stoltenberg said Russia was building up a grouping on the border, and the OSCE recorded a sharp rise in explosions along the line of contact [S1]. On 21 February Russia officially recognised the Donetsk and Luhansk people's republics as independent states and deployed troops to Donbas [S9][S12], which the corpus reads as a withdrawal from the Minsk Protocol. The DPR and LPR then announced mass evacuations to Russia on 18 February [S2][S46].\n\nThe invasion began on 24 February. Russia attacked Kyiv Oblast with artillery and missile strikes, including Boryspil airport, and tried to seize Kyiv with Spetsnaz infiltration and a mechanised advance from the north [S4][S33]. Russian airborne forces assaulted Hostomel and its airport [8][9]: Ukrainian forces first pushed them out, then Russian forces recaptured the airport on 25 February [S21][S22]. In the east, a 20,000-strong force moved south from Belgorod Oblast toward Kharkiv [S13]. Russian forces attacked Snake Island [7] on 24 February [S18], and in Donetsk Oblast the regiment's positions were struck by aircraft [S41].\n\nFurther south, Russian forces advanced from the DPR toward Mariupol [6] on 25 February and met Ukrainian forces at Pavlopil [16] [S17]. In Kherson [11], the Antonivka Road Bridge saw four days of fighting before Russian forces took an intact bridge and captured Kherson [S25]. Berdiansk [12] was captured on 27 February after a three-day battle, which began the occupation of parts of Zaporizhzhia Oblast [S29]. In eastern Kharkiv Oblast, Shevchenkove [18] fell on 26 February, Kupiansk [15] on 27 February, and Balakliia [17] on 2 March [S34]. In Sumy Oblast, Ukrainian forces reported a drone and artillery strike on a Russian column near Lebedyn [20] on 28 February [S35]. On 28 February Russian forces also bombed an oil depot in Okhtyrka [13], and a thermobaric bomb killed more than 70 Ukrainian soldiers [S31]. In Chernihiv [14], Ukrainian forces reported capturing a deputy battalion commander of the 35th Brigade on 26 February [S40].\n\nReactions were also strong. Zelenskyy criticised appeasement at the Munich Security Conference on 19 February, and on 22 February said he would consider cutting diplomatic ties [S7]. On 24 February Russian Armed Forces invaded from Belarus [S20], and on 26 February NATO pledged military aid [S36]. Protests against the war continued in Moscow [10] and Saint Petersburg [19] on 25 February [S24]. The corpus describes the invasion as the largest conflict in Europe since World War II [S23].\n\nMost of the 271 places are in Ukraine, especially Kyiv Oblast, Donetsk Oblast, Kharkiv Oblast and Zaporizhzhia Oblast [S4][S34]. Those cited here are concentrated in the north (Kyiv, Hostomel), east (Kharkiv, Donbas) and south (Kherson, Berdiansk, Mariupol).",
+  "answer_plain": "February 2022 was the month Russia escalated its conflict with Ukraine into a full-scale invasion. Diplomatic tension built first: on 7 February Macron met Putin in Moscow, and Putin promised not to carry out new military initiatives near Ukraine. On 16 February NATO's Stoltenberg said Russia was building up a grouping on the border, and the OSCE recorded a sharp rise in explosions along the line of contact. On 21 February Russia officially recognised the Donetsk and Luhansk people's republics as independent states and deployed troops to Donbas, which the corpus reads as a withdrawal from the Minsk Protocol. The DPR and LPR then announced mass evacuations to Russia on 18 February.\n\nThe invasion began on 24 February. Russia attacked Kyiv Oblast with artillery and missile strikes, including Boryspil airport, and tried to seize Kyiv with Spetsnaz infiltration and a mechanised advance from the north. Russian airborne forces assaulted Hostomel and its airport: Ukrainian forces first pushed them out, then Russian forces recaptured the airport on 25 February. In the east, a 20,000-strong force moved south from Belgorod Oblast toward Kharkiv. Russian forces attacked Snake Island on 24 February, and in Donetsk Oblast the regiment's positions were struck by aircraft.\n\nFurther south, Russian forces advanced from the DPR toward Mariupol on 25 February and met Ukrainian forces at Pavlopil. In Kherson, the Antonivka Road Bridge saw four days of fighting before Russian forces took an intact bridge and captured Kherson. Berdiansk was captured on 27 February after a three-day battle, which began the occupation of parts of Zaporizhzhia Oblast. In eastern Kharkiv Oblast, Shevchenkove fell on 26 February, Kupiansk on 27 February, and Balakliia on 2 March. In Sumy Oblast, Ukrainian forces reported a drone and artillery strike on a Russian column near Lebedyn on 28 February. On 28 February Russian forces also bombed an oil depot in Okhtyrka, and a thermobaric bomb killed more than 70 Ukrainian soldiers. In Chernihiv, Ukrainian forces reported capturing a deputy battalion commander of the 35th Brigade on 26 February.\n\nReactions were also strong. Zelenskyy criticised appeasement at the Munich Security Conference on 19 February, and on 22 February said he would consider cutting diplomatic ties. On 24 February Russian Armed Forces invaded from Belarus, and on 26 February NATO pledged military aid. Protests against the war continued in Moscow and Saint Petersburg on 25 February. The corpus describes the invasion as the largest conflict in Europe since World War II.\n\nMost of the 271 places are in Ukraine, especially Kyiv Oblast, Donetsk Oblast, Kharkiv Oblast and Zaporizhzhia Oblast. Those cited here are concentrated in the north (Kyiv, Hostomel), east (Kharkiv, Donbas) and south (Kherson, Berdiansk, Mariupol).",
+  "status": "answered",
+  "grounded": true,
+  "shape": "explain",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Kyiv",
+      "label": "Kyiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5241361,
+          50.4500336
+        ]
+      },
+      "why": "63 matching paragraphs",
+      "sources": [
+        "TEXT_1736",
+        "TEXT_3340",
+        "TEXT_4812",
+        "TEXT_5154",
+        "TEXT_5189",
+        "TEXT_5190",
+        "TEXT_9708",
+        "TEXT_11353",
+        "TEXT_11727",
+        "TEXT_14685"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Donetsk",
+      "label": "Donetsk",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8013407,
+          48.0158753
+        ]
+      },
+      "why": "34 matching paragraphs",
+      "sources": [
+        "TEXT_5168",
+        "TEXT_5171",
+        "TEXT_5257",
+        "TEXT_5473",
+        "TEXT_5601",
+        "TEXT_5699",
+        "TEXT_5771",
+        "TEXT_20877",
+        "TEXT_21903",
+        "TEXT_30012"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Kharkiv",
+      "label": "Kharkiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2310146,
+          49.9923181
+        ]
+      },
+      "why": "26 matching paragraphs",
+      "sources": [
+        "TEXT_5154",
+        "TEXT_6646",
+        "TEXT_11063",
+        "TEXT_14753",
+        "TEXT_21517",
+        "TEXT_21518",
+        "TEXT_21519",
+        "TEXT_21522",
+        "TEXT_21523",
+        "TEXT_21527"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Donetsk People's Republic",
+      "label": "Donetsk People's Republic",
+      "kind": "amenity",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8003465,
+          48.0089299
+        ]
+      },
+      "why": "25 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.39",
+      "sources": [
+        "TEXT_5731",
+        "TEXT_5769",
+        "TEXT_28755",
+        "TEXT_30322",
+        "TEXT_31028",
+        "TEXT_32908",
+        "TEXT_36903",
+        "TEXT_48941",
+        "TEXT_51238",
+        "TEXT_56108"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Luhansk",
+      "label": "Luhansk",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2973153,
+          48.5717084
+        ]
+      },
+      "why": "24 matching paragraphs",
+      "sources": [
+        "TEXT_5168",
+        "TEXT_5171",
+        "TEXT_5473",
+        "TEXT_5601",
+        "TEXT_5771",
+        "TEXT_30012",
+        "TEXT_30429",
+        "TEXT_31017",
+        "TEXT_40685",
+        "TEXT_43656"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Mariupol",
+      "label": "Mariupol",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5499621,
+          47.0957648
+        ]
+      },
+      "why": "19 matching paragraphs",
+      "sources": [
+        "TEXT_400",
+        "TEXT_8270",
+        "TEXT_10516",
+        "TEXT_13044",
+        "TEXT_19043",
+        "TEXT_23514",
+        "TEXT_31028",
+        "TEXT_31029",
+        "TEXT_34935",
+        "TEXT_45482"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Snake Island",
+      "label": "Snake Island",
+      "kind": "islet",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2033074,
+          45.2548067
+        ]
+      },
+      "why": "16 matching paragraphs",
+      "sources": [
+        "TEXT_5207",
+        "TEXT_23395",
+        "TEXT_23514",
+        "TEXT_37127",
+        "TEXT_42843",
+        "TEXT_42844",
+        "TEXT_42845",
+        "TEXT_56307",
+        "TEXT_62507",
+        "TEXT_63297"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "Hostomel",
+      "label": "Hostomel",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.25909,
+          50.58826
+        ]
+      },
+      "why": "14 matching paragraphs",
+      "sources": [
+        "TEXT_15909",
+        "TEXT_15917",
+        "TEXT_17606",
+        "TEXT_20760",
+        "TEXT_20761",
+        "TEXT_21392",
+        "TEXT_34910",
+        "TEXT_35207",
+        "TEXT_35208",
+        "TEXT_51932"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Hostomel Airport",
+      "label": "Hostomel Airport",
+      "kind": "aeroway",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1908622,
+          50.6048261
+        ]
+      },
+      "why": "14 matching paragraphs",
+      "sources": [
+        "TEXT_5190",
+        "TEXT_11727",
+        "TEXT_17606",
+        "TEXT_20716",
+        "TEXT_20721",
+        "TEXT_21389",
+        "TEXT_21814",
+        "TEXT_21968",
+        "TEXT_28453",
+        "TEXT_35207"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Moscow",
+      "label": "Moscow",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6174782,
+          55.7505412
+        ]
+      },
+      "why": "13 matching paragraphs",
+      "sources": [
+        "TEXT_17407",
+        "TEXT_17408",
+        "TEXT_17441",
+        "TEXT_34063",
+        "TEXT_56174",
+        "TEXT_56182",
+        "TEXT_56191",
+        "TEXT_57273",
+        "TEXT_62869",
+        "TEXT_64032"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "Kherson",
+      "label": "Kherson",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6143922,
+          46.6401295
+        ]
+      },
+      "why": "13 matching paragraphs",
+      "sources": [
+        "TEXT_14050",
+        "TEXT_15516",
+        "TEXT_24007",
+        "TEXT_24011",
+        "TEXT_34909",
+        "TEXT_35369",
+        "TEXT_39116",
+        "TEXT_53591",
+        "TEXT_55225",
+        "TEXT_60529"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "Berdiansk",
+      "label": "Berdiansk",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.7887623,
+          46.755678
+        ]
+      },
+      "why": "10 matching paragraphs",
+      "sources": [
+        "TEXT_5617",
+        "TEXT_5805",
+        "TEXT_22975",
+        "TEXT_22994",
+        "TEXT_23042",
+        "TEXT_23068",
+        "TEXT_42817",
+        "TEXT_51055",
+        "TEXT_62324",
+        "TEXT_68044"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "Okhtyrka",
+      "label": "Okhtyrka",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8868923,
+          50.3115386
+        ]
+      },
+      "why": "9 matching paragraphs",
+      "sources": [
+        "TEXT_1779",
+        "TEXT_14754",
+        "TEXT_25990",
+        "TEXT_42116",
+        "TEXT_52903",
+        "TEXT_52904",
+        "TEXT_52906",
+        "TEXT_60802",
+        "TEXT_85076"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "Chernihiv",
+      "label": "Chernihiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.294332,
+          51.494099
+        ]
+      },
+      "why": "7 matching paragraphs",
+      "sources": [
+        "TEXT_2452",
+        "TEXT_10440",
+        "TEXT_13681",
+        "TEXT_22595",
+        "TEXT_25282",
+        "TEXT_51919",
+        "TEXT_67090"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "Kupiansk",
+      "label": "Kupiansk",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6141992,
+          49.7132963
+        ]
+      },
+      "why": "4 matching paragraphs",
+      "sources": [
+        "TEXT_4926",
+        "TEXT_39928",
+        "TEXT_62022",
+        "TEXT_63342"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "Pavlopil",
+      "label": "Pavlopil",
+      "kind": "village",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.779287,
+          47.2652488
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_31028",
+        "TEXT_68054"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "Balakliia",
+      "label": "Balakliia",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8397826,
+          49.4521336
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_4926",
+        "TEXT_14753"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "Shevchenkove",
+      "label": "Shevchenkove",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.1753112,
+          49.6949729
+        ]
+      },
+      "why": "2 matching paragraphs",
+      "sources": [
+        "TEXT_4926",
+        "TEXT_62022"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "Saint Petersburg",
+      "label": "Saint Petersburg",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.316229,
+          59.938732
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_17407"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "Lebedyn",
+      "label": "Lebedyn",
+      "kind": "town",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.4753069,
+          50.5809626
+        ]
+      },
+      "why": "1 matching paragraphs",
+      "sources": [
+        "TEXT_5194"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 155,
+      "places": [
+        1,
+        137,
+        189,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        203,
+        205,
+        206,
+        209,
+        211,
+        212,
+        263
+      ],
+      "children": [
+        {
+          "id": "Kyiv Oblast",
+          "place_type": "state",
+          "count": 19,
+          "places": [
+            8,
+            9,
+            18,
+            22,
+            27,
+            28,
+            44,
+            62,
+            64,
+            65,
+            89,
+            100,
+            107,
+            129,
+            130,
+            131,
+            146,
+            169,
+            172
+          ],
+          "children": []
+        },
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 16,
+          "places": [
+            2,
+            4,
+            6,
+            21,
+            50,
+            71,
+            72,
+            74,
+            75,
+            77,
+            83,
+            86,
+            91,
+            109,
+            149,
+            191
+          ],
+          "children": []
+        },
+        {
+          "id": "Kharkiv Oblast",
+          "place_type": "state",
+          "count": 16,
+          "places": [
+            3,
+            26,
+            33,
+            46,
+            48,
+            55,
+            57,
+            60,
+            68,
+            69,
+            95,
+            96,
+            102,
+            116,
+            145,
+            177
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 14,
+          "places": [
+            12,
+            20,
+            23,
+            37,
+            39,
+            52,
+            97,
+            105,
+            132,
+            141,
+            147,
+            161,
+            165,
+            186
+          ],
+          "children": []
+        },
+        {
+          "id": "Luhansk Oblast",
+          "place_type": "state",
+          "count": 12,
+          "places": [
+            5,
+            40,
+            47,
+            56,
+            58,
+            70,
+            78,
+            93,
+            118,
+            124,
+            162,
+            185
+          ],
+          "children": []
+        },
+        {
+          "id": "Kherson Oblast",
+          "place_type": "state",
+          "count": 11,
+          "places": [
+            11,
+            38,
+            43,
+            59,
+            94,
+            98,
+            104,
+            106,
+            120,
+            133,
+            158
+          ],
+          "children": []
+        },
+        {
+          "id": "Sumy Oblast",
+          "place_type": "state",
+          "count": 10,
+          "places": [
+            13,
+            16,
+            42,
+            45,
+            115,
+            122,
+            128,
+            148,
+            164,
+            174
+          ],
+          "children": []
+        },
+        {
+          "id": "Odesa Oblast",
+          "place_type": "state",
+          "count": 5,
+          "places": [
+            7,
+            17,
+            113,
+            163,
+            176
+          ],
+          "children": []
+        },
+        {
+          "id": "Chernihiv Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            15,
+            66,
+            125,
+            157
+          ],
+          "children": []
+        },
+        {
+          "id": "Dnipropetrovsk Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            24,
+            35,
+            112,
+            182
+          ],
+          "children": []
+        },
+        {
+          "id": "Poltava Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            34,
+            88,
+            136,
+            139
+          ],
+          "children": []
+        },
+        {
+          "id": "Zhytomyr Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            36,
+            67,
+            152,
+            187
+          ],
+          "children": []
+        },
+        {
+          "id": "Lviv Oblast",
+          "place_type": "state",
+          "count": 4,
+          "places": [
+            73,
+            111,
+            150,
+            154
+          ],
+          "children": []
+        },
+        {
+          "id": "Autonomous Republic of Crimea",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            30,
+            103,
+            192
+          ],
+          "children": []
+        },
+        {
+          "id": "Mykolaiv Oblast",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            31,
+            143,
+            171
+          ],
+          "children": []
+        },
+        {
+          "id": "Ivano-Frankivsk Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            51,
+            144
+          ],
+          "children": []
+        },
+        {
+          "id": "Khmelnytskyi Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            81,
+            190
+          ],
+          "children": []
+        },
+        {
+          "id": "Rivne Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            82
+          ],
+          "children": []
+        },
+        {
+          "id": "Ternopil Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            85
+          ],
+          "children": []
+        },
+        {
+          "id": "Cherkasy Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            108
+          ],
+          "children": []
+        },
+        {
+          "id": "Volyn Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            121
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "(no region in the graph)",
+      "count": 51,
+      "places": [
+        61,
+        214,
+        216,
+        217,
+        218,
+        219,
+        220,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        231,
+        232,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        246,
+        248,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271
+      ],
+      "children": []
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 18,
+      "places": [
+        201,
+        202,
+        204
+      ],
+      "children": [
+        {
+          "id": "Rostov Oblast",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            29,
+            126
+          ],
+          "children": []
+        },
+        {
+          "id": "Krasnodar Krai",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            53,
+            114
+          ],
+          "children": []
+        },
+        {
+          "id": "Leningrad",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            76,
+            123
+          ],
+          "children": []
+        },
+        {
+          "id": "Moskva",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            10
+          ],
+          "children": []
+        },
+        {
+          "id": "Belgorod Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            25
+          ],
+          "children": []
+        },
+        {
+          "id": "Kursk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            32
+          ],
+          "children": []
+        },
+        {
+          "id": "Saratov Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            90
+          ],
+          "children": []
+        },
+        {
+          "id": "Orenburg Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            127
+          ],
+          "children": []
+        },
+        {
+          "id": "Novosibirsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            153
+          ],
+          "children": []
+        },
+        {
+          "id": "Tver Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            155
+          ],
+          "children": []
+        },
+        {
+          "id": "Bryansk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            208
+          ],
+          "children": []
+        },
+        {
+          "id": "Chechnya",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            210
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "US",
+      "place_type": "country",
+      "count": 6,
+      "places": [
+        80,
+        84,
+        170,
+        175
+      ],
+      "children": [
+        {
+          "id": "Illinois",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            134
+          ],
+          "children": []
+        },
+        {
+          "id": "Kansas",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            178
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Belarus",
+      "place_type": "country",
+      "count": 4,
+      "places": [
+        14,
+        19,
+        117,
+        184
+      ],
+      "children": []
+    },
+    {
+      "id": "UK",
+      "place_type": "country",
+      "count": 4,
+      "places": [
+        79
+      ],
+      "children": [
+        {
+          "id": "England",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            49,
+            142,
+            179
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Germany",
+      "place_type": "country",
+      "count": 4,
+      "places": [
+        54,
+        160,
+        221
+      ],
+      "children": [
+        {
+          "id": "North Rhine-Westphalia",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            135
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Italy",
+      "place_type": "country",
+      "count": 3,
+      "places": [
+        188
+      ],
+      "children": [
+        {
+          "id": "Lombardy",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            41,
+            156
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Slovakia",
+      "place_type": "country",
+      "count": 3,
+      "places": [
+        119,
+        180,
+        181
+      ],
+      "children": []
+    },
+    {
+      "id": "Georgia",
+      "place_type": "country",
+      "count": 3,
+      "places": [
+        245,
+        247
+      ],
+      "children": [
+        {
+          "id": "Adjara",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            138
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Turkey",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        230,
+        233
+      ],
+      "children": []
+    },
+    {
+      "id": "Romania",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        63
+      ],
+      "children": []
+    },
+    {
+      "id": "Lithuania",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        87
+      ],
+      "children": []
+    },
+    {
+      "id": "Switzerland",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        92
+      ],
+      "children": []
+    },
+    {
+      "id": "Syria",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        99
+      ],
+      "children": []
+    },
+    {
+      "id": "Netherlands",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        101
+      ],
+      "children": []
+    },
+    {
+      "id": "Saudi Arabia",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        110
+      ],
+      "children": []
+    },
+    {
+      "id": "South Africa",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        140
+      ],
+      "children": []
+    },
+    {
+      "id": "Sweden",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        151
+      ],
+      "children": []
+    },
+    {
+      "id": "China",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        159
+      ],
+      "children": []
+    },
+    {
+      "id": "Denmark",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        166
+      ],
+      "children": []
+    },
+    {
+      "id": "Kyrgyzstan",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        167
+      ],
+      "children": []
+    },
+    {
+      "id": "Japan",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        168
+      ],
+      "children": []
+    },
+    {
+      "id": "Poland",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        173
+      ],
+      "children": []
+    },
+    {
+      "id": "Spain",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        183
+      ],
+      "children": []
+    },
+    {
+      "id": "Moldova",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        207
+      ],
+      "children": []
+    },
+    {
+      "id": "Sri Lanka",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        213
+      ],
+      "children": []
+    },
+    {
+      "id": "France",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        215
+      ],
+      "children": []
+    },
+    {
+      "id": "Chad",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        249
+      ],
+      "children": []
+    }
+  ],
+  "entities": [
+    {
+      "id": "Putin",
+      "type": "PER",
+      "records": 89
+    },
+    {
+      "id": "Zelenskyy",
+      "type": "PER",
+      "records": 40
+    },
+    {
+      "id": "NATO",
+      "type": "ORG",
+      "records": 29
+    },
+    {
+      "id": "DPR",
+      "type": "ORG",
+      "records": 29
+    },
+    {
+      "id": "LPR",
+      "type": "ORG",
+      "records": 20
+    },
+    {
+      "id": "Sergey Lavrov",
+      "type": "PER",
+      "records": 16
+    },
+    {
+      "id": "Russian Armed Forces",
+      "type": "ORG",
+      "records": 15
+    },
+    {
+      "id": "European Union",
+      "type": "ORG",
+      "records": 11
+    },
+    {
+      "id": "Joe Biden",
+      "type": "PER",
+      "records": 10
+    },
+    {
+      "id": "EU",
+      "type": "ORG",
+      "records": 9
+    },
+    {
+      "id": "Armed Forces of Ukraine",
+      "type": "ORG",
+      "records": 8
+    },
+    {
+      "id": "Kremlin",
+      "type": "ORG",
+      "records": 8
+    },
+    {
+      "id": "Russian Navy",
+      "type": "ORG",
+      "records": 8
+    },
+    {
+      "id": "Sergei Shoigu",
+      "type": "PER",
+      "records": 8
+    },
+    {
+      "id": "Armed Forces",
+      "type": "ORG",
+      "records": 7
+    },
+    {
+      "id": "Ukrainian Armed Forces",
+      "type": "ORG",
+      "records": 6
+    },
+    {
+      "id": "Stoltenberg",
+      "type": "PER",
+      "records": 6
+    },
+    {
+      "id": "Valery Gerasimov",
+      "type": "PER",
+      "records": 6
+    },
+    {
+      "id": "Amnesty International",
+      "type": "ORG",
+      "records": 6
+    },
+    {
+      "id": "Facebook",
+      "type": "ORG",
+      "records": 6
+    }
+  ],
+  "citations": [
+    {
+      "id": "S3",
+      "pointer": "TEXT_56182",
+      "article": "Prelude to the 2022 Russian invasion of Ukraine",
+      "section": "Diplomatic negotiations",
+      "spans": [
+        [
+          3,
+          18
+        ],
+        [
+          31,
+          36
+        ],
+        [
+          86,
+          91
+        ],
+        [
+          151,
+          156
+        ],
+        [
+          409,
+          414
+        ]
+      ],
+      "date": "7 February 2022"
+    },
+    {
+      "id": "S1",
+      "pointer": "TEXT_5772",
+      "article": "2022 mobilization in the Donetsk People's Republic and the Luhansk People's Republic",
+      "section": "History",
+      "spans": [
+        [
+          3,
+          14
+        ],
+        [
+          176,
+          183
+        ],
+        [
+          409,
+          420
+        ],
+        [
+          517,
+          524
+        ],
+        [
+          635,
+          642
+        ]
+      ],
+      "date": "16 February 2022, 17 February 2022"
+    },
+    {
+      "id": "S9",
+      "pointer": "TEXT_56108",
+      "article": "Prelude to the 2022 Russian invasion of Ukraine",
+      "spans": [
+        [
+          3,
+          19
+        ],
+        [
+          207,
+          213
+        ]
+      ],
+      "date": "21 February 2022"
+    },
+    {
+      "id": "S12",
+      "pointer": "TEXT_30375",
+      "article": "Donetsk People's Republic",
+      "section": "International status",
+      "spans": [
+        [
+          9,
+          22
+        ],
+        [
+          53,
+          56
+        ],
+        [
+          109,
+          112
+        ],
+        [
+          117,
+          133
+        ],
+        [
+          168,
+          171
+        ],
+        [
+          313,
+          329
+        ],
+        [
+          449,
+          452
+        ]
+      ],
+      "date": "February 2022, 21 February 2022 …"
+    },
+    {
+      "id": "S2",
+      "pointer": "TEXT_5732",
+      "article": "2022 evacuation of the Donetsk People's Republic and the Luhansk People's Republic",
+      "section": "Evacuation",
+      "spans": [
+        [
+          3,
+          19
+        ],
+        [
+          111,
+          117
+        ]
+      ],
+      "date": "18 February 2022"
+    },
+    {
+      "id": "S46",
+      "pointer": "TEXT_5773",
+      "article": "2022 mobilization in the Donetsk People's Republic and the Luhansk People's Republic",
+      "section": "History",
+      "spans": [
+        [
+          18,
+          29
+        ],
+        [
+          227,
+          249
+        ]
+      ],
+      "date": "18 February 2022"
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_51924",
+      "article": "Northern front of the Russian invasion of Ukraine",
+      "section": "Campaign",
+      "spans": [
+        [
+          18,
+          34
+        ],
+        [
+          181,
+          185
+        ],
+        [
+          438,
+          442
+        ],
+        [
+          569,
+          573
+        ],
+        [
+          578,
+          589
+        ]
+      ],
+      "date": "24 February 2022, 26 February 2022"
+    },
+    {
+      "id": "S33",
+      "pointer": "TEXT_5189",
+      "article": "2022 Russian invasion of Ukraine",
+      "section": "Events",
+      "spans": [
+        [
+          66,
+          77
+        ],
+        [
+          125,
+          137
+        ]
+      ],
+      "date": "24 February 2022"
+    },
+    {
+      "id": "S21",
+      "pointer": "TEXT_35207",
+      "article": "Hostomel",
+      "section": "History",
+      "spans": [
+        [
+          3,
+          19
+        ],
+        [
+          76,
+          84
+        ],
+        [
+          262,
+          270
+        ],
+        [
+          362,
+          373
+        ],
+        [
+          451,
+          459
+        ]
+      ],
+      "date": "24 February 2022, 2022"
+    },
+    {
+      "id": "S22",
+      "pointer": "TEXT_21389",
+      "article": "Battle of Hostomel",
+      "section": "Prelude",
+      "spans": [
+        [
+          3,
+          19
+        ],
+        [
+          117,
+          133
+        ],
+        [
+          268,
+          284
+        ],
+        [
+          321,
+          337
+        ]
+      ],
+      "date": "24 February 2022, 25 February 2022"
+    },
+    {
+      "id": "S13",
+      "pointer": "TEXT_6646",
+      "article": "2024 northern Kharkiv offensive",
+      "section": "Background",
+      "spans": [
+        [
+          3,
+          20
+        ],
+        [
+          169,
+          176
+        ]
+      ],
+      "date": "24 February 2022"
+    },
+    {
+      "id": "S18",
+      "pointer": "TEXT_5207",
+      "article": "2022 Russian invasion of Ukraine",
+      "section": "Events",
+      "spans": [
+        [
+          3,
+          14
+        ],
+        [
+          86,
+          98
+        ]
+      ],
+      "date": "24 February 2022"
+    },
+    {
+      "id": "S41",
+      "pointer": "TEXT_9958",
+      "article": "301st Anti-aircraft Missile Brigade",
+      "section": "History",
+      "spans": [
+        [
+          3,
+          20
+        ],
+        [
+          109,
+          123
+        ]
+      ],
+      "date": "24 February 2022"
+    },
+    {
+      "id": "S17",
+      "pointer": "TEXT_31028",
+      "article": "Eastern front of the Russo-Ukrainian war (2022–present)",
+      "section": "Campaign",
+      "spans": [
+        [
+          18,
+          29
+        ],
+        [
+          160,
+          168
+        ]
+      ],
+      "date": "25 February 2022"
+    },
+    {
+      "id": "S25",
+      "pointer": "TEXT_24007",
+      "article": "Bridges in the Russo-Ukrainian war",
+      "section": "Blocking river crossings",
+      "spans": [
+        [
+          24,
+          37
+        ],
+        [
+          97,
+          104
+        ],
+        [
+          324,
+          331
+        ]
+      ],
+      "date": "February 2022"
+    },
+    {
+      "id": "S29",
+      "pointer": "TEXT_5617",
+      "article": "2022 annexation referendums in Russian-occupied Ukraine",
+      "section": "Zaporizhzhia Oblast",
+      "spans": [
+        [
+          73,
+          89
+        ],
+        [
+          113,
+          122
+        ]
+      ],
+      "date": "27 February 2022"
+    },
+    {
+      "id": "S34",
+      "pointer": "TEXT_4926",
+      "article": "2022 Kharkiv counteroffensive",
+      "section": "Background",
+      "spans": [
+        [
+          98,
+          112
+        ],
+        [
+          222,
+          238
+        ],
+        [
+          252,
+          263
+        ]
+      ],
+      "date": "26 February 2022, 27 February 2022 …"
+    },
+    {
+      "id": "S35",
+      "pointer": "TEXT_5194",
+      "article": "2022 Russian invasion of Ukraine",
+      "section": "Events",
+      "spans": [
+        [
+          332,
+          343
+        ],
+        [
+          525,
+          536
+        ]
+      ],
+      "date": "28 February 2022"
+    },
+    {
+      "id": "S31",
+      "pointer": "TEXT_52906",
+      "article": "Okhtyrka",
+      "section": "History and legends",
+      "spans": [
+        [
+          3,
+          14
+        ],
+        [
+          68,
+          76
+        ],
+        [
+          122,
+          130
+        ]
+      ],
+      "date": "28 February 2022"
+    },
+    {
+      "id": "S40",
+      "pointer": "TEXT_10440",
+      "article": "35th Separate Guards Motor Rifle Brigade",
+      "section": "Invasion of Ukraine",
+      "spans": [
+        [
+          101,
+          110
+        ],
+        [
+          134,
+          150
+        ],
+        [
+          301,
+          310
+        ],
+        [
+          314,
+          325
+        ]
+      ],
+      "date": "26 February 2022, 27 February 2022"
+    },
+    {
+      "id": "S7",
+      "pointer": "TEXT_57171",
+      "article": "Reactions to the 2021–2022 Russo-Ukrainian crisis",
+      "section": "Ukraine",
+      "spans": [
+        [
+          3,
+          19
+        ],
+        [
+          70,
+          89
+        ],
+        [
+          360,
+          376
+        ],
+        [
+          378,
+          387
+        ]
+      ],
+      "date": "19 February 2022, 22 February 2022"
+    },
+    {
+      "id": "S20",
+      "pointer": "TEXT_5098",
+      "article": "2022 Kyiv shopping centre bombing",
+      "section": "Background",
+      "spans": [
+        [
+          0,
+          20
+        ],
+        [
+          40,
+          56
+        ]
+      ],
+      "date": "24 February 2022"
+    },
+    {
+      "id": "S36",
+      "pointer": "TEXT_5185",
+      "article": "2022 Russian invasion of Ukraine",
+      "section": "Events",
+      "spans": [
+        [
+          117,
+          128
+        ],
+        [
+          196,
+          207
+        ],
+        [
+          208,
+          215
+        ]
+      ],
+      "date": "26 February 2022, 27 February 2022"
+    },
+    {
+      "id": "S24",
+      "pointer": "TEXT_17407",
+      "article": "Anti-war protests in Russia (2022–present)",
+      "section": "Street protests",
+      "spans": [
+        [
+          22,
+          33
+        ],
+        [
+          69,
+          75
+        ]
+      ],
+      "date": "25 February 2022"
+    },
+    {
+      "id": "S23",
+      "pointer": "TEXT_5152",
+      "article": "2022 Russian invasion of Ukraine",
+      "spans": [
+        [
+          3,
+          19
+        ],
+        [
+          166,
+          172
+        ]
+      ],
+      "date": "24 February 2022"
+    }
+  ],
+  "sources": [
+    "TEXT_56182",
+    "TEXT_5772",
+    "TEXT_56108",
+    "TEXT_30375",
+    "TEXT_5732",
+    "TEXT_5773",
+    "TEXT_51924",
+    "TEXT_5189",
+    "TEXT_35207",
+    "TEXT_21389",
+    "TEXT_6646",
+    "TEXT_5207",
+    "TEXT_9958",
+    "TEXT_31028",
+    "TEXT_24007",
+    "TEXT_5617",
+    "TEXT_4926",
+    "TEXT_5194",
+    "TEXT_52906",
+    "TEXT_10440",
+    "TEXT_57171",
+    "TEXT_5098",
+    "TEXT_5185",
+    "TEXT_17407",
+    "TEXT_5152"
+  ],
+  "map": {
+    "bbox": [
+      29.28022,
+      43.78641,
+      40.20796,
+      61.40712
+    ],
+    "highlight": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "showing": "discussed",
+    "not_shown": 251
+  },
+  "follow_ups": [
+    "What happened in Hostomel?",
+    "What happened in Kherson?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "① only a date is named (February 2022): answered from the paragraphs of that date",
+    "④ 271 places found (all go on the map); 43 described to the LLM",
+    "④ 2101 more passages didn't fit the 2000-word budget (available for a 'show more' page)"
+  ],
+  "meta": {
+    "question_type": "date",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.98,
+    "search": "normal"
+  }
+}

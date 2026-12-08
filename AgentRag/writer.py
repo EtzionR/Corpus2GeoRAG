@@ -26,7 +26,7 @@ NO_DATA_DISCLAIMER = "No data from the graph — answer from the LLM only."
 MAX_FOLLOW_UPS = 3
 MAX_PASSAGES_PER_CLAIM = 2   # P2-62: "[1, S4, S13, S20, S29]" is unreadable; two clear sources are enough
 
-WRITE_PROMPT = """You write the answer to a question about the Russia-Ukraine war, using ONLY the material
+_WRITE_INTRO = """You write the answer to a question about the Russia-Ukraine war, using ONLY the material
 given: the places found, the people and organizations found, the region overview, and the numbered
 passages from the corpus (Wikipedia articles). Never add facts from your own knowledge.
 
@@ -48,7 +48,10 @@ Write ONE answer, in the shape named on the ANSWER SHAPE line only (the others a
 - drilldown: one focused paragraph about this entity at this place, in date order when dates are given.
 - explain: one or two paragraphs built from the passages: for each place (or each part of the subject),
   say what its passages say, citing them. Don't stop at naming the places or calling them "the strongest".
+"""
 
+# The rules both the normal answer and a deeper search follow (P2-82).
+_RULES = """
 Citing: put a place's number in square brackets right after its name, like Kyiv [5], and passage ids
 after the claim they support, like [S2] or [L1]. Cite at most two passages per claim (the clearest),
 and don't put place numbers and passage ids in the same brackets. Cite only numbers and ids that appear
@@ -62,6 +65,7 @@ a date that no passage carries.
 If a passage is marked LOW-CONFIDENCE, say the corpus only suggests it.
 If the graph's point for a place may be wrong, mention that.
 If the material doesn't answer the question, say so plainly instead of guessing.
+In answered, say whether the material answers the question: "yes", "partly" or "no".
 In places_discussed, list the numbers of the places your answer talks about.
 
 Suggest up to 3 follow-up questions the user could ask next. Each one must name a place, person,
@@ -69,6 +73,23 @@ organization or event that appears in the material above, by its name (not "it" 
 one of these kinds, which the knowledge graph can answer: "Tell me about <name>", "Which places are
 linked to <person, organization or event>?", "Who attacked <place>?", "What happened in <place>?",
 "<person> in <place>". Don't ask for facts the material doesn't hold (populations, definitions, capitals)."""
+
+WRITE_PROMPT = _WRITE_INTRO + _RULES
+
+# Dig deeper (P2-82): the user asked again because the first answer was incomplete; much more text, a stronger model.
+DEEP_PROMPT = """You write the answer to a question about the Russia-Ukraine war, as a DEEPER SEARCH: a first
+answer, from a few passages, didn't fully answer it, and the user asked you to dig deeper. You now get much more
+of the corpus (Wikipedia articles): whole paragraphs from the articles about the question's subjects, and
+paragraphs elsewhere that mention them with the question's words. Use ONLY this material, the places and the
+people and organizations found. Never add facts from your own knowledge.
+
+Read every passage: the answer is often spread out, a name in one passage and the unit, the place or the date
+in another. Put the pieces together and say how they connect. Answer the question directly in the first
+sentence when the passages allow it, then give the facts that support it (who, what, when, where), in one or
+two paragraphs. If the passages answer only part of the question, say which part they answer and which they
+don't. If they don't answer it at all, say so plainly in one or two sentences, and say what the closest thing
+they do cover is.
+""" + _RULES
 
 NO_DATA_PROMPT = """The knowledge graph of the Russia-Ukraine war corpus returned nothing for this question.
 Answer it briefly (2-3 sentences) from general knowledge, or say you don't know. Don't cite anything."""
@@ -79,6 +100,15 @@ class WriteDraft(BaseModel):
     places_discussed: list[int] = Field(default_factory=list,
                                         description="Numbers of the places the answer talks about.")
     follow_ups: list[str] = Field(default_factory=list, description="Up to 3 short follow-up questions.")
+    answered: str = Field(default="yes", description='Does the material answer the question? "yes", "partly" or "no".')
+
+
+def answered_level(value) -> Literal["yes", "partly", "no"]:
+    """The model's "answered" field, read leniently ('"Partly"', "partially", "No." all count)."""
+    v = str(value or "").strip().strip("\"'.").lower()
+    if v.startswith("part"):
+        return "partly"
+    return "no" if v in ("no", "false", "none", "not answered") else "yes"
 
 
 class Answer(BaseModel):
@@ -86,6 +116,7 @@ class Answer(BaseModel):
     status: Literal["answered", "no_data", "out_of_scope", "llm_failed"]
     grounded: bool                                   # True: built from the graph's material
     shape: str
+    answered: Literal["yes", "partly", "no"] = "yes"   # the writer's own view: does the material answer it (P2-82)
     places_discussed: list[int] = Field(default_factory=list)
     passages_cited: list[str] = Field(default_factory=list)
     follow_ups: list[str] = Field(default_factory=list)
@@ -215,8 +246,10 @@ def template_list_answer(pack: EvidencePack) -> str:
     return text + " All of them are on the map."
 
 
-def write(plan: QueryPlan, pack: EvidencePack, llm) -> Answer:
-    """Write the answer for one question from its evidence pack."""
+def write(plan: QueryPlan, pack: EvidencePack, llm, prompt: str = WRITE_PROMPT, step: str = "write",
+          method: str = "function_calling") -> Answer:
+    """Write the answer for one question from its evidence pack. A deeper search passes DEEP_PROMPT, and
+    method="json_schema" for its model (llm_calls.structured_call)."""
     fu = plan.follow_up
     if fu and fu.kind == "item" and fu.item_number and not fu.target_id:   # "number 4" of a 1-place answer
         return Answer(text=f"The previous answer has no place number {fu.item_number}. Ask about one of the "
@@ -233,8 +266,9 @@ def write(plan: QueryPlan, pack: EvidencePack, llm) -> Answer:
     draft = None
     for attempt in (1, 2):   # one retry when the model answers without filling in the structure
         try:
-            draft, call = structured_call(llm, WriteDraft, [("system", WRITE_PROMPT),
-                                                            ("human", render_for_llm(pack, question_for_answer(plan)))], step="write")
+            draft, call = structured_call(llm, WriteDraft, [("system", prompt),
+                                                            ("human", render_for_llm(pack, question_for_answer(plan)))], step=step,
+                                          method=method)
             answer.llm_calls.append(call)
         except (ValidationError, OutputParserException, ValueError) as e:
             answer.notes.append(f"write attempt {attempt} failed ({type(e).__name__})")
@@ -253,6 +287,7 @@ def write(plan: QueryPlan, pack: EvidencePack, llm) -> Answer:
     text, passages, places, removed, capped = check_citations(body, pack)
     numbers = {p.number for p in pack.places}
     answer.text = text
+    answer.answered = answered_level(draft.answered)
     answer.passages_cited, answer.removed_citations = passages, removed
     answer.places_discussed = list(dict.fromkeys([n for n in draft.places_discussed if n in numbers] + places))
     # a follow-up must be a whole question or request (models sometimes cut the last one off)

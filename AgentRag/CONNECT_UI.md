@@ -28,7 +28,7 @@ What's different in the values:
   clears a stale path to the old uncompressed `.json`, so both work.
 
 What's new, to use when you're ready: a "Show citations" toggle (section 6) and the other new
-fields (section 7).
+fields (section 7). New and needing nothing from you: the agent digs deeper by itself (section 8).
 
 ## 1. Your own OpenRouter key
 
@@ -157,10 +157,26 @@ Suggestions, all optional:
   numbers in `places` match the pins.
 - **Follow-ups:** buttons that send the text as a new question.
 
-## 8. Good to know
+## 8. New: the agent digs deeper by itself (nothing to change)
 
-- The agent uses Gemini 2.5 Flash: a question takes 1–6 s and about 0.15 cents, so your OpenRouter
-  key needs a little credit. Without credit it falls back to a free model: much slower.
+Some answers said the corpus doesn't answer the question ("The passages don't name the commander"),
+although the answer is in the corpus, spread over a long article. Now, when an answer falls short
+and the corpus has more about the question's subjects, the agent **digs deeper by itself, in the
+same call**: it reads much more of the articles about those subjects and writes the answer again
+with a stronger model. The answer starts with a notice:
+
+> I dug deeper for this answer, reading more of the corpus about Siege of Mariupol.
+
+Your app needs no change. It's rare (3 of our 37 everyday test questions, mostly hard "who
+commanded …" questions), and such a call takes about 10–11 s (a normal answer 2–5 s), inside your
+45 s timeout. Typing "dig deeper" (or "try harder") also works: it digs into the previous question.
+
+## 9. Good to know
+
+- The agent uses Claude Haiku 5.5 (Gemini 2.5 Flash until OpenRouter dropped it in December 2026): a
+  question takes 2–11 s and about 0.12 cents, so your OpenRouter key needs a little credit. Without
+  credit it falls back to a free model: much slower. A deeper search (section 8) uses Claude Sonnet
+  5.5: about 3 cents.
 - A rate limit or network failure doesn't raise: you get `status: "llm_failed"` (or a short
   template answer for lists) with the places still filled in. Retrying usually works.
 - Errors that do raise are all `AgentError`: `InvalidRequestError` (bad argument),

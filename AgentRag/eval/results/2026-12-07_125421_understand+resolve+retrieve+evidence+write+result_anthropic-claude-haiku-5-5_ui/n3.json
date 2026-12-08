@@ -1,0 +1,1306 @@
+{
+  "answer": "I dug deeper for this answer, reading more of the corpus about Moskva.\n\nThe cruiser Moskva was sunk by Ukrainian R-360 Neptune anti-ship missiles, according to Ukraine, a senior US defense official and, in January 2026, a Russian court. Russia's first account blamed a fire and ammunition explosion, then stormy seas. On 13 April 2022 Odesa governor Maksym Marchenko said Ukrainian forces hit Moskva with two Neptune missiles, which \"caused very serious damage\" [S3]. Presidential adviser Oleksiy Arestovych reported the ship on fire in rough seas [S3]. A senior US defense official said on 15 April that two Neptunes hit the ship, fired apparently from a land-based launcher near Odesa while Moskva was 60–65 nautical miles offshore [S8]. A radar image placed the ship about 80 nautical miles south of Odesa [S5] shortly after the damage occurred, east of Snake Island [5].\n\nThe Russian Ministry of Defence said a fire had caused ammunition to explode, with no mention of a Ukrainian strike. It later said the ship sank while being towed in stormy weather [S4]. However, the video of the ship shows no sign of the storm cited in Russian reports, and naval experts consulted by the BBC considered the damage consistent with a missile attack [S13]. In January 2026, the 2nd Western District Military Court in Moscow formally acknowledged that Ukraine sank the Moskva. It named Colonel Andrii Shubin, commander of the Ukrainian Navy's 406th Artillery Brigade, as having given the orders, and reported 20 crew dead, 24 injured and eight missing [S27] [S36].\n\nThere are supporting factors. Bayraktar TB2 drones were reportedly in the area and may have distracted the ship or provided targeting [S9] [S10]. Analysts said the ship's radar was outdated and might have missed the TB2 [S10]. Some analysts suggested operator fatigue, conscript crews and poor compartmentation contributed [S12]. A modelled scenario suggested eleven Neptunes would have been needed to overwhelm its defences, assuming good damage control [S12]. Experts judged the missiles hit forward, and one said the damage would have punctured the ship's own missiles and intensified the fire [S13]. The passages do not settle how many missiles actually hit beyond the two reported, or how much these factors mattered.",
+  "answer_plain": "I dug deeper for this answer, reading more of the corpus about Moskva.\n\nThe cruiser Moskva was sunk by Ukrainian R-360 Neptune anti-ship missiles, according to Ukraine, a senior US defense official and, in January 2026, a Russian court. Russia's first account blamed a fire and ammunition explosion, then stormy seas. On 13 April 2022 Odesa governor Maksym Marchenko said Ukrainian forces hit Moskva with two Neptune missiles, which \"caused very serious damage\". Presidential adviser Oleksiy Arestovych reported the ship on fire in rough seas. A senior US defense official said on 15 April that two Neptunes hit the ship, fired apparently from a land-based launcher near Odesa while Moskva was 60–65 nautical miles offshore. A radar image placed the ship about 80 nautical miles south of Odesa shortly after the damage occurred, east of Snake Island.\n\nThe Russian Ministry of Defence said a fire had caused ammunition to explode, with no mention of a Ukrainian strike. It later said the ship sank while being towed in stormy weather. However, the video of the ship shows no sign of the storm cited in Russian reports, and naval experts consulted by the BBC considered the damage consistent with a missile attack. In January 2026, the 2nd Western District Military Court in Moscow formally acknowledged that Ukraine sank the Moskva. It named Colonel Andrii Shubin, commander of the Ukrainian Navy's 406th Artillery Brigade, as having given the orders, and reported 20 crew dead, 24 injured and eight missing.\n\nThere are supporting factors. Bayraktar TB2 drones were reportedly in the area and may have distracted the ship or provided targeting. Analysts said the ship's radar was outdated and might have missed the TB2. Some analysts suggested operator fatigue, conscript crews and poor compartmentation contributed. A modelled scenario suggested eleven Neptunes would have been needed to overwhelm its defences, assuming good damage control. Experts judged the missiles hit forward, and one said the damage would have punctured the ship's own missiles and intensified the fire. The passages do not settle how many missiles actually hit beyond the two reported, or how much these factors mattered.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "deeper",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Moskva",
+      "label": "Moskva",
+      "kind": "state",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6063916,
+          55.625578
+        ]
+      },
+      "shape": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                36.8031,
+                55.44083
+              ],
+              [
+                36.86187,
+                55.40103
+              ],
+              [
+                36.84827,
+                55.39208
+              ],
+              [
+                36.85579,
+                55.3805
+              ],
+              [
+                36.98644,
+                55.31559
+              ],
+              [
+                36.99335,
+                55.29104
+              ],
+              [
+                37.02599,
+                55.28437
+              ],
+              [
+                36.95252,
+                55.26484
+              ],
+              [
+                36.95143,
+                55.24565
+              ],
+              [
+                36.93726,
+                55.24161
+              ],
+              [
+                36.98261,
+                55.18047
+              ],
+              [
+                37.01971,
+                55.18295
+              ],
+              [
+                37.01523,
+                55.16
+              ],
+              [
+                37.03921,
+                55.14252
+              ],
+              [
+                37.14208,
+                55.15568
+              ],
+              [
+                37.17134,
+                55.16547
+              ],
+              [
+                37.16336,
+                55.23158
+              ],
+              [
+                37.21421,
+                55.25269
+              ],
+              [
+                37.27016,
+                55.24049
+              ],
+              [
+                37.27156,
+                55.25882
+              ],
+              [
+                37.31697,
+                55.22072
+              ],
+              [
+                37.33441,
+                55.23804
+              ],
+              [
+                37.40532,
+                55.25058
+              ],
+              [
+                37.41799,
+                55.29128
+              ],
+              [
+                37.38273,
+                55.31679
+              ],
+              [
+                37.42782,
+                55.31473
+              ],
+              [
+                37.40511,
+                55.33653
+              ],
+              [
+                37.44309,
+                55.35292
+              ],
+              [
+                37.42757,
+                55.36465
+              ],
+              [
+                37.44711,
+                55.38117
+              ],
+              [
+                37.46547,
+                55.36919
+              ],
+              [
+                37.47054,
+                55.39003
+              ],
+              [
+                37.46729,
+                55.41257
+              ],
+              [
+                37.3736,
+                55.4454
+              ],
+              [
+                37.39103,
+                55.46667
+              ],
+              [
+                37.44647,
+                55.48208
+              ],
+              [
+                37.4579,
+                55.46568
+              ],
+              [
+                37.49672,
+                55.45914
+              ],
+              [
+                37.48577,
+                55.4469
+              ],
+              [
+                37.50304,
+                55.43789
+              ],
+              [
+                37.53839,
+                55.43749
+              ],
+              [
+                37.54475,
+                55.47265
+              ],
+              [
+                37.58336,
+                55.49358
+              ],
+              [
+                37.61135,
+                55.48964
+              ],
+              [
+                37.6081,
+                55.50984
+              ],
+              [
+                37.57845,
+                55.52168
+              ],
+              [
+                37.59849,
+                55.57443
+              ],
+              [
+                37.69092,
+                55.57232
+              ],
+              [
+                37.73217,
+                55.5888
+              ],
+              [
+                37.84114,
+                55.65519
+              ],
+              [
+                37.83252,
+                55.68365
+              ],
+              [
+                37.85689,
+                55.6757
+              ],
+              [
+                37.85818,
+                55.70125
+              ],
+              [
+                37.90701,
+                55.70699
+              ],
+              [
+                37.93981,
+                55.69801
+              ],
+              [
+                37.91329,
+                55.68332
+              ],
+              [
+                37.92047,
+                55.67614
+              ],
+              [
+                37.96338,
+                55.67366
+              ],
+              [
+                37.9602,
+                55.69277
+              ],
+              [
+                37.94472,
+                55.69712
+              ],
+              [
+                37.96743,
+                55.71625
+              ],
+              [
+                37.92359,
+                55.73123
+              ],
+              [
+                37.87245,
+                55.72338
+              ],
+              [
+                37.86424,
+                55.73472
+              ],
+              [
+                37.89095,
+                55.74219
+              ],
+              [
+                37.84265,
+                55.74673
+              ],
+              [
+                37.85068,
+                55.77857
+              ],
+              [
+                37.83605,
+                55.82422
+              ],
+              [
+                37.73156,
+                55.88562
+              ],
+              [
+                37.55592,
+                55.90928
+              ],
+              [
+                37.57443,
+                55.95777
+              ],
+              [
+                37.51923,
+                55.94194
+              ],
+              [
+                37.53632,
+                55.90757
+              ],
+              [
+                37.42666,
+                55.87746
+              ],
+              [
+                37.38992,
+                55.90432
+              ],
+              [
+                37.42246,
+                55.95131
+              ],
+              [
+                37.34157,
+                55.95683
+              ],
+              [
+                37.3541,
+                55.93891
+              ],
+              [
+                37.33132,
+                55.93387
+              ],
+              [
+                37.37782,
+                55.92111
+              ],
+              [
+                37.36177,
+                55.90146
+              ],
+              [
+                37.37736,
+                55.89271
+              ],
+              [
+                37.37125,
+                55.88335
+              ],
+              [
+                37.41143,
+                55.87096
+              ],
+              [
+                37.39456,
+                55.8544
+              ],
+              [
+                37.37493,
+                55.85517
+              ],
+              [
+                37.37749,
+                55.86836
+              ],
+              [
+                37.34588,
+                55.86294
+              ],
+              [
+                37.33208,
+                55.8463
+              ],
+              [
+                37.349,
+                55.84379
+              ],
+              [
+                37.35231,
+                55.82128
+              ],
+              [
+                37.39392,
+                55.82986
+              ],
+              [
+                37.38789,
+                55.80976
+              ],
+              [
+                37.37175,
+                55.80924
+              ],
+              [
+                37.38679,
+                55.80695
+              ],
+              [
+                37.36526,
+                55.77173
+              ],
+              [
+                37.39248,
+                55.70592
+              ],
+              [
+                37.37819,
+                55.69684
+              ],
+              [
+                37.37674,
+                55.71067
+              ],
+              [
+                37.36442,
+                55.7089
+              ],
+              [
+                37.32623,
+                55.68276
+              ],
+              [
+                37.3543,
+                55.67632
+              ],
+              [
+                37.35797,
+                55.69174
+              ],
+              [
+                37.40216,
+                55.69884
+              ],
+              [
+                37.41546,
+                55.66476
+              ],
+              [
+                37.31952,
+                55.66428
+              ],
+              [
+                37.3112,
+                55.64657
+              ],
+              [
+                37.29092,
+                55.65535
+              ],
+              [
+                37.24082,
+                55.64373
+              ],
+              [
+                37.22731,
+                55.61964
+              ],
+              [
+                37.09573,
+                55.60011
+              ],
+              [
+                37.0872,
+                55.59048
+              ],
+              [
+                37.12547,
+                55.54996
+              ],
+              [
+                37.11356,
+                55.53895
+              ],
+              [
+                37.11863,
+                55.51314
+              ],
+              [
+                37.13847,
+                55.51488
+              ],
+              [
+                37.12388,
+                55.49275
+              ],
+              [
+                37.13919,
+                55.47334
+              ],
+              [
+                37.09228,
+                55.46492
+              ],
+              [
+                37.14885,
+                55.43818
+              ],
+              [
+                37.08928,
+                55.44123
+              ],
+              [
+                37.06061,
+                55.46266
+              ],
+              [
+                37.03682,
+                55.46406
+              ],
+              [
+                37.01923,
+                55.44513
+              ],
+              [
+                36.97345,
+                55.45546
+              ],
+              [
+                36.97779,
+                55.49374
+              ],
+              [
+                36.93506,
+                55.49616
+              ],
+              [
+                36.93998,
+                55.51656
+              ],
+              [
+                36.91947,
+                55.50584
+              ],
+              [
+                36.81624,
+                55.50835
+              ],
+              [
+                36.8031,
+                55.44083
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                36.88808,
+                55.73444
+              ],
+              [
+                36.91891,
+                55.73105
+              ],
+              [
+                36.90477,
+                55.74133
+              ],
+              [
+                36.92402,
+                55.73689
+              ],
+              [
+                36.94363,
+                55.75466
+              ],
+              [
+                36.93523,
+                55.73714
+              ],
+              [
+                36.94767,
+                55.73176
+              ],
+              [
+                37.00569,
+                55.73966
+              ],
+              [
+                36.96209,
+                55.72993
+              ],
+              [
+                37.02425,
+                55.70959
+              ],
+              [
+                36.99204,
+                55.71209
+              ],
+              [
+                37.00417,
+                55.70541
+              ],
+              [
+                37.12778,
+                55.72808
+              ],
+              [
+                37.09249,
+                55.74365
+              ],
+              [
+                37.07948,
+                55.73541
+              ],
+              [
+                37.12032,
+                55.73177
+              ],
+              [
+                37.04098,
+                55.71929
+              ],
+              [
+                37.02047,
+                55.74542
+              ],
+              [
+                36.98618,
+                55.74451
+              ],
+              [
+                36.97875,
+                55.76049
+              ],
+              [
+                36.88808,
+                55.73444
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                36.90075,
+                55.31486
+              ],
+              [
+                36.92281,
+                55.32394
+              ],
+              [
+                36.91033,
+                55.3313
+              ],
+              [
+                36.90075,
+                55.31486
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                37.1316,
+                56.01645
+              ],
+              [
+                37.15117,
+                55.99955
+              ],
+              [
+                37.14962,
+                55.96229
+              ],
+              [
+                37.21745,
+                55.94801
+              ],
+              [
+                37.20564,
+                55.96312
+              ],
+              [
+                37.22051,
+                55.98131
+              ],
+              [
+                37.2683,
+                55.96784
+              ],
+              [
+                37.26054,
+                55.99315
+              ],
+              [
+                37.20738,
+                56.01715
+              ],
+              [
+                37.1316,
+                56.01645
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                37.30792,
+                55.79723
+              ],
+              [
+                37.32497,
+                55.7966
+              ],
+              [
+                37.31006,
+                55.79209
+              ],
+              [
+                37.32831,
+                55.78111
+              ],
+              [
+                37.30849,
+                55.77059
+              ],
+              [
+                37.3207,
+                55.76682
+              ],
+              [
+                37.37051,
+                55.78803
+              ],
+              [
+                37.34945,
+                55.80648
+              ],
+              [
+                37.30792,
+                55.79723
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                37.84533,
+                55.81356
+              ],
+              [
+                37.86659,
+                55.80421
+              ],
+              [
+                37.89931,
+                55.81629
+              ],
+              [
+                37.84533,
+                55.81356
+              ]
+            ]
+          ]
+        ]
+      },
+      "why": "30 matching paragraphs",
+      "sources": []
+    },
+    {
+      "number": 2,
+      "id": "Odesa",
+      "label": "Odesa",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7322878,
+          46.4843023
+        ]
+      },
+      "why": "ATTACKED in 4 records; mentioned together in 5 records; 9 matching paragraphs",
+      "sources": [
+        "TEXT_23616",
+        "TEXT_52685",
+        "TEXT_60914",
+        "TEXT_63306",
+        "TEXT_67433",
+        "TEXT_67440",
+        "TEXT_67444",
+        "TEXT_67469",
+        "TEXT_67774"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Russia",
+      "label": "Russia",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "why": "mentioned together in 8 records; 8 matching paragraphs",
+      "sources": [
+        "TEXT_37127",
+        "TEXT_52685",
+        "TEXT_60916",
+        "TEXT_67774",
+        "TEXT_54011",
+        "TEXT_67471",
+        "TEXT_67453",
+        "TEXT_67463"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Ukraine",
+      "label": "Ukraine",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2718321,
+          49.4871968
+        ]
+      },
+      "why": "mentioned together in 6 records; 6 matching paragraphs",
+      "sources": [
+        "TEXT_37127",
+        "TEXT_60922",
+        "TEXT_67466",
+        "TEXT_67774",
+        "TEXT_54011",
+        "TEXT_67469"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Snake Island",
+      "label": "Snake Island",
+      "kind": "islet",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2033074,
+          45.2548067
+        ]
+      },
+      "why": "ATTACKED in 1 record; mentioned together in 3 records; 4 matching paragraphs",
+      "sources": [
+        "TEXT_37127",
+        "TEXT_67774",
+        "TEXT_67777",
+        "TEXT_67471"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "Black Sea",
+      "label": "Black Sea",
+      "kind": "sea",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.9938077,
+          43.872824
+        ]
+      },
+      "why": "PART_OF in 1 record; mentioned together in 2 records; 3 matching paragraphs",
+      "sources": [
+        "TEXT_60922",
+        "TEXT_67774",
+        "TEXT_67463"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Sevastopol",
+      "label": "Sevastopol",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.5220842,
+          44.6054434
+        ]
+      },
+      "why": "mentioned together in 3 records; 3 matching paragraphs",
+      "sources": [
+        "TEXT_60901",
+        "TEXT_67453",
+        "TEXT_67455"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "(no region in the graph)",
+      "count": 13,
+      "places": [
+        3,
+        4,
+        7,
+        8,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        22,
+        24,
+        25
+      ],
+      "children": []
+    },
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 7,
+      "places": [
+        11
+      ],
+      "children": [
+        {
+          "id": "Odesa Oblast",
+          "place_type": "state",
+          "count": 3,
+          "places": [
+            2,
+            5,
+            23
+          ],
+          "children": []
+        },
+        {
+          "id": "Autonomous Republic of Crimea",
+          "place_type": "state",
+          "count": 2,
+          "places": [
+            6,
+            10
+          ],
+          "children": []
+        },
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            20
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 4,
+      "places": [
+        1
+      ],
+      "children": [
+        {
+          "id": "Moskva",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            9
+          ],
+          "children": []
+        },
+        {
+          "id": "Krasnodar Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            19
+          ],
+          "children": []
+        },
+        {
+          "id": "Primorsky Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            27
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "Malta",
+      "place_type": "country",
+      "count": 2,
+      "places": [
+        26,
+        28
+      ],
+      "children": []
+    },
+    {
+      "id": "Moldova",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        18
+      ],
+      "children": []
+    },
+    {
+      "id": "Lithuania",
+      "place_type": "country",
+      "count": 1,
+      "places": [
+        21
+      ],
+      "children": []
+    }
+  ],
+  "entities": [
+    {
+      "id": "Oleksiy Arestovych",
+      "type": "PER",
+      "role": "acts",
+      "records": 5
+    },
+    {
+      "id": "Maksym Marchenko",
+      "type": "PER",
+      "role": "acts",
+      "records": 5
+    },
+    {
+      "id": "Oleksiy Neizhpapa",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Arvydas Anušauskas",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Mevlutoglu",
+      "type": "PER",
+      "role": "acts",
+      "records": 2
+    },
+    {
+      "id": "Russian Ministry of Defence",
+      "type": "ORG",
+      "records": 3
+    },
+    {
+      "id": "Brovdi",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "John Kirby",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Jake Sullivan",
+      "type": "PER",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Ukrainian Navy",
+      "type": "ORG",
+      "records": 2
+    },
+    {
+      "id": "Russian Black Sea Fleet",
+      "type": "ORG",
+      "records": 2
+    },
+    {
+      "id": "Putin",
+      "type": "PER",
+      "records": 1
+    },
+    {
+      "id": "NATO",
+      "type": "ORG",
+      "records": 1
+    },
+    {
+      "id": "Zelenskyy",
+      "type": "PER",
+      "records": 1
+    },
+    {
+      "id": "Russian Defense Ministry",
+      "type": "ORG",
+      "records": 1
+    },
+    {
+      "id": "Black Sea Fleet",
+      "type": "ORG",
+      "records": 1
+    },
+    {
+      "id": "Russian Navy",
+      "type": "ORG",
+      "records": 1
+    },
+    {
+      "id": "Pentagon",
+      "type": "ORG",
+      "records": 1
+    },
+    {
+      "id": "Facebook",
+      "type": "ORG",
+      "records": 1
+    },
+    {
+      "id": "Northern Fleet",
+      "type": "ORG",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "S3",
+      "pointer": "TEXT_67433",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": [
+        [
+          893,
+          899
+        ]
+      ],
+      "date": "13 April 2022, 14 April 2022"
+    },
+    {
+      "id": "S8",
+      "pointer": "TEXT_67440",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": [
+        [
+          498,
+          504
+        ]
+      ]
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_67436",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": [],
+      "date": "13 April 2022"
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_67434",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": []
+    },
+    {
+      "id": "S13",
+      "pointer": "TEXT_67450",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": []
+    },
+    {
+      "id": "S27",
+      "pointer": "TEXT_67473",
+      "article": "Sinking of the Moskva",
+      "section": "Aftermath",
+      "spans": [],
+      "date": "22 January 2026, 2 April 2022"
+    },
+    {
+      "id": "S36",
+      "pointer": "TEXT_60922",
+      "article": "Russian cruiser Moskva",
+      "section": "History",
+      "spans": [
+        [
+          333,
+          339
+        ]
+      ],
+      "date": "January 2026"
+    },
+    {
+      "id": "S9",
+      "pointer": "TEXT_67444",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": [
+        [
+          488,
+          494
+        ]
+      ]
+    },
+    {
+      "id": "S10",
+      "pointer": "TEXT_67445",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": [
+        [
+          323,
+          329
+        ],
+        [
+          357,
+          363
+        ],
+        [
+          641,
+          647
+        ]
+      ]
+    },
+    {
+      "id": "S12",
+      "pointer": "TEXT_67447",
+      "article": "Sinking of the Moskva",
+      "section": "Sinking",
+      "spans": [
+        [
+          534,
+          540
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    "TEXT_67433",
+    "TEXT_67440",
+    "TEXT_67436",
+    "TEXT_67434",
+    "TEXT_67450",
+    "TEXT_67473",
+    "TEXT_60922",
+    "TEXT_67444",
+    "TEXT_67445",
+    "TEXT_67447"
+  ],
+  "map": {
+    "bbox": [
+      36.68667,
+      55.05506,
+      38.08386,
+      56.10461
+    ],
+    "highlight": [
+      5,
+      7,
+      2,
+      6,
+      3,
+      4,
+      1
+    ],
+    "showing": "discussed",
+    "not_shown": 21
+  },
+  "follow_ups": [
+    "What happened at Snake Island?",
+    "Who is Maksym Marchenko?",
+    "Which places are linked to Oleksiy Arestovych?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 28 places found (all go on the map); 27 described to the LLM",
+    "④ dig deeper: 40 whole paragraphs (3994 words of 4000) from 9 articles, the best of 59 that match",
+    "⑤ dug deeper automatically; the first answer was: The Moskva was a Slava-class missile cruiser and flagship of the Russian Black Sea Fleet [S10]. The material does not give one settled cause. The Ukrainian side said Ukrainian Neptune anti-ship missiles hit her and that she then sank. Odesa governor Maksym Marchenko said forces hit her with two R-36"
+  ],
+  "meta": {
+    "question_type": "about",
+    "model": "anthropic/claude-sonnet-5.5",
+    "llm_calls": 3,
+    "cost_usd": 0.035556,
+    "seconds": 8.56,
+    "search": "deeper"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "answer": "No data from the graph — answer from the LLM only. Pasta carbonara is traditionally made by cooking spaghetti or rigatoni until al dente. Meanwhile, whisk together egg yolks (or whole eggs), grated Pecorino Romano and Parmesan, and plenty of black pepper. Crisp diced guanciale (or pancetta) in its own fat, then toss the hot drained pasta with the pork off the heat, add a splash of pasta water, and stir in the egg-cheese mixture quickly so it forms a creamy sauce without scrambling.",
+  "answer_plain": "No data from the graph — answer from the LLM only. Pasta carbonara is traditionally made by cooking spaghetti or rigatoni until al dente. Meanwhile, whisk together egg yolks (or whole eggs), grated Pecorino Romano and Parmesan, and plenty of black pepper. Crisp diced guanciale (or pancetta) in its own fat, then toss the hot drained pasta with the pork off the heat, add a splash of pasta water, and stir in the egg-cheese mixture quickly so it forms a creamy sauce without scrambling.",
+  "status": "out_of_scope",
+  "grounded": false,
+  "shape": "explain",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [],
+  "did_you_mean": [],
+  "notes": [
+    "③ question type 'out_of_scope' has no fixed route; it goes to the LLM tool-loop fallback, which isn't built yet"
+  ],
+  "meta": {
+    "question_type": "out_of_scope",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "search": "normal"
+  }
+}

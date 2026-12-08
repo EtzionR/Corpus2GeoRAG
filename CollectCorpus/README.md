@@ -16,7 +16,7 @@ The scripts' `main()` only parses arguments and calls the same functions
 (`build()`, `update()`, `filter_corpus()`, `export_data_json()`; `summarize()` is in the scripts only).
 [Open in Colab](https://colab.research.google.com/github/arielax-212/Corpus2GeoRAG/blob/main/CollectCorpus/CollectCorpus.ipynb).
 
-**`DATA.json.gz`** in this folder is the output for the next step: the final corpus, **2,285 pages** (2026-10-30),
+**`DATA.json.gz`** in this folder is the output for the next step: the final corpus, **2,286 pages** (2026-10-30, 3 pages refreshed 2026-12-07; see "Refreshing a few pages" below),
 `{title: text}`, in exactly the format of `examples/DATA.json`, compressed with gzip (9 MB; 28 MB uncompressed is
 too big for GitHub):
 ```python
@@ -109,6 +109,19 @@ python -m selector.add_reviewed           # applies the decisions marked in the 
   `cleanup_pages.xlsx` (467 borderline pages in the corpus, weakest first: להוציא / להשאיר). `add_reviewed`
   records the decisions in `selector/manual_decisions.csv` (committed) and rebuilds; run it after every round.
 - The same corpus is built with E5 for comparison (2,216 pages; 2,078 in both).
+
+## Refreshing a few pages (`selector/refresh_pages.py`)
+Brings chosen pages up to date without rebuilding anything: the next steps rerun only on these pages.
+```bash
+python -m selector.refresh_pages --title "2026 Crimean Bridge attacks" --title "2026 Ukrainian counteroffensives"
+```
+- A page in the corpus is downloaded again if its revision changed; a new page enters only if the selector accepts it.
+- Writes `DATA.json(.gz)` and `UPDATE_<date>.json` (`{title: text}`, only the changed pages, for NER and the graph),
+  and logs every refresh in `selector/refreshed_pages.csv`. After a rebuild with `build_final_corpus`, run
+  `python -m selector.refresh_pages --file selector/refreshed_pages.csv` to bring them back.
+- **2026-12-07:** added *2026 Crimean Bridge attacks* (selector: accept, 16 of 21 paragraphs military) and updated
+  *2026 Ukrainian counteroffensives* (Operation Bear Trap, Operation Whale) and *Peace negotiations in the
+  Russo-Ukrainian war (2022–present)*. Corpus: **2,286 pages**. The three pages alone: `updates/UPDATE_2026-12-07.json`.
 
 ## Building the Russia–Ukraine war corpus
 ```bash

@@ -1,0 +1,48 @@
+{
+  "answer": "The Armed Forces of the Russian Federation, commonly called the Russian Armed Forces, are the military of Russia, organised into three service branches (Ground Forces, Navy and Aerospace Forces), three independent combat arms and the Special Operations Forces Command [L1]. Ukraine is a country in Eastern Europe, the second-largest in Europe after Russia, which borders it to the east and northeast; its capital and largest city is Kyiv [L2]. The material does not include a list of places or passages giving the places linked to Russian Armed Forces and Ukraine, so I cannot name the Ukrainian cities connected to Russian military operations. No place numbers, city-level event passages or dates were supplied, and the region overview was not provided, so no concentration of such cities can be described. The answer is therefore not supported by the material as given.",
+  "answer_plain": "The Armed Forces of the Russian Federation, commonly called the Russian Armed Forces, are the military of Russia, organised into three service branches (Ground Forces, Navy and Aerospace Forces), three independent combat arms and the Special Operations Forces Command. Ukraine is a country in Eastern Europe, the second-largest in Europe after Russia, which borders it to the east and northeast; its capital and largest city is Kyiv. The material does not include a list of places or passages giving the places linked to Russian Armed Forces and Ukraine, so I cannot name the Ukrainian cities connected to Russian military operations. No place numbers, city-level event passages or dates were supplied, and the region overview was not provided, so no concentration of such cities can be described. The answer is therefore not supported by the material as given.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "explain",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [],
+  "citations": [
+    {
+      "id": "L1",
+      "pointer": "TEXT_59411",
+      "article": "Russian Armed Forces",
+      "spans": []
+    },
+    {
+      "id": "L2",
+      "pointer": "TEXT_81708",
+      "article": "Ukraine",
+      "spans": []
+    }
+  ],
+  "sources": [
+    "TEXT_59411",
+    "TEXT_81708"
+  ],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "Which places are linked to Russian Armed Forces?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "⑤ dropped follow-ups that name nothing in the material: Who attacked Kharkiv?"
+  ],
+  "meta": {
+    "question_type": "entity_places",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.04,
+    "search": "normal"
+  }
+}

@@ -1230,6 +1230,141 @@ passage dated that day; February 2022 is told day by day; "Drone attacks in Khar
 *Known:* a date is the one written near the text, usually but not always the event's; an event list
 ("battles in 2023") doesn't filter by date yet.
 
+**P2-81. Claude Haiku 5.5, after OpenRouter dropped Gemini 2.5 Flash** (owner's go, 2026-12-07). The app
+stopped answering: `google/gemini-2.5-flash` (P2-68) is gone from OpenRouter's model list. Three
+replacements, each on the 37 questions with no fallback:
+
+| Model | $ a run | s an answer | Unusable plans |
+|---|---|---|---|
+| openai/gpt-4o-mini | 0.023 | 3.8 | 0 |
+| anthropic/claude-haiku-5.5 | 0.045 | 4.7 | 5 |
+| google/gemini-3.1-flash-lite | 0.052 | 3.0 | 0 |
+
+All three keep follow-ups and dates, and all three read q10 without its country filter (1,641 places;
+Gemini 2.5 Flash gave 148). The owner chose Haiku, with the free router kept as the backup. Three
+things found while switching:
+- **The fallback moved into code.** With OpenRouter's `models` list (Haiku, then `openrouter/free`),
+  every call went to a free model (4 to 275 s): each of our calls forces a tool (the structured
+  answer), and OpenRouter then skips the Claude models. `get_llm()` now chains clients with
+  LangChain's `with_fallbacks`: a call that fails (no credit, model gone, outage, timeout) is sent to
+  the free router; a rejected key still stops with `LLMNotConfiguredError`.
+- **A request timeout.** None was set, so a dropped connection waited forever (two eval runs hung).
+  Now 60 s, one retry.
+- **Haiku's formatting slips don't lose the plan.** The 5 unusable plans: a value with quotes inside
+  the string (`"\"locations\""`), a list written as text (`"[\"short_text\"]"`), and a concept
+  candidate of another kind (an event). The planner now reads the first two as meant, and drops such a
+  candidate instead of the whole plan.
+*Measured* (all 37, the code as committed): no unusable plans, every call answered by Haiku, $0.045 a
+run (0.12 cents a question), 5.1 s on average for the questions that use the planner's LLM (at most
+9.7 s). Follow-ups (v9, z2) and dates (d1: 73 places, d2) answer as before. *Known:* q10 as above;
+q5 varies between runs (41 places on Gemini 2.5 Flash, 33 and 0 on Haiku); q9 gives no places, as
+before.
+
+**P2-82. Dig deeper** (owner's idea and go, 2026-12-07). Some answers say the material doesn't
+answer the question although the corpus does: "Who commanded the defence of Mariupol?" read 600 words
+chosen by the graph's links and answered that no passage names the commander, while "Siege of
+Mariupol" and Denys Prokopenko's article name him. A second, slower try (`deep.py`). First built
+as an offer the user accepts; **made automatic the same day** (the update below):
+- **Asked by typing** "dig deeper" or "try harder" with the chat history (the previous question is
+  answered again), or "Dig deeper: <question>". The UI team is asked for a button (CONNECT_UI.md §8):
+  `result.dig_deeper.prompt`.
+- **What it reads.** Steps ① ② ③ as for any question; ④ reads whole paragraphs, up to 4,000 words:
+  those the first answer read, the subjects' own articles, and paragraphs elsewhere that mention a
+  subject together with the question's words. Paragraphs are ranked by those words and the corpus's
+  usual wording of them ("commanded" also finds "led", "general", "in charge"), and a "who" question
+  prefers paragraphs that name a person. They are given in article order. ⑤ uses `DEEP_MODEL` and its
+  own instructions (`DEEP_PROMPT`: read everything, put the pieces together, say which part is
+  answered and which isn't), with the same citation check as any answer.
+- **When it's offered.** The question is about the war and isn't a "where" or list question (the map
+  is that answer); the writer marks its answer `partly` or `no` (a new field), **and** the answer says
+  the passages don't say; and the corpus has at least 3 more paragraphs about the question's subjects.
+  One signal isn't enough: Haiku marks half its answers `partly`, and with either signal the offer came
+  under 9 of the 37 answers. With both, and no offer for "where" questions, 3 (v13, v14, d5). The result gets `dig_deeper`, and the answer ends
+  with a line saying how to ask.
+- **Never for a question outside the corpus.** "Dig deeper" after one gets a reply from code, with no
+  LLM call. A deeper answer doesn't offer to dig deeper again (`meta.search` is `deeper`).
+- Claude Sonnet 5.5 refuses a forced tool call, so the deeper answer asks for a JSON schema instead.
+*Measured* (set `deeper`: 8 hard questions h1–h8, v13, v14, h9 typed with its question, and 3 off-topic
+controls): every first answer to h1–h6, h8, v13 and v14 said the material doesn't fully answer; h7
+(Prigozhin) was answered at once and not offered. Dug deeper with Claude Sonnet 5.5, all 11 answer,
+with no citation removed: Prokopenko for Mariupol, Wagner for Bakhmut, Syrskyi's order of 17 February
+2024 for Avdiivka, Zaluzhnyi for the 2023 counteroffensive, Syrskyi for Kyiv, Delimkhanov for the
+Chechen forces, Gerasimov, five Russian generals with the passages' dates, and Black Sea Fleet
+commanders up to Sergey Pinchuk. The controls were refused with no LLM call. *The deep model*, on the
+same 11 (same first answers, only the deeper answer's model changed):
+
+| `DEEP_MODEL` | Answers found | s (deep call) | $ a deeper answer | Words | Passages cited |
+|---|---|---|---|---|---|
+| anthropic/claude-sonnet-5.5 | 11 | 5.6 (max 6.7) | 0.032 | 241 | 8.5 |
+| google/gemini-3.8-flash | 11 | 9.5 (max 12.4) | 0.011 | 157 | 6.5 |
+| google/gemini-3.6-flash | 11 | about 9 | 0.015 | | |
+| anthropic/claude-haiku-5.5 | 11 | 4.3 (max 6.2) | 0.002 | 183 | 6.3 |
+
+The gain is mostly from reading more of the corpus: every model finds the commanders. Claude Sonnet 5.5
+gives the fullest answers (h4: Zaluzhnyi's plan, Tarnavskyi's southern effort, Zelenskyy's split of the
+brigades) and is the fastest of the stronger models; Haiku is more hedged ("no single overall
+commander, but …"). `DEEP_MODEL` is Claude Sonnet 5.5, with Haiku and the free router behind it: a
+deeper answer takes 6–9 s in all and costs about 3 cents, only when the user asks for it.
+
+*Update: automatic, with a notice* (owner's decision, 2026-12-07). An offer and a button add a step
+users must understand, and the UI shows an answer only when the call returns. So when the check above
+passes, the agent digs deeper in the same call (pipeline `deep_dive="auto"`, what `query()` always uses) and
+the answer starts
+"I dug deeper for this answer, reading more of the corpus about …" (subjects, not countries). The first
+answer's calls are counted in the cost, and it stays in the trace. If the deeper call fails or finds
+nothing more, the first answer stands. Typing "dig deeper" still works, for a question the check passed
+over. **For the MVP the UI team is asked for nothing** (owner): a deeper answer just takes longer
+(about 10 s) and says so. The pipeline also has `deep_dive="later"` (the first answer at once, with
+`dig_deeper`, then the deeper one when asked) and `"off"`, tested but not exposed in `query()`: kept
+for later UI work (ideas list).
+- **Reading, fixed on 10 new hard questions** (set `deeper_new`). Two of them failed because what
+  was read was the wrong text: "Snake Island" lost to "Ukraine" (14,395 paragraphs), and the articles
+  named after a subject ("Snake Island campaign", "Battle of Vuhledar") weren't read. Now: events named
+  after a subject (not after a country) are read; a subject in over 2,000 paragraphs is broad, and a
+  paragraph found only through it is dropped when there's a narrower one; with only broad subjects,
+  articles whose title has the question's words ("List of Russian generals killed …"). The first
+  automatic run showed three more faults, now fixed: a deeper answer could lose what the first one read
+  (z2 lost the Oval Office meeting), so those paragraphs come first (up to half the budget); the main
+  event article gets up to 40% (the question's own event, else the event article with most paragraphs
+  that match: "Battle of Avdiivka (2023–2024)", not "(2017)"); and a paragraph naming two of the
+  question's subjects ranks higher, by its text too ("Chechen" is linked in only 7 paragraphs).
+- *Measured* (all 82, 2026-12-07, `eval/results/2026-12-07_125421_*`): it dug into 3 of the 37
+  everyday questions (z2, v13, d5; each answer fuller) and 18 of the 19 hard ones (h7 was answered at
+  once). 15 found the answer: Prokopenko, Wagner, Syrskyi (Avdiivka, Kyiv, Kursk), Zaluzhnyi and
+  Tarnavskyi, Delimkhanov, four named generals, Sokolov, Kovalchuk, Neptune, Dvornikov then Surovikin
+  then Gerasimov, the 13 border guards of the Izmail Border Detachment, the 76th Division's 234th
+  Regiment and the 64th Brigade at Bucha, Muradov. 3 say what the corpus doesn't name (one commander
+  for Sievierodonetsk, who ordered the Kramatorsk strike, who blew up the Kakhovka Dam) and give what
+  it has. No citation was removed. A deeper call takes 5.9 s on average (9.1 at most) and costs 3.4
+  cents; a whole question that digs, timed outside the harness, 10.6 s.
+- **The model stays Claude Sonnet 5.5** (the owner: fine for the POC if the cost stays small). Every model found the facts; Sonnet writes the
+  fullest answers and is the fastest of the stronger ones. The cost stays small because digging is
+  rare and bounded: only when the first answer falls short, at most 4,000 words, never twice into one
+  question, never outside the corpus. On the everyday questions that's about 0.4 cents a question on
+  average (0.12 without). Claude Haiku 5.5 (0.2 cents a dig, more hedged answers) is a one-line change
+  (`DEEP_MODEL` in `agent.py`) if the budget needs it.
+
+*Update: no digging for overviews (owner's go), and a slow region lookup fixed* (2026-12-08). The UI team
+found the app slower. Timed the way the UI calls the agent, the UI's own work was 0.1–0.2 s a question;
+the time was ours:
+- **"What happened in Kharkiv?" dug deeper every time** (18–20 s, a Sonnet call). An overview never
+  covers everything, so Haiku's first answer nearly always notes a gap, and the check above passes.
+  Digging was meant for a question that asks one fact. Now `deep.is_overview()` (the question's
+  wording: "What happened in/on …", "What's going on …", "Tell me (more) about …", "What do you know
+  about …", "Describe …", "Overview/summary/history of …") skips the automatic dig; "Who commanded
+  …?", "Which units …?", "What sank the Moskva?", "Tell me who …" still dig, and typing "dig deeper"
+  works on any question. Of the 82 test questions, 9 are overviews; only z2 dug before, and its first
+  answer already has the Oval Office meeting. Kharkiv: 18–20 s → 8.9 s.
+- **Grouping the places by region took 4–5 s** on a big place. `parents()` found each place's INSIDE
+  parent by scanning its links, so every place's chain scanned Ukraine's tens of thousands of links
+  again (604 lookups, 4.2 million links for Kharkiv). The parent is now remembered per graph
+  (`graph_tools.inside_parent()`): the same chains for all 15,556 places, 5.0 s → 0.16 s for 3,000 of
+  them. Bakhmut: 8–9.5 s → 6.8 s.
+- What's left in an overview is mostly Haiku writing a long answer (about 1,000 tokens, 5 s). Asking
+  for shorter answers would save 2–3 s; not done (ideas list).
+- Box questions ("drone attacks in this area") take 4.4–7.4 s and never dug; a big box returns every
+  place (209 for Donbas), which the browser then draws (not in these timings).
+
 ### ④ Evidence pack
 
 **P2-15. Choosing the least text that answers.**
@@ -1317,3 +1452,6 @@ Things we chose not to do yet, kept here so we can pick them up if the results c
 | v14 ("head of the Russian military"): when the Russian Armed Forces have no LEADS records, search the linked organizations of the same country first (General Staff holds Gerasimov's) | ③ Retrieve | Seen on the graph with dates (P2-79); not a project question | 2026-11-20 |
 | An event list with a period ("battles in 2023"): keep the events whose article is dated in it | ③ Retrieve | After the presentation (P2-80) | 2026-11-20 |
 | q10: a `common` question whose text says "country" gets the country filter even when the plan doesn't (one line in `_common`); the planner adds it in 2 of 6 tries | ③ Retrieve | Owner to decide (P2-79) | 2026-11-20 |
+| A cheaper `DEEP_MODEL`: Claude Haiku 5.5 (0.2 cents a dig, more hedged) or Gemini 3.8 Flash (1.1 cents, slower), one line in `agent.py` | ⑤ Write (dig deeper) | Owner: Claude Sonnet 5.5 for the MVP presentation, then switch (P2-82) | 2026-12-07 |
+| Show the first answer while the agent digs deeper (`deep_dive="later"` exists in the pipeline: the UI shows the first answer, then sends `dig_deeper.prompt`), or a "Dig deeper" button | UI + ⑥ | Owner: not for the MVP; the UI team isn't asked to change anything (P2-82) | 2026-12-07 |
+| Shorter answers for overviews (Haiku writes about 1,000 tokens, 5 s, for "What happened in Kharkiv?"): a length limit in the writer's instructions would save 2–3 s | ⑤ Write | Suggested to the owner; not done (P2-82 update) | 2026-12-08 |

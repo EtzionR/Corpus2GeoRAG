@@ -1,0 +1,1146 @@
+{
+  "answer": "The material names Russia as the main attacker of Mariupol [2]. Ukraine accused Russia of bombing a hospital sheltering 300 people in Mariupol in April 2022 [S2], and during the Russian siege the Red Cross called the situation \"apocalyptic\" while Ukrainian authorities accused Russia of engineering a humanitarian crisis [S14]. On 3 May 2022 Russian forces restarted their attacks on the Azovstal steel plant [S6]. Pro-Russian separatist forces also shelled places in the Mariupol region, such as Shyrokyne and Vodiane, in 2017 and 2018 [S5][S26]. Donetsk People's Republic (DPR) forces launched an attack on Mariupol from Shyrokyne on 24 January 2015 [S28]. The material does not give a single attacker for every episode, and the Azov Brigade is described as having helped retake Mariupol in 2014 [S4], which is not an attack on the city.",
+  "answer_plain": "The material names Russia as the main attacker of Mariupol. Ukraine accused Russia of bombing a hospital sheltering 300 people in Mariupol in April 2022, and during the Russian siege the Red Cross called the situation \"apocalyptic\" while Ukrainian authorities accused Russia of engineering a humanitarian crisis. On 3 May 2022 Russian forces restarted their attacks on the Azovstal steel plant. Pro-Russian separatist forces also shelled places in the Mariupol region, such as Shyrokyne and Vodiane, in 2017 and 2018. Donetsk People's Republic (DPR) forces launched an attack on Mariupol from Shyrokyne on 24 January 2015. The material does not give a single attacker for every episode, and the Azov Brigade is described as having helped retake Mariupol in 2014, which is not an attack on the city.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "fact",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Mariupol",
+      "label": "Mariupol",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5499621,
+          47.0957648
+        ]
+      },
+      "shape": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.46553,
+              47.1458
+            ],
+            [
+              37.47232,
+              47.11233
+            ],
+            [
+              37.47455,
+              47.09622
+            ],
+            [
+              37.48067,
+              47.09771
+            ],
+            [
+              37.48393,
+              47.08186
+            ],
+            [
+              37.48125,
+              47.07923
+            ],
+            [
+              37.47844,
+              47.07888
+            ],
+            [
+              37.47952,
+              47.07251
+            ],
+            [
+              37.47148,
+              47.07192
+            ],
+            [
+              37.47068,
+              47.07121
+            ],
+            [
+              37.47131,
+              47.06841
+            ],
+            [
+              37.46662,
+              47.06749
+            ],
+            [
+              37.4675,
+              47.06399
+            ],
+            [
+              37.47798,
+              47.06462
+            ],
+            [
+              37.47826,
+              47.06263
+            ],
+            [
+              37.47665,
+              47.05731
+            ],
+            [
+              37.47966,
+              47.05396
+            ],
+            [
+              37.48128,
+              47.05322
+            ],
+            [
+              37.48067,
+              47.05213
+            ],
+            [
+              37.47401,
+              47.04787
+            ],
+            [
+              37.48006,
+              47.04496
+            ],
+            [
+              37.47087,
+              47.03587
+            ],
+            [
+              37.47548,
+              47.03523
+            ],
+            [
+              37.4711,
+              47.0289
+            ],
+            [
+              37.47433,
+              47.02761
+            ],
+            [
+              37.48843,
+              47.03874
+            ],
+            [
+              37.50121,
+              47.04025
+            ],
+            [
+              37.51852,
+              47.04656
+            ],
+            [
+              37.52503,
+              47.05012
+            ],
+            [
+              37.52641,
+              47.05208
+            ],
+            [
+              37.52598,
+              47.05476
+            ],
+            [
+              37.52279,
+              47.06328
+            ],
+            [
+              37.52264,
+              47.06727
+            ],
+            [
+              37.52384,
+              47.07146
+            ],
+            [
+              37.52926,
+              47.07528
+            ],
+            [
+              37.54639,
+              47.08019
+            ],
+            [
+              37.56352,
+              47.08275
+            ],
+            [
+              37.57351,
+              47.08233
+            ],
+            [
+              37.58927,
+              47.0764
+            ],
+            [
+              37.59435,
+              47.07743
+            ],
+            [
+              37.60162,
+              47.08233
+            ],
+            [
+              37.60493,
+              47.0834
+            ],
+            [
+              37.60921,
+              47.08306
+            ],
+            [
+              37.62023,
+              47.08604
+            ],
+            [
+              37.6236,
+              47.08837
+            ],
+            [
+              37.62713,
+              47.09314
+            ],
+            [
+              37.62922,
+              47.09391
+            ],
+            [
+              37.6337,
+              47.09259
+            ],
+            [
+              37.65183,
+              47.08998
+            ],
+            [
+              37.66887,
+              47.08562
+            ],
+            [
+              37.68361,
+              47.08076
+            ],
+            [
+              37.71148,
+              47.07995
+            ],
+            [
+              37.73754,
+              47.0827
+            ],
+            [
+              37.75547,
+              47.08594
+            ],
+            [
+              37.75521,
+              47.08821
+            ],
+            [
+              37.75108,
+              47.08952
+            ],
+            [
+              37.75103,
+              47.09073
+            ],
+            [
+              37.74776,
+              47.09139
+            ],
+            [
+              37.74566,
+              47.0898
+            ],
+            [
+              37.74343,
+              47.09012
+            ],
+            [
+              37.74304,
+              47.09307
+            ],
+            [
+              37.74138,
+              47.093
+            ],
+            [
+              37.7399,
+              47.09026
+            ],
+            [
+              37.7353,
+              47.0908
+            ],
+            [
+              37.73487,
+              47.09501
+            ],
+            [
+              37.7333,
+              47.09427
+            ],
+            [
+              37.72668,
+              47.09534
+            ],
+            [
+              37.72655,
+              47.09442
+            ],
+            [
+              37.72434,
+              47.09335
+            ],
+            [
+              37.72311,
+              47.09347
+            ],
+            [
+              37.72216,
+              47.09462
+            ],
+            [
+              37.71857,
+              47.09484
+            ],
+            [
+              37.71636,
+              47.09359
+            ],
+            [
+              37.71276,
+              47.09297
+            ],
+            [
+              37.7041,
+              47.09459
+            ],
+            [
+              37.69832,
+              47.09462
+            ],
+            [
+              37.69672,
+              47.09538
+            ],
+            [
+              37.69463,
+              47.09478
+            ],
+            [
+              37.68506,
+              47.09602
+            ],
+            [
+              37.67059,
+              47.09471
+            ],
+            [
+              37.67013,
+              47.09855
+            ],
+            [
+              37.67231,
+              47.09849
+            ],
+            [
+              37.67475,
+              47.10148
+            ],
+            [
+              37.67243,
+              47.10426
+            ],
+            [
+              37.6786,
+              47.10906
+            ],
+            [
+              37.67942,
+              47.10882
+            ],
+            [
+              37.68145,
+              47.11246
+            ],
+            [
+              37.68343,
+              47.11321
+            ],
+            [
+              37.6846,
+              47.11215
+            ],
+            [
+              37.69016,
+              47.11567
+            ],
+            [
+              37.69484,
+              47.11751
+            ],
+            [
+              37.69006,
+              47.12786
+            ],
+            [
+              37.68682,
+              47.13116
+            ],
+            [
+              37.67456,
+              47.12981
+            ],
+            [
+              37.67674,
+              47.13094
+            ],
+            [
+              37.67571,
+              47.13236
+            ],
+            [
+              37.67481,
+              47.13207
+            ],
+            [
+              37.67272,
+              47.13474
+            ],
+            [
+              37.66796,
+              47.13323
+            ],
+            [
+              37.66032,
+              47.13634
+            ],
+            [
+              37.65366,
+              47.13241
+            ],
+            [
+              37.65067,
+              47.13612
+            ],
+            [
+              37.64828,
+              47.13317
+            ],
+            [
+              37.64685,
+              47.13398
+            ],
+            [
+              37.64766,
+              47.13472
+            ],
+            [
+              37.6458,
+              47.13499
+            ],
+            [
+              37.64373,
+              47.13299
+            ],
+            [
+              37.64156,
+              47.13224
+            ],
+            [
+              37.63999,
+              47.13436
+            ],
+            [
+              37.63209,
+              47.13802
+            ],
+            [
+              37.64021,
+              47.13898
+            ],
+            [
+              37.63631,
+              47.1438
+            ],
+            [
+              37.64285,
+              47.1467
+            ],
+            [
+              37.6423,
+              47.14724
+            ],
+            [
+              37.6443,
+              47.14882
+            ],
+            [
+              37.64388,
+              47.14941
+            ],
+            [
+              37.64876,
+              47.15168
+            ],
+            [
+              37.65278,
+              47.14761
+            ],
+            [
+              37.65437,
+              47.15135
+            ],
+            [
+              37.6537,
+              47.15407
+            ],
+            [
+              37.65194,
+              47.15339
+            ],
+            [
+              37.65024,
+              47.15445
+            ],
+            [
+              37.65063,
+              47.15518
+            ],
+            [
+              37.64694,
+              47.1563
+            ],
+            [
+              37.6425,
+              47.14962
+            ],
+            [
+              37.64129,
+              47.15055
+            ],
+            [
+              37.64075,
+              47.15261
+            ],
+            [
+              37.635,
+              47.15184
+            ],
+            [
+              37.63443,
+              47.15266
+            ],
+            [
+              37.63261,
+              47.15262
+            ],
+            [
+              37.63238,
+              47.15334
+            ],
+            [
+              37.63075,
+              47.15319
+            ],
+            [
+              37.63399,
+              47.15991
+            ],
+            [
+              37.62348,
+              47.16254
+            ],
+            [
+              37.6242,
+              47.16391
+            ],
+            [
+              37.61653,
+              47.16569
+            ],
+            [
+              37.6061,
+              47.16288
+            ],
+            [
+              37.6042,
+              47.16134
+            ],
+            [
+              37.59083,
+              47.16842
+            ],
+            [
+              37.58312,
+              47.16977
+            ],
+            [
+              37.58456,
+              47.17248
+            ],
+            [
+              37.58856,
+              47.17499
+            ],
+            [
+              37.59025,
+              47.17973
+            ],
+            [
+              37.56988,
+              47.1845
+            ],
+            [
+              37.57479,
+              47.1933
+            ],
+            [
+              37.58219,
+              47.20181
+            ],
+            [
+              37.58257,
+              47.20558
+            ],
+            [
+              37.5785,
+              47.21708
+            ],
+            [
+              37.57929,
+              47.22
+            ],
+            [
+              37.57734,
+              47.2202
+            ],
+            [
+              37.57691,
+              47.21605
+            ],
+            [
+              37.57219,
+              47.21663
+            ],
+            [
+              37.57158,
+              47.2169
+            ],
+            [
+              37.57407,
+              47.21996
+            ],
+            [
+              37.5649,
+              47.2211
+            ],
+            [
+              37.56134,
+              47.21864
+            ],
+            [
+              37.55787,
+              47.22067
+            ],
+            [
+              37.5569,
+              47.2223
+            ],
+            [
+              37.50915,
+              47.22949
+            ],
+            [
+              37.50195,
+              47.22521
+            ],
+            [
+              37.50352,
+              47.22366
+            ],
+            [
+              37.50011,
+              47.21633
+            ],
+            [
+              37.50246,
+              47.21379
+            ],
+            [
+              37.50352,
+              47.21113
+            ],
+            [
+              37.50288,
+              47.20844
+            ],
+            [
+              37.49858,
+              47.20117
+            ],
+            [
+              37.49869,
+              47.19548
+            ],
+            [
+              37.50578,
+              47.1881
+            ],
+            [
+              37.50905,
+              47.18188
+            ],
+            [
+              37.51032,
+              47.17706
+            ],
+            [
+              37.50912,
+              47.17586
+            ],
+            [
+              37.50192,
+              47.17522
+            ],
+            [
+              37.50102,
+              47.17232
+            ],
+            [
+              37.50161,
+              47.1694
+            ],
+            [
+              37.49851,
+              47.16745
+            ],
+            [
+              37.50075,
+              47.16515
+            ],
+            [
+              37.50105,
+              47.16346
+            ],
+            [
+              37.50196,
+              47.16346
+            ],
+            [
+              37.50181,
+              47.1625
+            ],
+            [
+              37.50261,
+              47.1624
+            ],
+            [
+              37.50148,
+              47.15991
+            ],
+            [
+              37.50338,
+              47.1575
+            ],
+            [
+              37.5005,
+              47.15691
+            ],
+            [
+              37.49928,
+              47.15397
+            ],
+            [
+              37.49535,
+              47.15338
+            ],
+            [
+              37.49255,
+              47.14987
+            ],
+            [
+              37.46831,
+              47.14908
+            ],
+            [
+              37.46553,
+              47.1458
+            ]
+          ]
+        ]
+      },
+      "why": "1004 matching paragraphs",
+      "sources": [
+        "TEXT_46541"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Russia",
+      "label": "Russia",
+      "kind": "country",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7453061,
+          64.6863136
+        ]
+      },
+      "why": "ATTACKED in 22 records; 22 matching paragraphs",
+      "sources": [
+        "TEXT_19036",
+        "TEXT_19043",
+        "TEXT_24855",
+        "TEXT_31056",
+        "TEXT_31058",
+        "TEXT_31088",
+        "TEXT_32271",
+        "TEXT_34378",
+        "TEXT_34379",
+        "TEXT_34935"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Vodiane",
+      "label": "Vodiane",
+      "kind": "village",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2511582,
+          48.0670233
+        ]
+      },
+      "why": "ATTACKED in 21 records; 21 matching paragraphs",
+      "sources": [
+        "TEXT_80259",
+        "TEXT_80262",
+        "TEXT_80266",
+        "TEXT_80267",
+        "TEXT_80268",
+        "TEXT_80269",
+        "TEXT_80273",
+        "TEXT_80274",
+        "TEXT_80278",
+        "TEXT_80290"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Shyrokyne",
+      "label": "Shyrokyne",
+      "kind": "village",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.81769,
+          47.09822
+        ]
+      },
+      "why": "ATTACKED in 13 records; 13 matching paragraphs",
+      "sources": [
+        "TEXT_46571",
+        "TEXT_80262",
+        "TEXT_80267",
+        "TEXT_80269",
+        "TEXT_80280",
+        "TEXT_80290",
+        "TEXT_80298",
+        "TEXT_80317",
+        "TEXT_80323",
+        "TEXT_80334"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 23,
+      "places": [
+        16
+      ],
+      "children": [
+        {
+          "id": "Donetsk Oblast",
+          "place_type": "state",
+          "count": 18,
+          "places": [
+            1,
+            4,
+            5,
+            6,
+            8,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17,
+            19,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27
+          ],
+          "children": []
+        },
+        {
+          "id": "Dnipropetrovsk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            3
+          ],
+          "children": []
+        },
+        {
+          "id": "Chernihiv Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            7
+          ],
+          "children": []
+        },
+        {
+          "id": "Zaporizhzhia Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            18
+          ],
+          "children": []
+        },
+        {
+          "id": "Luhansk Oblast",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            24
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "(no region in the graph)",
+      "count": 3,
+      "places": [
+        2,
+        9,
+        10
+      ],
+      "children": []
+    },
+    {
+      "id": "Russia",
+      "place_type": "country",
+      "count": 1,
+      "places": [],
+      "children": [
+        {
+          "id": "Stavropol Krai",
+          "place_type": "state",
+          "count": 1,
+          "places": [
+            20
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "DPR",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Azov Battalion",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    },
+    {
+      "id": "Azov Brigade",
+      "type": "ORG",
+      "role": "acts",
+      "records": 1
+    }
+  ],
+  "citations": [
+    {
+      "id": "S2",
+      "pointer": "TEXT_79232",
+      "article": "Timeline of the Russo-Ukrainian war (8 April – 28 August 2022)",
+      "section": "April 2022",
+      "spans": [
+        [
+          70,
+          78
+        ],
+        [
+          16,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "S14",
+      "pointer": "TEXT_67125",
+      "article": "Siege of Mariupol",
+      "spans": [
+        [
+          67,
+          75
+        ],
+        [
+          129,
+          135
+        ]
+      ]
+    },
+    {
+      "id": "S6",
+      "pointer": "TEXT_18918",
+      "article": "Azov Brigade",
+      "section": "History",
+      "spans": [
+        [
+          68,
+          76
+        ],
+        [
+          32,
+          40
+        ]
+      ],
+      "date": "3 May 2022"
+    },
+    {
+      "id": "S5",
+      "pointer": "TEXT_80262",
+      "article": "Timeline of the war in Donbas (2017)",
+      "section": "January–March",
+      "spans": [
+        [
+          1637,
+          1645
+        ],
+        [
+          1695,
+          1702
+        ]
+      ]
+    },
+    {
+      "id": "S26",
+      "pointer": "TEXT_80290",
+      "article": "Timeline of the war in Donbas (2017)",
+      "section": "July–September",
+      "spans": [
+        [
+          617,
+          625
+        ],
+        [
+          674,
+          683
+        ]
+      ]
+    },
+    {
+      "id": "S28",
+      "pointer": "TEXT_87813",
+      "article": "War in Donbas",
+      "section": "Russian invasions and first Minsk agreement (2014–2015)",
+      "spans": [
+        [
+          148,
+          156
+        ],
+        [
+          162,
+          171
+        ]
+      ],
+      "date": "24 January 2015"
+    },
+    {
+      "id": "S4",
+      "pointer": "TEXT_61275",
+      "article": "Russian information war against Ukraine",
+      "section": "Timeline",
+      "spans": [
+        [
+          60,
+          68
+        ],
+        [
+          23,
+          30
+        ]
+      ],
+      "date": "June – August 2014"
+    }
+  ],
+  "sources": [
+    "TEXT_79232",
+    "TEXT_67125",
+    "TEXT_18918",
+    "TEXT_80262",
+    "TEXT_80290",
+    "TEXT_87813",
+    "TEXT_61275"
+  ],
+  "map": {
+    "bbox": [
+      37.43654,
+      47.00742,
+      37.78446,
+      47.24968
+    ],
+    "highlight": [
+      1,
+      2,
+      4,
+      3
+    ],
+    "showing": "discussed",
+    "not_shown": 23
+  },
+  "follow_ups": [
+    "Who attacked Azovstal?",
+    "Which places are linked to DPR?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 27 places found (all go on the map); 0 described to the LLM",
+    "④ 67 more passages didn't fit the 600-word budget (available for a 'show more' page)"
+  ],
+  "meta": {
+    "question_type": "relation",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.08,
+    "search": "normal"
+  }
+}

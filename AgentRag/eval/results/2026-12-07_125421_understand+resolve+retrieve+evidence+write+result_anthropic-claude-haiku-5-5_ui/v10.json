@@ -1,0 +1,785 @@
+{
+  "answer": "The map point sits in central Kyiv, Ukraine, and the material holds no summary passage that describes the area itself. 34 places lie within 1000 m, all in Ukraine. The strongest few are Independence Square [1], Kyiv [2] (the city itself, with the most matching paragraphs), and Khreshchatyk Street [3], which runs close to the point. The region overview places all 34 in Ukraine, so the list does not break down further by district.",
+  "answer_plain": "The map point sits in central Kyiv, Ukraine, and the material holds no summary passage that describes the area itself. 34 places lie within 1000 m, all in Ukraine. The strongest few are Independence Square, Kyiv (the city itself, with the most matching paragraphs), and Khreshchatyk Street, which runs close to the point. The region overview places all 34 in Ukraine, so the list does not break down further by district.",
+  "status": "answered",
+  "grounded": true,
+  "shape": "list",
+  "geo_locations": [
+    {
+      "number": 1,
+      "id": "Independence Square",
+      "label": "Independence Square",
+      "kind": "square",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5240622,
+          50.4502431
+        ]
+      },
+      "why": "50 m away; 96 matching paragraphs",
+      "sources": [
+        "TEXT_431",
+        "TEXT_3948",
+        "TEXT_17771",
+        "TEXT_29845",
+        "TEXT_29857",
+        "TEXT_29890",
+        "TEXT_29899",
+        "TEXT_30060",
+        "TEXT_31402",
+        "TEXT_31403"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "Kyiv",
+      "label": "Kyiv",
+      "kind": "city",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5241361,
+          50.4500336
+        ]
+      },
+      "why": "53 m away; 2478 matching paragraphs",
+      "sources": [
+        "TEXT_75",
+        "TEXT_95",
+        "TEXT_96",
+        "TEXT_106",
+        "TEXT_109",
+        "TEXT_115",
+        "TEXT_151",
+        "TEXT_323",
+        "TEXT_384",
+        "TEXT_401"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "Khreshchatyk Street",
+      "label": "Khreshchatyk Street",
+      "kind": "road",
+      "role": "primary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5252117,
+          50.4507937
+        ]
+      },
+      "why": "150 m away; 6 matching paragraphs",
+      "sources": [
+        "TEXT_431",
+        "TEXT_40282",
+        "TEXT_40318",
+        "TEXT_45564",
+        "TEXT_74102",
+        "TEXT_85370"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "Ukraine Hotel",
+      "label": "Ukraine Hotel",
+      "kind": "tourism",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5271623,
+          50.4485578
+        ]
+      },
+      "why": "317 m away; 1 matching paragraphs",
+      "uncertain": "geocoded as a tourism with importance 0.36",
+      "sources": [
+        "TEXT_45564"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "Georgia–Ukraine",
+      "label": "Georgia–Ukraine",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5264739,
+          50.4522411
+        ]
+      },
+      "why": "323 m away; 1 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_34156"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "October Palace",
+      "label": "October Palace",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5279579,
+          50.449862
+        ]
+      },
+      "why": "324 m away; 3 matching paragraphs",
+      "sources": [
+        "TEXT_40311",
+        "TEXT_57634",
+        "TEXT_57656"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "Khreschatyk",
+      "label": "Khreschatyk",
+      "kind": "railway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5229456,
+          50.4471871
+        ]
+      },
+      "why": "325 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_74011"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "European Square",
+      "label": "European Square",
+      "kind": "square",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5275356,
+          50.4522239
+        ]
+      },
+      "why": "376 m away; 5 matching paragraphs",
+      "sources": [
+        "TEXT_3959",
+        "TEXT_3976",
+        "TEXT_29862",
+        "TEXT_40302",
+        "TEXT_73991"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "Mykhaila Hrushevskoho",
+      "label": "Mykhaila Hrushevskoho",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5286384,
+          50.4512856
+        ]
+      },
+      "why": "394 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_40281"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "Ukrainian House",
+      "label": "Ukrainian House",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.526772,
+          50.4532095
+        ]
+      },
+      "why": "420 m away; 6 matching paragraphs",
+      "uncertain": "geocoded as a amenity with importance 0.00",
+      "sources": [
+        "TEXT_3950",
+        "TEXT_28473",
+        "TEXT_31526",
+        "TEXT_57656",
+        "TEXT_79731",
+        "TEXT_86841"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "Valeriy Lobanovskyi Dynamo Stadium",
+      "label": "Valeriy Lobanovskyi Dynamo Stadium",
+      "kind": "leisure",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5313164,
+          50.4507026
+        ]
+      },
+      "why": "564 m away; 3 matching paragraphs",
+      "sources": [
+        "TEXT_3936",
+        "TEXT_40327",
+        "TEXT_45558"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "Volodymyrska Street",
+      "label": "Volodymyrska Street",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5164892,
+          50.4531567
+        ]
+      },
+      "why": "596 m away; 2 matching paragraphs",
+      "sources": [
+        "TEXT_57307",
+        "TEXT_65591"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "Ivan Franko Square",
+      "label": "Ivan Franko Square",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5283583,
+          50.445645
+        ]
+      },
+      "why": "607 m away; 2 matching paragraphs",
+      "sources": [
+        "TEXT_56469",
+        "TEXT_56475"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "State Border of Ukraine",
+      "label": "State Border of Ukraine",
+      "kind": "office",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5147798,
+          50.4509745
+        ]
+      },
+      "why": "618 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_43475"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "Mykhailivska Square",
+      "label": "Mykhailivska Square",
+      "kind": "square",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5209612,
+          50.4554678
+        ]
+      },
+      "why": "621 m away; 6 matching paragraphs",
+      "sources": [
+        "TEXT_434",
+        "TEXT_28516",
+        "TEXT_28519",
+        "TEXT_29874",
+        "TEXT_40302",
+        "TEXT_73561"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "St. Michael's Square",
+      "label": "St. Michael's Square",
+      "kind": "pedestrian",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5209612,
+          50.4554678
+        ]
+      },
+      "why": "621 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_73999"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "Bankova Street",
+      "label": "Bankova Street",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5299097,
+          50.4462992
+        ]
+      },
+      "why": "625 m away; 3 matching paragraphs",
+      "sources": [
+        "TEXT_31429",
+        "TEXT_31474",
+        "TEXT_74013"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "St. Michael's Golden-Domed Monastery",
+      "label": "St. Michael's Golden-Domed Monastery",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5228969,
+          50.4557717
+        ]
+      },
+      "why": "632 m away; 7 matching paragraphs",
+      "sources": [
+        "TEXT_436",
+        "TEXT_440",
+        "TEXT_29933",
+        "TEXT_46797",
+        "TEXT_55050",
+        "TEXT_66210",
+        "TEXT_73997"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "Sofiivska Square",
+      "label": "Sofiivska Square",
+      "kind": "square",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.516036,
+          50.4533907
+        ]
+      },
+      "why": "637 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_23287"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "Staryi Kyiv",
+      "label": "Staryi Kyiv",
+      "kind": "quarter",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5160664,
+          50.4535179
+        ]
+      },
+      "why": "643 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_40286"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "Teatralna",
+      "label": "Teatralna",
+      "kind": "railway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5180449,
+          50.44521
+        ]
+      },
+      "why": "663 m away; 3 matching paragraphs",
+      "sources": [
+        "TEXT_26751",
+        "TEXT_29436",
+        "TEXT_74011"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "Saint Volodymyr Hill",
+      "label": "Saint Volodymyr Hill",
+      "kind": "park",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5259213,
+          50.4560111
+        ]
+      },
+      "why": "681 m away; 6 matching paragraphs",
+      "sources": [
+        "TEXT_23957",
+        "TEXT_23972",
+        "TEXT_23979",
+        "TEXT_40308",
+        "TEXT_40361",
+        "TEXT_23966"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "Instytutska Street",
+      "label": "Instytutska Street",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.532034,
+          50.4467877
+        ]
+      },
+      "why": "714 m away; 16 matching paragraphs",
+      "sources": [
+        "TEXT_433",
+        "TEXT_434",
+        "TEXT_31549",
+        "TEXT_45544",
+        "TEXT_45570",
+        "TEXT_57620",
+        "TEXT_57625",
+        "TEXT_57629",
+        "TEXT_57633",
+        "TEXT_57634"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "Saint Sophia Cathedral",
+      "label": "Saint Sophia Cathedral",
+      "kind": "amenity",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5142487,
+          50.4529117
+        ]
+      },
+      "why": "719 m away; 10 matching paragraphs",
+      "sources": [
+        "TEXT_40309",
+        "TEXT_40310",
+        "TEXT_46797",
+        "TEXT_53094",
+        "TEXT_87436",
+        "TEXT_40251",
+        "TEXT_40306",
+        "TEXT_40308",
+        "TEXT_83699",
+        "TEXT_23173"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "St.Sophia monastery",
+      "label": "St.Sophia monastery",
+      "kind": "tourism",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.51385,
+          50.4530208
+        ]
+      },
+      "why": "750 m away; 1 matching paragraphs",
+      "uncertain": "geocoded as a tourism with importance 0.37",
+      "sources": [
+        "TEXT_23173"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "Kyiv metropolitan",
+      "label": "Kyiv metropolitan",
+      "kind": "tourism",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5133641,
+          50.4524603
+        ]
+      },
+      "why": "757 m away; 2 matching paragraphs",
+      "uncertain": "geocoded as a tourism with importance 0.39",
+      "sources": [
+        "TEXT_40504",
+        "TEXT_62991"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "Volodymyrskyi Descent",
+      "label": "Volodymyrskyi Descent",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.528065,
+          50.4562379
+        ]
+      },
+      "why": "758 m away; 1 matching paragraphs",
+      "uncertain": "geocoded as a road with importance 0.05",
+      "sources": [
+        "TEXT_23957"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "Володимирський узвіз",
+      "label": "Володимирський узвіз",
+      "kind": "primary",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.528065,
+          50.4562379
+        ]
+      },
+      "why": "758 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_23957"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "Khreschatyk Street",
+      "label": "Khreschatyk Street",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5207189,
+          50.4433267
+        ]
+      },
+      "why": "777 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_57635"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "Kyiv Funicular",
+      "label": "Kyiv Funicular",
+      "kind": "railway",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5235016,
+          50.4577427
+        ]
+      },
+      "why": "850 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_40361"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "Lyuteranska",
+      "label": "Lyuteranska",
+      "kind": "residential",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5285569,
+          50.4430043
+        ]
+      },
+      "why": "869 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_74013"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "Lypky",
+      "label": "Lypky",
+      "kind": "suburb",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.533113,
+          50.4448626
+        ]
+      },
+      "why": "901 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_40302"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "Bessarabska Square",
+      "label": "Bessarabska Square",
+      "kind": "pedestrian",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5212224,
+          50.4420545
+        ]
+      },
+      "why": "908 m away; 1 matching paragraphs",
+      "sources": [
+        "TEXT_431"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "Shovkovychna Street",
+      "label": "Shovkovychna Street",
+      "kind": "road",
+      "role": "context",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5323343,
+          50.4440145
+        ]
+      },
+      "why": "926 m away; 3 matching paragraphs",
+      "uncertain": "geocoded as a road with importance 0.40",
+      "sources": [
+        "TEXT_57624",
+        "TEXT_57626",
+        "TEXT_74094"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "Ukraine",
+      "place_type": "country",
+      "count": 34,
+      "places": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "children": []
+    }
+  ],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "bbox": [
+      30.51406,
+      50.44003,
+      30.53521,
+      50.46079
+    ],
+    "highlight": [
+      1,
+      2,
+      3
+    ],
+    "showing": "all",
+    "not_shown": 0
+  },
+  "follow_ups": [
+    "What happened in Kyiv?"
+  ],
+  "did_you_mean": [],
+  "notes": [
+    "④ 34 places found (all go on the map); 10 described to the LLM",
+    "④ list answer: no corpus sentences by design; each place has a data line, and 'tell me about number N' gives the details"
+  ],
+  "meta": {
+    "question_type": "area",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.04,
+    "search": "normal"
+  }
+}

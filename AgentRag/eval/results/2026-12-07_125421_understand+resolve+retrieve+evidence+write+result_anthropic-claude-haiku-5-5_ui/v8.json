@@ -1,0 +1,30 @@
+{
+  "answer": "No data from the graph — answer from the LLM only. I can't tell what \"show more\" is asking for. Your message contains only those words, with no question about the Russia-Ukraine war or any other topic. Could you restate the question you want answered?",
+  "answer_plain": "No data from the graph — answer from the LLM only. I can't tell what \"show more\" is asking for. Your message contains only those words, with no question about the Russia-Ukraine war or any other topic. Could you restate the question you want answered?",
+  "status": "no_data",
+  "grounded": false,
+  "shape": "explain",
+  "geo_locations": [],
+  "regions": [],
+  "entities": [],
+  "citations": [],
+  "sources": [],
+  "map": {
+    "highlight": [],
+    "showing": "discussed",
+    "not_shown": 0
+  },
+  "follow_ups": [],
+  "did_you_mean": [],
+  "notes": [
+    "③ nothing resolved to look up"
+  ],
+  "meta": {
+    "question_type": "follow_up",
+    "model": "anthropic/claude-haiku-5.5",
+    "llm_calls": 2,
+    "cost_usd": 0.0,
+    "seconds": 0.0,
+    "search": "normal"
+  }
+}
