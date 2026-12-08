@@ -1,0 +1,13 @@
+Starting model: idoschw3/FlertDate
+Hugging Face revision: 2db909498ff3dedf4229e714aebbef9919e121b4
+Starting checkpoint SHA-256: 3ceea76fd676944368995f5b4125ba64ca25e658ac66cccfdf500b1c7e9422b9
+Dataset: C:\Users\idosc\Corpus2GeoRAG\ApplyNER\NER_output\model_evaluation\fine_tuning\flert_5label\second_round_training\training_data_third_fine_tune.parquet
+Training paragraphs: 1102
+Validation paragraphs: 292
+Maximum epochs: 20
+Completed epochs: 12
+Stopped early: True
+Best epoch: 7
+Best validation micro F1: 84.4620%
+Best checkpoint: C:\Users\idosc\Corpus2GeoRAG\ApplyNER\NER_output\model_evaluation\fine_tuning\flert_5label\FlertDate_v4\best-model.pt
+Final checkpoint: C:\Users\idosc\Corpus2GeoRAG\ApplyNER\NER_output\model_evaluation\fine_tuning\flert_5label\FlertDate_v4\final-model.pt
