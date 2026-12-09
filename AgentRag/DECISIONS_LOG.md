@@ -1400,6 +1400,11 @@ refreshed page no longer names them, not an NER fault; a few junk names came wit
   no title, 4 get the article they already had (Battle of Bakhmut, Siege of Mariupol, the 2022 Kherson and
   2023 counteroffensives), 1 changes: "What sank the cruiser Moskva?" now reads
   "Russian cruiser Moskva" and names the Neptune missiles directly. Cost of the re-run: $0.06.
+- *Update (the owner's test, same day):* "tell me about crimian bridge attacks" missed: the match compared
+  the typed words, and "crimian" is not "crimean". Step ① had already spelled it "Crimean Bridge" (for
+  "crimea bridge" and "Kerch bridge" too), so the plan's names now count as words of the question: all four
+  find the 2026 article. Same time (0.05 ms); none of the 82 test questions matches differently. A typo
+  in a word that is no name ("atacks") still misses.
 - **Not done: searching the text for a name that is no node and no title** ("Operation Whale" is in 2
   paragraphs). The owner rejected it: it goes around the graph, which is what this project is meant to
   show isn't needed. "No data" is the honest answer; an event label in NER would be the real fix (README,
