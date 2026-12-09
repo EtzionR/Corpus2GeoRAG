@@ -1371,8 +1371,8 @@ The corpus team refreshed 3 pages (only these, the owner's decision), then NER (
 articles. New: "2026 Crimean Bridge attacks" (21 paragraphs). "2026 Ukrainian counteroffensives" grew
 from 27 to 35 paragraphs (Operation Whale, Operation Bear Trap); "Peace negotiations in the
 Russo-Ukrainian war (2022–present)" was refreshed. No code change was needed to read it: all tests pass
-and the 82 test questions gave the same answers (54 word for word; the rest reworded). Three findings for
-the others: the refresh renumbered the paragraphs after it (Kyiv's lead `TEXT_40232` → `TEXT_40205`), so a
+and the 82 test questions gave the same answers (54 word for word; the rest reworded). Three findings, not
+raised with the other teams (small, and right before the presentation: the owner's call): the refresh renumbered the paragraphs after it (Kyiv's lead `TEXT_40232` → `TEXT_40205`), so a
 pointer is valid only for the graph that produced it (README); 3 villages left the graph because the
 refreshed page no longer names them, not an NER fault; a few junk names came with it (`": "Pu"`,
 `"s Zelensk"`, `"r, Rus"`, which is geocoded and shows up on the map for the 2026 peace talks).
