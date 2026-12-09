@@ -183,6 +183,17 @@ def test_a_named_article_replaces_the_part_of_its_title_the_plan_had(titled_inde
     assert res.entities[0].article.title == "2026 Crimean Bridge attacks" and "instead of 'Crimean Bridge'" in res.notes[0]
 
 
+@pytest.mark.parametrize("typed", ["tell me about crimian bridge attacks", "Tell me about the Kerch bridge attacks"])
+def test_a_typo_or_another_name_finds_the_title_through_the_llms_spelling(titled_index, typed):
+    # the owner typed "crimian"; step ① spells it "Crimean Bridge" (and "Kerch bridge" too)
+    assert named_articles(typed, titled_index) == []
+    plan = plan_with((typed.split("about ")[1].removeprefix("the ").removesuffix(" attacks"), "Crimean Bridge", "EVENT"),
+                     question=typed)
+    res = resolve(plan, titled_index)
+    assert [(e.name, e.kind) for e in plan.entities] == [("2026 Crimean Bridge attacks", "EVENT")]
+    assert res.entities[0].article.title == "2026 Crimean Bridge attacks"
+
+
 def test_a_list_of_events_naming_one_becomes_its_places_and_drops_the_guessed_concept(titled_index):
     plan = QueryPlan(question="Which settlements did Ukraine recapture in the 2026 counteroffensives?", type="event_list",
                      source="llm", entities=[EntityMention(text="Ukraine", name="Ukraine", kind="LOC")],

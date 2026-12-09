@@ -146,14 +146,16 @@ def _title_index(gi: GraphIndex) -> list[tuple]:
     return index
 
 
-def named_articles(question: str, gi: GraphIndex) -> list[str]:
+def named_articles(question: str, gi: GraphIndex, names: tuple[str, ...] = ()) -> list[str]:
     """The event articles whose title the question names: every main word of the title is in the question,
     and its year too if the question gives one ("the 2026 counteroffensives" -> "2026 Ukrainian
     counteroffensives"). At least two words must meet, so one word ("counteroffensive") picks nothing, and a
     year with a place or a person ("2026 Iran war" for "What did Iran do in 2026?") is not enough either: that
     question is about the place.
-    The best match wins; same-score titles all come back ("Peace negotiations ..." has two articles)."""
-    qw = title_words(question)
+    The best match wins; same-score titles all come back ("Peace negotiations ..." has two articles).
+    `names` are the plan's names, as the LLM spelled them: "crimian bridge" and "Kerch bridge" are both
+    "Crimean Bridge" there, so a typo or another name still finds the title (2026-12-09)."""
+    qw = title_words(question).union(*(title_words(n) for n in names))
     qyears = {int(w) for w in qw if _YEAR.match(w)}
     scored = []
     for title, main, span, paragraphs in _title_index(gi):
@@ -191,7 +193,8 @@ def use_named_articles(plan: QueryPlan, gi: GraphIndex, res: Resolution) -> None
     if plan.type not in NAMED_ARTICLE_TYPES:
         return
     named = {normalize(x) for e in plan.entities for x in (e.name, e.text)}
-    titles = [t for t in named_articles(plan.question, gi) if normalize(t) not in named]
+    names = tuple(e.name for e in plan.entities)
+    titles = [t for t in named_articles(plan.question, gi, names) if normalize(t) not in named]
     if not titles:
         return
     covered = set().union(*(title_words(t) for t in titles))
