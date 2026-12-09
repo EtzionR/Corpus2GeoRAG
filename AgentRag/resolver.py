@@ -8,8 +8,13 @@ because in this graph a battle or attack is an article, not a node.
 When several different groups match, the strongest wins if it clearly dominates; otherwise a tiny
 LLM call picks the one the question means (P2-11, P2-34), and if it can't tell, the strongest wins.
 The other candidates always come back as `alternatives` ("did you mean").
+
+Before that, the question's own words are compared with the article titles (named_articles(), P2-83):
+the LLM doesn't know the titles, so "the Crimean Bridge attacks" came back as the place "Crimean Bridge"
+and the article "2026 Crimean Bridge attacks" was never read.
 """
 import logging
+import re
 import time
 from difflib import get_close_matches
 from typing import Literal, Optional
@@ -19,7 +24,7 @@ from pydantic import BaseModel, Field
 
 from graph_index import GraphIndex, Group, distinctive, normalize, similar, words
 from llm_calls import LLMCall, structured_call
-from planner import QueryPlan
+from planner import EntityMention, QueryPlan
 
 logger = logging.getLogger(__name__)
 
@@ -79,6 +84,7 @@ doesn't make it clear."""
 def resolve(plan: QueryPlan, gi: GraphIndex, llm=None) -> Resolution:
     start = time.time()
     res = Resolution()
+    use_named_articles(plan, gi, res)
     for e in plan.entities:
         res.entities.append(resolve_name(e.text, e.name, e.kind, gi, plan.question, llm, res))
     for c in plan.concepts:
@@ -96,6 +102,117 @@ def resolve(plan: QueryPlan, gi: GraphIndex, llm=None) -> Resolution:
                                              group=gi.group(gid)))
     res.seconds = round(time.time() - start, 2)
     return res
+
+
+# --- An article the question names (P2-83) ----------------------------------------------------
+# In this graph an event is an article, not a node (NER marks people, organizations, places and dates). The
+# LLM doesn't know the titles, so the question's words are compared with them, as names are with the nodes.
+
+TITLE_STOP = {"the", "of", "in", "a", "an", "and", "on", "to", "at", "for", "by", "from", "with", "during", "s"}
+# adjectives in half the titles; "Russia" / "Ukraine" stay ("Attacks in Russia ..." is not about Kharkiv)
+TITLE_GENERIC = {"war", "russo", "ukrainian", "russian", "present"}
+NAMED_ARTICLE_TYPES = {"about", "relation", "event_places", "event_list", "entity_places", "place_lookup"}
+MAX_NAMED_ARTICLES = 3
+_YEAR = re.compile(r"^(?:19|20)\d\d$")
+_SPAN = re.compile(r"\b((?:19|20)\d\d)\s*[–-]\s*((?:19|20)\d\d|present)\b", re.I)
+
+
+def title_words(text: str) -> set[str]:
+    """Lowercase words, singular ("attacks" -> "attack"), so "the Crimean Bridge attacks" meets "2026 Crimean Bridge attacks"."""
+    return {w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+            for w in re.findall(r"[a-z0-9]+", text.lower())}
+
+
+def _title_index(gi: GraphIndex) -> list[tuple]:
+    """Per event article: (title, its main words, its years as a span, paragraphs). Built once per graph.
+    Articles that are a node's own ("Crimean Bridge", "Snake Island (Ukraine)") are left out: the node is found by name."""
+    index = gi.__dict__.get("_title_index")
+    if index is None:
+        index = []
+        for title, paragraphs in gi.articles.items():
+            if title in gi.group_of or re.sub(r"\s*\(.*\)$", "", title) in gi.group_of:
+                continue
+            ws = title_words(title) - TITLE_STOP - TITLE_GENERIC
+            main = {w for w in ws if not _YEAR.match(w)}
+            years = sorted(int(w) for w in ws if _YEAR.match(w))
+            span = None
+            if m := _SPAN.search(title):    # "(2022–present)" covers 2026
+                span = (int(m[1]), 9999 if m[2].lower() == "present" else int(m[2]))
+            elif years:
+                span = (years[0], years[-1])
+            if main:
+                index.append((title, main, span, len(paragraphs)))
+        gi.__dict__["_title_index"] = index
+    return index
+
+
+def named_articles(question: str, gi: GraphIndex) -> list[str]:
+    """The event articles whose title the question names: every main word of the title is in the question,
+    and its year too if the question gives one ("the 2026 counteroffensives" -> "2026 Ukrainian
+    counteroffensives"). At least two words must meet, so one word ("counteroffensive") picks nothing, and a
+    year with a place or a person ("2026 Iran war" for "What did Iran do in 2026?") is not enough either: that
+    question is about the place.
+    The best match wins; same-score titles all come back ("Peace negotiations ..." has two articles)."""
+    qw = title_words(question)
+    qyears = {int(w) for w in qw if _YEAR.match(w)}
+    scored = []
+    for title, main, span, paragraphs in _title_index(gi):
+        if not main <= qw:
+            continue
+        in_span = bool(span and qyears and any(span[0] <= y <= span[1] for y in qyears))
+        if span and qyears and not in_span:
+            continue                        # the question asks about another year
+        if len(main) == 1 and _place_or_person(gi, next(iter(main))):
+            continue
+        score = len(main) + in_span
+        if score >= 2:
+            scored.append((score, paragraphs, title))
+    if not scored:
+        return []
+    best = max(s for s, _, _ in scored)
+    return [t for s, _, t in sorted(scored, reverse=True) if s == best][:MAX_NAMED_ARTICLES]
+
+
+def _place_or_person(gi: GraphIndex, word: str) -> bool:
+    """Is the word the name of a place on the map or of a person? Not of an organization: the graph has junk
+    one-paragraph ORG nodes named "counteroffensive" and "mobilization"."""
+    for name in gi.by_norm.get(word, []):
+        g = gi.group(gi.group_of[name])
+        if g.type == "PER" or (g.type == "LOC" and g.place):
+            return True
+    return False
+
+
+def use_named_articles(plan: QueryPlan, gi: GraphIndex, res: Resolution) -> None:
+    """Put the articles the question names into the plan, as if the LLM had named them exactly. The plan's
+    names that are only part of the title ("Crimean Bridge" in "2026 Crimean Bridge attacks") are replaced, so
+    the answer reads the article rather than everything about the bridge; a "who" question keeps them, for their
+    relation records ("units in Bucha"), and reads the article too. A list of events naming one becomes its places."""
+    if plan.type not in NAMED_ARTICLE_TYPES:
+        return
+    named = {normalize(x) for e in plan.entities for x in (e.name, e.text)}
+    titles = [t for t in named_articles(plan.question, gi) if normalize(t) not in named]
+    if not titles:
+        return
+    covered = set().union(*(title_words(t) for t in titles))
+
+    def part_of_title(text: str) -> bool:
+        ws = title_words(text) - TITLE_STOP
+        return bool(ws) and ws <= covered
+
+    if plan.type != "relation":
+        replaced = [e.text for e in plan.entities if part_of_title(e.text) or part_of_title(e.name)]
+        plan.entities = [e for e in plan.entities if not (part_of_title(e.text) or part_of_title(e.name))]
+        replaced += [c.text for c in plan.concepts if part_of_title(c.text)]
+        plan.concepts = [c for c in plan.concepts if not part_of_title(c.text)]
+    else:
+        replaced = []
+    plan.entities = [EntityMention(text=t, name=t, kind="EVENT") for t in titles] + plan.entities
+    if plan.type == "event_list":           # "Which settlements did Ukraine recapture in the 2026 counteroffensives?"
+        plan.type = "event_places"
+    res.notes.append(f"the question names the article{'s' if len(titles) > 1 else ''} "
+                     f"{', '.join(repr(t) for t in titles)}" + (f" (instead of {', '.join(map(repr, replaced))})"
+                                                                if replaced else ""))
 
 
 def resolve_name(text: str, name: str, kind: str, gi: GraphIndex, question: str, llm, res: Resolution,

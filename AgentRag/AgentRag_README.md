@@ -27,7 +27,7 @@ Corpus → Texts → NER → Entities → Graph (+ Geocoding) → Agent → UI /
 |---|---|---|
 | Corpus collection | Data team | The articles, split into paragraphs |
 | Entity extraction (NER) | NER team | PER / ORG / LOC mentions with their positions |
-| Knowledge graph + geocoding | Graph team | `Graph_n_Geocoding/with_dates/knowledge_graph.json.gz`, the graph with dates (the default since 2026-11-20): 167,061 nodes, 89,284 of them paragraphs and 9,202 dates; 21 typed relations with confidence; points and polygons; the INSIDE hierarchy; a date on each paragraph and relation record that has one. The graph without dates (`Graph_n_Geocoding/knowledge_graph.json.gz`) is the fallback |
+| Knowledge graph + geocoding | Graph team | `Graph_n_Geocoding/with_dates/knowledge_graph.json.gz`, the graph with dates (the default since 2026-11-20; updated 2026-12-09 with the corpus's 3 refreshed pages): 167,112 nodes, 89,313 of them paragraphs and 9,213 dates; 21 typed relations with confidence; points and polygons; the INSIDE hierarchy; a date on each paragraph and relation record that has one. The graph without dates (`Graph_n_Geocoding/knowledge_graph.json.gz`) is the fallback |
 | **Agent (this folder)** | Agent team | Answers questions from the graph only |
 | UI + map | UI team | Calls the agent's two Python functions |
 
@@ -40,7 +40,7 @@ paragraphs it relied on. Each question goes through six steps:
 | Step | File | What happens | LLM? |
 |---|---|---|---|
 | ① Understand | `planner.py` | The question becomes a plan: its type (where is / list places / who did what / in this area…), names, relations, the map area | one call (simple questions skip it: "Where is Kyiv?") |
-| ② Resolve | `resolver.py` | Names become graph entries ("Kiev" → Kyiv, "Zelensky" → Volodymyr Zelenskyy) | only to pick between real candidates |
+| ② Resolve | `resolver.py` | Names become graph entries ("Kiev" → Kyiv, "Zelensky" → Volodymyr Zelenskyy); an event the question names becomes its article, by the title's words ("the Crimean Bridge attacks" → "2026 Crimean Bridge attacks") | only to pick between real candidates |
 | ③ Retrieve | `retrieve.py`, `graph_tools.py` | A fixed route per question type walks the graph: places linked to a person, places in a polygon, who attacked whom… | no |
 | ④ Evidence | `evidence.py` | Picks the least text that answers: data lines for big lists, the sentences around a relation for "who" questions, article summaries | no |
 | ⑤ Write | `writer.py` | Writes the answer, citing places as `[3]` and paragraphs as `[S2]` / `[L1]`; code then removes any citation that points at nothing | one call |
@@ -112,13 +112,13 @@ A real run (Gemini 2.5 Flash, 2.2 s; the outline is shortened here):
       "geometry": {"type": "Point", "coordinates": [30.5241361, 50.4500336]},
       "shape": {"type": "Polygon", "coordinates": [[ /* 189 [lon, lat] points */ ]]},
       "why": "2231 matching paragraphs",
-      "sources": ["TEXT_50333"]
+      "sources": ["TEXT_40205"]
     }
   ],
   "regions": [],
   "entities": [],
-  "citations": [{"id": "L1", "pointer": "TEXT_50333", "article": "Kyiv", "spans": []}],
-  "sources": ["TEXT_50333"],
+  "citations": [{"id": "L1", "pointer": "TEXT_40205", "article": "Kyiv", "spans": []}],
+  "sources": ["TEXT_40205"],
   "map": {"bbox": [30.17713, 50.17558, 30.88538, 50.62856], "highlight": [1]},
   "follow_ups": ["Tell me more about Kyiv's history.", "What are some of Kyiv's historical landmarks?",
                  "What is the Kyiv Metro?"],
@@ -274,16 +274,18 @@ Understood: a day, a month, a year, ranges ("from March to May 2022", "2014–20
 
 ### `get_source_text(pointer) -> dict | None`
 
-The paragraph behind a pointer (`"TEXT_50333"`, from `sources`, `citations` or a place's `sources`).
+The paragraph behind a pointer (`"TEXT_40205"`, from `sources`, `citations` or a place's `sources`).
 No LLM, instant.
 
 ```python
-{"pointer": "TEXT_50333", "text": "Kyiv, also spelt Kiev, is the capital and most populous city of Ukraine. ...",
+{"pointer": "TEXT_40205", "text": "Kyiv, also spelt Kiev, is the capital and most populous city of Ukraine. ...",
  "document": "Kyiv", "section": None, "paragraph_index": 0}
 ```
 
 `document` is the article title, `section` its section heading (if any). An unknown pointer gives
-`None`.
+`None`. A pointer is valid only for the graph that produced it: a new graph renumbers paragraphs
+(the 2026-12-09 update moved Kyiv's lead from `TEXT_40232` to `TEXT_40205`), so don't store pointers
+across graph updates.
 
 ### Errors
 
@@ -348,4 +350,10 @@ launch.py         what RUN_GEORAG.bat runs: Python environment, key, graph check
   Designed for a later stage (DECISIONS_LOG ideas list).
 - **A bare "number 3" follow-up** gives that place, not the previous question's subject at it. Name
   both ("Zelenskyy in the White House") for that.
+- **An event exists in the graph only as an article.** NER marks people, organizations, places and
+  dates, not events, so a named operation without its own article ("Operation Whale", "Operation Bear
+  Trap", only words in the "2026 Ukrainian counteroffensives" article) gets "no data". An article is
+  found when the question has every main word of its title: "the Kharkiv offensive" doesn't find
+  "2024 northern Kharkiv offensive" by itself (the LLM sometimes names it right). Searching the text
+  instead was rejected: retrieval goes through the graph (P2-83).
 - **English only.**

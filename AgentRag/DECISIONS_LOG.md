@@ -1365,6 +1365,49 @@ the time was ours:
 - Box questions ("drone attacks in this area") take 4.4–7.4 s and never dug; a big box returns every
   place (209 for Donbas), which the browser then draws (not in these timings).
 
+**P2-83. The corpus update of 2026-12-09, and an article the question names** (owner's go, 2026-12-09).
+The corpus team refreshed 3 pages (only these, the owner's decision), then NER (Ido) and the graph team
+(Omer) ran them: the graph with dates is now 167,112 nodes (+51), 89,313 paragraphs (+29), 2,286
+articles. New: "2026 Crimean Bridge attacks" (21 paragraphs). "2026 Ukrainian counteroffensives" grew
+from 27 to 35 paragraphs (Operation Whale, Operation Bear Trap); "Peace negotiations in the
+Russo-Ukrainian war (2022–present)" was refreshed. No code change was needed to read it: all tests pass
+and the 82 test questions gave the same answers (54 word for word; the rest reworded). Three findings, not
+raised with the other teams (small, and right before the presentation: the owner's call): the refresh renumbered the paragraphs after it (Kyiv's lead `TEXT_40232` → `TEXT_40205`), so a
+pointer is valid only for the graph that produced it (README); 3 villages left the graph because the
+refreshed page no longer names them, not an NER fault; a few junk names came with it (`": "Pu"`,
+`"s Zelensk"`, `"r, Rus"`, which is geocoded and shows up on the map for the 2026 peace talks).
+- **Most questions about the new pages found nothing.** 5 of 7 failed. In this graph an event is an article,
+  not a node (NER has no event label), and the agent found an article only when the LLM named its exact
+  title, which it doesn't know. "Tell me about the Crimean Bridge attacks" became the place "Crimean
+  Bridge": the agent read everything about the bridge, and the 2026 article's paragraphs ranked low
+  because most say "the bridge" (4 of its 21 are linked to the node). Adding "November 2026" worked only
+  because the dated paragraphs came first. "The 2026 counteroffensives" and "the peace negotiations"
+  found nothing at all.
+- **Now:** before resolving, the question's words are compared with the titles (`resolver.named_articles`,
+  `use_named_articles`), as names are with the nodes. A title matches when the question has all its main
+  words (without "Russo-Ukrainian war"-style words, singular/plural alike) and, if the question gives a
+  year, the title's year or span ("(2022–present)" covers 2026). At least two must meet; a single word
+  with a year counts only if it isn't a place or a person ("2026 Iran war" is not "What did Iran do in
+  2026?"). Articles that are a node's own ("Crimean Bridge", "Snake Island (Ukraine)") are left to the
+  name lookup. The matched article replaces the plan's names that are only part of its title; a "who"
+  question keeps them (their relation records) and reads the article too; a list of events that names
+  one becomes its places. 0.05 ms a question (6 ms once per graph). The first run on the real graph
+  matched "Drone attacks in Kharkiv in 2024" to "Attacks in Russia during the Russo-Ukrainian war": "Russia"
+  had been dropped as a filler word, so it now counts.
+- *Measured:* 4 of the 5 failures answered from the right article ("Tell me about the Crimean Bridge
+  attacks", 5.9 s: the November 2026 attacks; the 13 places of the 2026 attacks; the 74 places of the 2026
+  counteroffensives; the 2026 peace talks in Geneva, Abu Dhabi and Omsk). Of the 82 test questions, 77 name
+  no title, 4 get the article they already had (Battle of Bakhmut, Siege of Mariupol, the 2022 Kherson and
+  2023 counteroffensives), 1 changes: "What sank the cruiser Moskva?" now reads
+  "Russian cruiser Moskva" and names the Neptune missiles directly. Cost of the re-run: $0.06.
+- **Not done: searching the text for a name that is no node and no title** ("Operation Whale" is in 2
+  paragraphs). The owner rejected it: it goes around the graph, which is what this project is meant to
+  show isn't needed. "No data" is the honest answer; an event label in NER would be the real fix (README,
+  known limitations).
+- *Also:* Claude Haiku twice wrote the place numbers as text (`"[1][5][16]"`), which lost the whole
+  answer to "Who commanded the 2023 Ukrainian counteroffensive?" ("couldn't be written"; once on 2026-12-07
+  too). `WriteDraft` now reads the numbers out of such text.
+
 ### ④ Evidence pack
 
 **P2-15. Choosing the least text that answers.**
