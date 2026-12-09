@@ -204,6 +204,15 @@ def test_cut_off_json_gives_its_answer_field_and_never_the_raw_json(vr6_index):
     assert not answer.text.startswith("{")
 
 
+def test_place_numbers_written_as_text_are_still_read():
+    # Claude Haiku wrote "[1][5][16]" twice in a row and the whole answer was lost (2026-12-09)
+    assert WriteDraft.model_validate({"answer": "x", "places_discussed": "[1][5][16]"}).places_discussed == [1, 5, 16]
+    assert WriteDraft.model_validate({"answer": "x", "places_discussed": "1, 5"}).places_discussed == [1, 5]
+    assert WriteDraft.model_validate({"answer": "x", "places_discussed": ["[3]", 4]}).places_discussed == [3, 4]
+    assert WriteDraft.model_validate({"answer": "x", "places_discussed": [2, 7]}).places_discussed == [2, 7]
+    assert WriteDraft.model_validate({"answer": "x", "places_discussed": ""}).places_discussed == []
+
+
 def test_place_citations_are_renumbered_and_passage_marks_kept():
     from writer import renumber_places
     text = "Paris [1] hosted talks with Germany [6] and France [21, S2]; see [S4] and [L1]."

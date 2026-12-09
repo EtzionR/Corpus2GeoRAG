@@ -16,7 +16,7 @@ from typing import Literal, Optional
 
 import openai
 from langchain_core.exceptions import OutputParserException
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import BaseModel, Field, ValidationError, field_validator
 
 from evidence import LIST_TOP, EvidencePack, render_for_llm
 from llm_calls import LLMCall, structured_call
@@ -101,6 +101,23 @@ class WriteDraft(BaseModel):
                                         description="Numbers of the places the answer talks about.")
     follow_ups: list[str] = Field(default_factory=list, description="Up to 3 short follow-up questions.")
     answered: str = Field(default="yes", description='Does the material answer the question? "yes", "partly" or "no".')
+
+    @field_validator("places_discussed", mode="before")
+    @classmethod
+    def _numbers_written_as_text(cls, value):
+        """The place numbers, also when the model writes them as text ("[1][5][16]", ["[3]"]): Claude Haiku
+        did, twice in a row, and the whole answer was lost ("Who commanded the 2023 Ukrainian
+        counteroffensive?", 2026-12-09)."""
+        items = value if isinstance(value, list) else [value]
+        if not any(isinstance(x, str) for x in items):
+            return value
+        numbers = []
+        for x in items:
+            if isinstance(x, str):
+                numbers.extend(int(n) for n in re.findall(r"\d+", x))
+            else:
+                numbers.append(x)
+        return numbers
 
 
 def answered_level(value) -> Literal["yes", "partly", "no"]:
