@@ -76,6 +76,7 @@ _NOTHING_NAMED = re.compile(r"^(?:(?:it|this|that|the (?:last|previous) (?:one|q
 class Ask:
     question: str = ""                              # the question to dig into
     history: list = field(default_factory=list)     # the chat history it was asked with
+    area: Optional[dict] = None                     # the marked area that question was about
     stop: Optional[str] = None                      # nothing to dig into, and why (answered without an LLM)
     status: str = "no_data"
 
@@ -102,7 +103,8 @@ def requested(question: str, history: Optional[list]) -> Optional[Ask]:
             continue
         if response.get("status") == "out_of_scope":
             return Ask(stop=OUTSIDE, status="out_of_scope")
-        return Ask(question=_query_of(history[i]), history=history[:i])
+        meta = response.get("meta") or {}   # a follow-up is dug into as the complete question it was understood as
+        return Ask(question=meta.get("understood_as") or _query_of(history[i]), history=history[:i], area=meta.get("area"))
     return Ask(stop=WHAT)
 
 
@@ -448,6 +450,8 @@ def run(ask: Ask, gi: GraphIndex, llm, deep_llm, area: Optional[Area] = None, ma
         plan = QueryPlan(question=ask.question or "dig deeper", type="follow_up", source="fast_path",
                          notes=["dig deeper: nothing to dig into"])
         return _stopped(plan, ask.stop, ask.status, gi, last, start)
+    if area is None and ask.area:   # the UI clears the marked area after each question
+        area, map_radius_m = Area(kind=ask.area["kind"], coordinates=ask.area["coordinates"]), ask.area.get("radius_m")
     plan = understand(ask.question, area=area, history=ask.history, llm=llm, map_radius_m=map_radius_m)
     plan.notes.insert(0, f"dig deeper into: {ask.question}")
     if plan.type == "out_of_scope" or not plan.in_scope:

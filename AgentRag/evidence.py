@@ -99,6 +99,7 @@ class EvidencePack(BaseModel):
     amounts: Amounts = Field(default_factory=Amounts)
     needs_area: bool = False               # a question about an area that has none: no place, no map selection
     period: Optional[str] = None           # the period the question names, in words (P2-80)
+    shape_note: str = ""                   # more about the shape, for this kind of question only
     notes: list[str] = Field(default_factory=list)
 
 
@@ -154,14 +155,15 @@ class _Item:
     with a period, the paragraphs dated in it first (P2-80, C2)."""
 
     def __init__(self, label: str, pointers: list[Pointer], low_confidence: bool = False,
-                 dated: Optional[set[int]] = None, records: int = 0):
+                 dated: Optional[set[int]] = None, records: int = 0, ordered: bool = False):
         self.label, self.low_confidence, self.records = label, low_confidence, records
-        self.pointers = sorted(pointers, key=lambda p: (dated is not None and p.text_id not in dated, -len(p.spans)))
+        self.pointers = pointers if ordered else sorted(pointers, key=lambda p: (dated is not None and p.text_id not in dated, -len(p.spans)))
 
 
 def _items(plan: QueryPlan, ret: Retrieval, numbers: dict[str, int], shape: str,
            dated: Optional[set[int]] = None) -> list[_Item]:
-    places = [_Item(f"[{numbers[h.group.id]}]", h.pointers, dated=dated, records=h.records) for h in ret.places]
+    places = [_Item(f"[{numbers[h.group.id]}]", h.pointers, dated=dated, records=h.records, ordered=bool(ret.checked))
+              for h in ret.places]
     entities = [_Item(h.group.id, h.pointers, dated=dated, records=h.records) for h in ret.entities]
     records = [_Item(f"{r.subject or r.other} {r.relation} {r.target if r.subject != r.target else r.other}",
                      [r.pointer], r.low_confidence) for r in ret.records]
@@ -184,6 +186,8 @@ Shape = Literal["list", "fact", "explain", "drilldown"]
 LIST_TYPES = {"entity_places", "event_places", "event_list", "common", "area", "area_topic"}
 LIST_MIN_PLACES = 10       # more places than this, for a list-type question: a list answer (P2-54)
 LIST_TOP = 10              # places described (one data line each) in a list answer
+TOPIC_SENTENCES = 8        # a list checked for its topic ("drone attacks in this box") also gets what the text says
+TOPIC_LIST_BUDGET = 800    # at its strongest places, one passage each
 SHAPE_BUDGETS = {"list": 500, "fact": 600, "drilldown": 800}   # explain uses the budget passed in
 MAX_SUMMARIES = {"list": 1, "fact": 2, "drilldown": 2, "explain": 4}
 
@@ -225,6 +229,8 @@ def describe_search(plan: QueryPlan, ret: Retrieval) -> str:
         return (f"paragraphs with a date in {plan.period.label}{topic}; places, people and organizations "
                 f"ranked by how many of those paragraphs mention them")
     if route == "area_topic":
+        if ret.checked:
+            return f"places {where} where the corpus reports {ret.checked}, checked place by place"
         found = f"places {where} whose paragraphs mention: {', '.join(plan.keywords) or 'the topic'}"
         return found + (f"; ranked by {', '.join(plan.relations)} records" if plan.relations else "")
     if route == "area":
@@ -275,7 +281,8 @@ def why_line(hit, period: Optional[str] = None) -> str:
 def build_evidence(plan: QueryPlan, ret: Retrieval, gi: GraphIndex,
                    budget_words: int = DEFAULT_BUDGET_WORDS) -> EvidencePack:
     shape, reason = choose_shape(plan, ret)
-    budget = SHAPE_BUDGETS.get(shape, budget_words)
+    topic_list = shape == "list" and bool(ret.checked)
+    budget = TOPIC_LIST_BUDGET if topic_list else SHAPE_BUDGETS.get(shape, budget_words)
     numbers = {h.group.id: i for i, h in enumerate(ret.places, 1)}
     period = plan.period.label if plan.period else None
     dated = set(D.texts_in(gi, plan.period)) if plan.period and D.has_dates(gi) else None
@@ -313,7 +320,10 @@ def build_evidence(plan: QueryPlan, ret: Retrieval, gi: GraphIndex,
         pack.regions = T.region_tree(gi, [(numbers[h.group.id], h) for h in ret.places])
 
     # Which text, per shape: a list answer has no corpus sentences; a place lookup only its summary.
-    if shape == "list" or plan.type == "place_lookup" or not items:
+    if topic_list:
+        items = items[:TOPIC_SENTENCES]
+        level, use_text, use_paragraphs = "L0+L2: places, and a passage at the strongest", True, False
+    elif shape == "list" or plan.type == "place_lookup" or not items:
         level, use_text, use_paragraphs = "L0+L1: places and summaries", False, False
     elif am.words_all_paragraphs <= budget * SMALL_RESULT_SHARE:
         level, use_text, use_paragraphs = "L1+L3: summaries and whole paragraphs (small result)", True, True
@@ -336,7 +346,7 @@ def build_evidence(plan: QueryPlan, ret: Retrieval, gi: GraphIndex,
     by_window: dict[tuple[int, int, int], Passage] = {}
     skipped_for_budget = 0
     if use_text:
-        for rank in range(MAX_PER_ITEM):
+        for rank in range(1 if topic_list else MAX_PER_ITEM):
             for item in items:
                 if rank >= len(item.pointers):
                     continue
@@ -372,7 +382,9 @@ def build_evidence(plan: QueryPlan, ret: Retrieval, gi: GraphIndex,
     if pack.places:
         pack.notes.append(f"{len(pack.places)} places found (all go on the map); "
                           f"{sum(1 for r in pack.places if r.in_text)} described to the LLM")
-    if shape == "list":
+    if topic_list:
+        pack.shape_note = TOPIC_LIST_INSTRUCTION
+    elif shape == "list":
         pack.notes.append("list answer: no corpus sentences by design; each place has a data line, and "
                           "'tell me about number N' gives the details")
     if skipped_for_budget:
@@ -383,6 +395,10 @@ def build_evidence(plan: QueryPlan, ret: Retrieval, gi: GraphIndex,
 
 # --- What the LLM will read ------------------------------------------------------------------
 
+# The instructions every answer shares stay as they are; this goes on the ANSWER SHAPE line of topic lists only.
+TOPIC_LIST_INSTRUCTION = ("; here 3-5 sentences: how many places and where they concentrate, then what the passages report at "
+                          "the strongest few, with dates, citing them. Suggest follow-up questions that keep the question's "
+                          "topic and name a place, like \"Drone attacks in <place>\"")
 SHAPE_INSTRUCTIONS = {
     "list": "a short overview (2-4 sentences); the map shows every place, so name only the strongest few by number",
     "fact": "a short, direct answer",
@@ -406,7 +422,7 @@ def _region_lines(regions: list, top_countries: int = 3, top_regions: int = 4) -
 
 def render_for_llm(pack: EvidencePack, question: str) -> str:
     """The exact text step ⑤ sends to the LLM. The trace shows the same string."""
-    lines = [f"QUESTION: {question}", f"ANSWER SHAPE: {pack.shape} - {SHAPE_INSTRUCTIONS[pack.shape]}"]
+    lines = [f"QUESTION: {question}", f"ANSWER SHAPE: {pack.shape} - {SHAPE_INSTRUCTIONS[pack.shape]}{pack.shape_note}"]
     if pack.found_by:
         lines.append(f"FOUND BY: {pack.found_by}")
     if pack.period:

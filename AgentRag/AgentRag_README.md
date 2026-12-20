@@ -200,7 +200,7 @@ Input rules (breaking one raises `InvalidRequestError` naming the field):
 | `follow_ups` | Up to 3 suggested next questions, ready to send as typed. |
 | `did_you_mean` | Other graph entries the question's names could have meant. |
 | `notes` | What each step noticed (prefixed ①–⑤), e.g. "Kyiv is inside: Ukraine", "the map point may be wrong". For debugging and transparency. |
-| `meta` | Question type (`date` for "What happened on 24 February 2022?"), model, number of LLM calls, cost in USD, seconds, and `search`: `deeper` for a dig-deeper answer, else `normal`. |
+| `meta` | Question type (`date` for "What happened on 24 February 2022?"), model, number of LLM calls, cost in USD, seconds, and `search`: `deeper` for a dig-deeper answer, else `normal`. `understood_as`: the complete question a follow-up was read as; `area`: the marked area it was about. Keep both when you send the result back. |
 
 Each entry of `geo_locations`:
 
@@ -234,6 +234,18 @@ paragraph), or show `answer_plain` instead.
 Send previous results back in `chat_history`. "Tell me about number 13" then means place 13 of
 the previous result, including places on the map that the answer didn't discuss. "What about
 Soledar?" or "Tell me about Zelenskyy in the White House" work as well.
+
+A follow-up is first written out as a complete question, so it keeps the topic, the period and the marked
+area of the earlier one: after "Drone attacks in this bounding box", "more about point 3" is answered as
+"Drone attacks in Mariupol", and "and in 2025?" as "Drone attacks in this bounding box in 2025", even when
+the box is no longer sent.
+
+### Topics in an area
+
+"Drone attacks in this bounding box" lists only the places where the corpus reports a drone attack. Code finds
+the places in the box that are named next to the topic; when there are more than 10, the LLM then checks each
+one against its sentences and can only leave places out. Measured on two boxes, about 9 in 10 places are right
+and some real ones are missed. The first time takes about 10 s for a big box; asking again reuses the result.
 
 ### Dig deeper
 
@@ -308,8 +320,10 @@ the places and sources still filled in.
 ```
 georag_agent.py   query() and get_source_text(): the only two functions the UI calls
 pipeline.py       runs the six steps in order
+followup.py       before ①: a follow-up written out as a complete question
 planner.py        ① understand          resolver.py   ② resolve
 retrieve.py       ③ retrieve (routes)   graph_tools.py  graph walks used by the routes
+topic_check.py    after ③: keeps the places where the asked topic happened
 evidence.py       ④ evidence            writer.py     ⑤ write
 result.py         ⑥ result              schema.py     the input and output contract
 graph_index.py    loads the graph and builds the name indexes

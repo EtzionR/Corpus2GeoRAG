@@ -17,6 +17,7 @@ from pydantic import BaseModel, Field
 import dates as D
 import graph_tools as T
 from graph_index import GraphIndex, Group
+from llm_calls import LLMCall
 from planner import QueryPlan
 from resolver import Resolution
 
@@ -46,6 +47,9 @@ class Retrieval(BaseModel):
     records: list[T.Record] = Field(default_factory=list)   # specific relation records (who LEADS, who ATTACKED)
     summaries: list[Summary] = Field(default_factory=list)  # lead paragraphs worth reading
     area_used: Optional[dict] = None                         # the area searched, after any widening
+    checked: str = ""                # topic_check ran, for this topic: only places where the text reports it happening
+    dropped: int = 0                 # places it left out: they only share a paragraph with the topic word
+    llm_calls: list[LLMCall] = Field(default_factory=list)   # the topic check's calls
     notes: list[str] = Field(default_factory=list)
     seconds: float = 0.0
 
@@ -228,11 +232,14 @@ def _area_topic(plan, res, gi) -> Retrieval:
         run.out.places = hits
         return run.out
     found = []
+    dated = D.texts_in(gi, plan.period) if plan.period and D.has_dates(gi) else None
     for h in hits:
         rel_recs = T.entity_records(gi, h.group.id, plan.relations) if plan.relations else []
         if keywords:   # the topic decides which paragraphs count; the relation only ranks (P2-43)
             ptrs = []
             for p in T.mentions(gi, h.group.id):
+                if dated is not None and p.text_id not in dated:
+                    continue   # "drone attacks in this box in 2025": only what is dated in 2025
                 kw = T.keyword_spans(gi.text(p.text_id)["text"], keywords)
                 if kw:
                     ptrs.append(T.Pointer(text_id=p.text_id, spans=sorted(p.spans + kw)))

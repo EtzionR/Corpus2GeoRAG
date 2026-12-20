@@ -12,6 +12,8 @@ import time
 from typing import Optional
 
 import deep
+import followup
+import topic_check
 from evidence import DEFAULT_BUDGET_WORDS, build_evidence
 from graph_index import GraphIndex
 from planner import Area, understand
@@ -36,11 +38,17 @@ def run(question: str, gi: GraphIndex, llm, area: Optional[Area] = None, history
     ask = deep.requested(question, history or [])
     if ask is not None:
         return deep.run(ask, gi, llm, deep_llm or llm, area=area, map_radius_m=map_radius_m, last=last, start=start)
-    out: dict = {"plan": understand(question, area=area, history=history or [], llm=llm, map_radius_m=map_radius_m)}
+    full = followup.complete(question, area, history, llm, map_radius_m)   # "point 3" -> "Drone attacks in Mariupol"
+    out: dict = {"plan": understand(full.question, area=full.area, history=full.history, llm=llm,
+                                    map_radius_m=full.map_radius_m)}
+    if full.call:
+        out["plan"].llm_calls.insert(0, full.call)
+    if full.note:
+        out["plan"].notes.insert(0, full.note)
     if last >= 1:
         out["resolve"] = resolve(out["plan"], gi, llm=llm)
     if last >= 2:
-        out["retrieve"] = retrieve(out["plan"], out["resolve"], gi)
+        out["retrieve"] = topic_check.check(out["plan"], retrieve(out["plan"], out["resolve"], gi), gi, llm)
     if last >= 3:
         out["evidence"] = build_evidence(out["plan"], out["retrieve"], gi, budget_words=budget_words)
     if last >= 4:
@@ -48,6 +56,7 @@ def run(question: str, gi: GraphIndex, llm, area: Optional[Area] = None, history
     if last >= 5:
         out["result"] = build_result(out["plan"], out["resolve"], out["retrieve"], out["evidence"], out["write"],
                                      gi, seconds=time.time() - start)
+        out["result"].meta.understood_as = full.question if full.note else None
         about = None if deep_dive == "off" else \
             deep.should_dig(out["plan"], out["resolve"], out["evidence"], out["write"], gi)
         if about is not None and deep_dive == "later":

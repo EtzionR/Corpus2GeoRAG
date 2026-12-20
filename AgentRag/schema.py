@@ -117,6 +117,8 @@ class Alternative(BaseModel):
 
 class Meta(BaseModel):
     question_type: str
+    understood_as: Optional[str] = None # a follow-up written out as the complete question that was answered
+    area: Optional[dict] = None         # the marked area the question was about, for the next follow-up
     model: Optional[str] = None         # the model that answered (the last LLM call)
     llm_calls: int = 0
     cost_usd: float = 0.0

@@ -1413,6 +1413,35 @@ refreshed page no longer names them, not an NER fault; a few junk names came wit
   answer to "Who commanded the 2023 Ukrainian counteroffensive?" ("couldn't be written"; once on 2026-12-07
   too). `WriteDraft` now reads the numbers out of such text.
 
+**P2-84. Follow-ups keep the topic, and a topic list keeps only places where it happened** (owner's go,
+2026-12-20). *Owner:* after "Drone attacks in this bounding box", "Give me more data about point X" says
+nothing about drones; and are the places in the box real drone attacks at all?
+- *Cause 1:* the history reached step ① only to turn "point 3" into Mariupol. The topic never reached the
+  search: 0 of the 45 passages read mention drones. Not the model: Gemini 3.1 Flash Lite and GPT-4o mini did
+  the same. The follow-up tests used a history with no topic, so they didn't show it.
+- *Fix 1 (`followup.py`):* a follow-up is first written out as a complete question ("Drone attacks in
+  Mariupol"), by one short LLM call made only when there is a history; steps ① to ⑥ answer that question.
+  `meta.understood_as` says what it was understood as, and `meta.area` carries the marked area, because the UI
+  clears the box after each question. If the call fails, the old follow-up route answers.
+- *Cause 2:* a place was listed if any paragraph named it and had the word "drone". Checked by hand, about 74
+  of the 205 places had a drone attack. About 16 more were real attacks pinned on a place of the same name in
+  another region (Druzhne, Crimea, pinned in Donetsk Oblast).
+- *Fix 2 (`topic_check.py`, between ③ and ④, for lists of more than 10 places):* code keeps the places named
+  within one sentence of the topic; the LLM, 4 places a call and side by side, says what the texts report
+  there, whether it is what was asked, and which region the text means, which code compares with the pin's
+  region. The LLM can only leave a place out, never add one. Answers are remembered until the app restarts.
+  Without the LLM a stricter word rule decides (71% right).
+- *Also:* the list answer now cites what happened at its strongest places; "in 2025" keeps only what is
+  dated in 2025; "who carried them out?" about a marked area reads the area.
+- *Measured* (Donbas box, against a key made by hand from one model's labels, so approximate): 205 places to
+  67-71; right about 36% to 90-96%; finds 82-88% of the real ones. A second box (Kherson, Zaporizhzhia),
+  not used for tuning: 51 places to 31, 29 of them clearly right. Time 4 s to 9-11 s the first time, about 4 s
+  when repeated; cost 0.1 to 1.7 cents. Of the 37 standard questions 32 give the same result, 3 changed as
+  intended, 2 vary between runs of the old code too.
+- *Known limits:* the list changes by a few places after a restart; "drone" doesn't find "UAV" or "Shahed";
+  a big box makes about 40 LLM calls, too many for a free model's daily limit: before switching `MODEL` back
+  to a free one, pass no LLM to the check (the word rule).
+
 ### ④ Evidence pack
 
 **P2-15. Choosing the least text that answers.**
@@ -1487,7 +1516,8 @@ Things we chose not to do yet, kept here so we can pick them up if the results c
 | Skip the write step with a template answer for locations-only questions | ⑤ Write | To try once the write step exists (P2-3) | 2026-10-20 |
 | Fill in obvious relation hints with code ("head of" → `LEADS`) when the LLM leaves them empty | ① Understand | Decide once step ③ shows whether missing hints hurt (P2-40) | 2026-10-20 |
 | Fix q10: break it down as Russia + Ukraine + kind of place "country" (the `common` route exists) | ① / ③ | Kept unfixed for now to show an odd/no-data answer (P2-51) | 2026-10-21 |
-| "Tell me about number 3" drill-down: carry the previous question's subject (e.g. Zelenskyy) into the follow-up | ① / ③ | Works today when the follow-up names both; a bare number gives only the place | 2026-10-21 |
+| "Tell me about number 3" drill-down: carry the previous question's subject (e.g. Zelenskyy) into the follow-up | ① / ③ | **Done 2026-12-20 (P2-84)** | 2026-10-21 |
+| Events as nodes in the graph (a drone attack, linked to its place and date): the check of P2-84 done once, when the graph is built, so a box question needs no LLM to find its places | Graph | Owner's idea, future work | 2026-12-20 |
 | For a concept, also look at organizations connected to the LLM's candidates (e.g. reach General Staff from Russian Armed Forces / Ministry of Defence) | ③ Retrieve | q11's success shouldn't depend on the LLM naming the right organization (Part 2 results) | 2026-10-20 |
 | Collapse nested places in a list (Oval Office → White House → Washington) into one line with the inner ones under it | ③ / ⑥ | They're different places with their own text (P2-57); the UI can cluster pins first | 2026-10-21 |
 | Fix the place itself when its map point disagrees with its own article (Dnipro: a river near Chernihiv; the article says "city"), e.g. by using the article's coordinates | ② / ⑥ | **Done 2026-10-30 (P2-72)**, from the graph's own "Dnipro City" point, not the article | 2026-10-21 |

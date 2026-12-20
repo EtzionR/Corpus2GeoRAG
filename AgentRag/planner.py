@@ -70,6 +70,10 @@ DEFAULT_RADIUS_M = 1000   # P2-23: a map point with no distance given anywhere
 HISTORY_TURNS = 3         # P2-25: how many previous turns the LLM sees
 HISTORY_PLACES = 20       # places listed per previous turn; "number N" is still resolved from the full list
 _NOT_A_KEYWORD = re.compile(r"[\d\s.,°+\-\[\]]+")   # numbers and coordinates are not search words
+# Words that can only mean the map selection; the LLM doesn't always say so ("Who carried out the drone attacks in this
+# bounding box?" was planned with no area, 2026-12-20)
+MAP_WORDS = re.compile(r"\b(?:this|the|that)\s+(?:selected\s+|marked\s+|drawn\s+)?(?:bounding\s+box|box|selection)\b"
+                       r"|\b(?:this|selected|marked)\s+(?:area|point)\b", re.I)
 _WHERE_WORD = re.compile(r"\bwhere\b", re.I)
 _LIST_WORDS = re.compile(r"\b(?:all|every|list|locations?|places?|cities|towns|villages|sites|areas)\b", re.I)
 _TAKE_PLACE = re.compile(r"\b(?:take|takes|took|taking|taken)\s+place\b", re.I)   # "where did it take place?"
@@ -350,7 +354,7 @@ def _finalize(draft: PlanDraft, question: str, area: Optional[Area], history: li
             notes.append(f"ignored unknown relation {r!r}")
 
     qtype = draft.type if draft.in_scope else "out_of_scope"
-    refers_to_map = draft.refers_to_map
+    refers_to_map = draft.refers_to_map or bool(MAP_WORDS.search(question))
     follow_up = None
     if (draft.follow_up_kind or qtype == "follow_up") and not history:
         # Nothing to follow up on, so it's a fresh question ("this bounding box" is not "the last answer").
@@ -382,7 +386,7 @@ def _finalize(draft: PlanDraft, question: str, area: Optional[Area], history: li
     keywords = [k.strip() for k in draft.keywords
                 if k.strip() and not _NOT_A_KEYWORD.fullmatch(k.strip()) and k.strip().lower() not in entity_names
                 and k.strip().lower() not in _GENERIC_KEYWORDS]
-    if use_map and qtype == "about" and not entities and not concepts:
+    if use_map and qtype in ("about", "relation") and not entities and (not concepts or keywords):
         # "What happened in this area?" names nothing to look up: the selection is what it asks about (P2-77)
         qtype = "area_topic" if keywords or relations else "area"
         notes.append(f"about the map selection, with nothing named: treated as {qtype}")
