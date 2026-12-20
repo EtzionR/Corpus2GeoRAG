@@ -157,7 +157,7 @@ def build_result(plan: QueryPlan, res: Resolution, ret: Retrieval, pack: Evidenc
         for alt in e.alternatives:
             alternatives.setdefault(alt.id, Alternative(id=alt.id, type=alt.type))
 
-    calls = list(plan.llm_calls) + list(res.llm_calls) + list(answer.llm_calls)
+    calls = list(plan.llm_calls) + list(res.llm_calls) + list(ret.llm_calls) + list(answer.llm_calls)
     notes = ([f"① {n}" for n in plan.notes] + [f"② {n}" for n in res.notes] + [f"③ {n}" for n in ret.notes]
              + [f"④ {n}" for n in pack.notes] + [f"⑤ {n}" for n in answer.notes])
     return Result(
@@ -168,5 +168,6 @@ def build_result(plan: QueryPlan, res: Resolution, ret: Retrieval, pack: Evidenc
         map=_map_hint(places, [n for n in primary if n in {p.number for p in places}], about).model_copy(
             update={"showing": "all" if show_all else "discussed", "not_shown": not_shown}),
         follow_ups=answer.follow_ups, did_you_mean=list(alternatives.values()), notes=notes,
-        meta=Meta(question_type=plan.type, model=next((c.model for c in reversed(calls) if c.model), None),
+        meta=Meta(question_type=plan.type,
+                  area={**plan.area.model_dump(), "radius_m": plan.radius_m} if plan.area else None, model=next((c.model for c in reversed(calls) if c.model), None),
                   llm_calls=len(calls), cost_usd=round(sum(c.cost_usd for c in calls), 6), seconds=round(seconds, 2)))
